@@ -393,5 +393,43 @@
       },
       "text": "¿Pueden sustentar nuevos análisis verificables?"
     }
-  ]
+  ],
+  "htmlLayout": {
+    "mode": "flow",
+    "rows": [
+      [
+        "f13-c0"
+      ],
+      [
+        "f13-c1"
+      ],
+      [
+        "f13-c2"
+      ],
+      [
+        "f13-c3"
+      ],
+      [
+        "f13-c4"
+      ]
+    ],
+    "edges": [
+      [
+        "f13-c0",
+        "f13-c1"
+      ],
+      [
+        "f13-c1",
+        "f13-c2"
+      ],
+      [
+        "f13-c2",
+        "f13-c3"
+      ],
+      [
+        "f13-c3",
+        "f13-c4"
+      ]
+    ]
+  }
 }

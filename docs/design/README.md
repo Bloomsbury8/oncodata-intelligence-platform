@@ -36,7 +36,7 @@ quarto render docs
 
 Al modificar `tokens.json`, regenerar y verificar los archivos antes de hacer
 commit. El libro utiliza `design/tokens.scss` y `oncodata-editorial.scss` en su
-configuración global. No necesita JavaScript adicional.
+configuración global. El JavaScript de diagramas se limita a su geometría, sin duplicar la navegación nativa de Quarto.
 
 ## Componentes para capítulos nuevos
 
@@ -100,3 +100,31 @@ revisión de cambios de diseño.
 Sistema de presentación de la **documentación científica y técnica**. No
 condiciona el stack del producto OncoData ni presupone que su futura interfaz
 de aplicación sea una página de Quarto.
+
+## Diagramas legibles y traducibles en HTML
+
+El mismo JSON de cada diagrama produce dos representaciones. La primera es el
+SVG autónomo, adecuado como recurso vectorial y salida no HTML. La segunda es
+`diagram-fragments.json`, generado por `html_diagrams.py` y consumido por el
+filtro Lua `diagrams.lua` después del procesamiento de referencias de Quarto.
+Esto conserva las mismas rutas de figuras, las leyendas, los identificadores
+y el texto de los QMD.
+
+La salida HTML contiene todo el texto de los diagramas en el DOM de la página,
+no en los SVG. Los rótulos son seleccionables y están disponibles para la
+traducción del navegador. La traducción concreta depende del proveedor del
+navegador; no se incluye un servicio de traducción ni un diccionario separado.
+
+Los diagramas de flujo utilizan tarjetas HTML cuyo alto crece con el contenido.
+`diagrams.js` dibuja únicamente las conexiones vectoriales y vuelve a
+calcularlas si cambia el tamaño de las tarjetas. Los mapas de relaciones y el
+Venn conservan su composición: el SVG decorativo no contiene texto y los
+rótulos HTML se ubican en cajas declaradas en `htmlLayout`. Si al traducir se
+alarga un rótulo, puede crecer la composición y desplazarse horizontalmente
+dentro del propio marco, sin reducir el tamaño de letra.
+
+Los tamaños de los rótulos HTML se controlan en los tokens `diagram-*-font`:
+no dependen de la escala de la imagen. Para las escenas futuras, declarar
+`htmlLayout.mode` como `flow` (filas y relaciones entre marcos) o `map`
+(cajas de rótulos externos y composición específica). El filtro gestiona la
+dependencia JavaScript a través de Quarto y solo la carga cuando hay diagramas.

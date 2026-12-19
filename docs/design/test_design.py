@@ -1,6 +1,8 @@
 """Run from any directory: python3 docs/design/test_design.py."""
 import json
 import unittest
+from collections import Counter
+from html.parser import HTMLParser
 from pathlib import Path
 from xml.etree import ElementTree as ET
 import generate as g
@@ -47,6 +49,28 @@ class DesignTests(unittest.TestCase):
                 for e in root.findall(".//s:text",NS):
                     self.assertGreaterEqual(float(e.get("font-size")), min(g.S["fontSizes"].values()))
                     self.assertTrue(e.text)
+
+    def test_html_labels_match_svg_without_svg_text(self):
+        class TextParser(HTMLParser):
+            def __init__(self):
+                super().__init__()
+                self.parts=[]
+                self.tags=[]
+            def handle_data(self,data):
+                self.parts.append(data)
+            def handle_starttag(self,tag,attrs):
+                self.tags.append(tag)
+        fragments=json.loads((g.HERE/"diagram-fragments.json").read_text())
+        self.assertEqual(set(fragments),{p.stem for p in (g.DOCS/"figures").glob("*.svg")})
+        for name,fragment in fragments.items():
+            with self.subTest(diagram=name):
+                root=ET.parse(g.DOCS/"figures"/(name+".svg"))
+                original=" ".join(e.text for e in root.findall(".//s:text",NS))
+                parser=TextParser()
+                parser.feed(fragment)
+                self.assertEqual(Counter(original.split()),Counter(" ".join(parser.parts).split()))
+                self.assertNotIn("text",parser.tags)
+                self.assertIn('translate="yes"',fragment)
 
     def test_specs_use_palette_references(self):
         def walk(data):

@@ -299,5 +299,27 @@
       },
       "text": "mediante procedimientos de validación apropiados"
     }
-  ]
+  ],
+  "htmlLayout": {
+    "mode": "flow",
+    "rows": [
+      [
+        "f12-c1",
+        "f12-c2"
+      ],
+      [
+        "f12-c3"
+      ]
+    ],
+    "edges": [
+      [
+        "f12-c1",
+        "f12-c3"
+      ],
+      [
+        "f12-c2",
+        "f12-c3"
+      ]
+    ]
+  }
 }

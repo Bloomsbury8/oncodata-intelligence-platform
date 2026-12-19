@@ -362,5 +362,32 @@
       },
       "text": "Ejecución de procesos y workflows"
     }
-  ]
+  ],
+  "htmlLayout": {
+    "mode": "flow",
+    "rows": [
+      [
+        "f18-c0"
+      ],
+      [
+        "f18-c1"
+      ],
+      [
+        "f18-c2"
+      ],
+      [
+        "f18-c3"
+      ],
+      [
+        "f18-c4"
+      ],
+      [
+        "f18-c5"
+      ],
+      [
+        "f18-c6"
+      ]
+    ],
+    "edges": []
+  }
 }

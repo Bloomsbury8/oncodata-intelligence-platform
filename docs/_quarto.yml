@@ -9,6 +9,10 @@ book:
     - context-and-motivation.qmd
     - references.qmd
 
+filters:
+  - at: post-render
+    path: design/diagrams.lua
+
 lang: es
 bibliography: references.bib
 number-depth: 2

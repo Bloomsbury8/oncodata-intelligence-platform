@@ -4,6 +4,7 @@ import argparse
 import json
 from pathlib import Path
 from xml.etree import ElementTree as ET
+from html_diagrams import render_html
 
 HERE = Path(__file__).resolve().parent
 DOCS = HERE.parent
@@ -230,8 +231,12 @@ def scss():
 
 def outputs():
     result={HERE/"tokens.scss":scss()}
+    fragments={}
     for path in sorted((HERE/"diagrams").glob("*.json")):
-        result[DOCS/"figures"/(path.stem+".svg")]=diagram(json.loads(path.read_text()))
+        spec=json.loads(path.read_text())
+        result[DOCS/"figures"/(path.stem+".svg")]=diagram(spec)
+        fragments[path.stem]=render_html(spec,path.stem,svg_root,scene_element)
+    result[HERE/"diagram-fragments.json"]=json.dumps(fragments,ensure_ascii=False,indent=2)+"\n"
     return result
 
 
@@ -245,7 +250,7 @@ def main():
             if args.check:stale.append(str(path.relative_to(DOCS)))
             else:path.write_text(content)
     if stale:parser.exit(1,"Generated files out of date: "+", ".join(stale)+"\n")
-    print(f"{len(outputs())-1} diagrams and theme tokens: "+("verified" if args.check else "generated"))
+    print(f"{len(outputs())-2} diagrams and theme tokens: "+("verified" if args.check else "generated"))
 
 
 if __name__=="__main__":main()

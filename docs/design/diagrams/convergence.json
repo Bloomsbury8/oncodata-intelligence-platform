@@ -1,6 +1,6 @@
 {
   "type": "scene",
-  "viewBox": "0 0 880 688",
+  "viewBox": "0 0 880 716",
   "label": "Figura 1.4: Convergencia disciplinar en el desarrollo de sistemas computacionales para la investigación oncológica",
   "elements": [
     {
@@ -99,7 +99,7 @@
         "x": "0",
         "y": "0",
         "width": "880",
-        "height": "688",
+        "height": "716",
         "fill": "$bg-canvas"
       }
     },
@@ -109,7 +109,7 @@
         "x": "28",
         "y": "20",
         "width": "824",
-        "height": "552",
+        "height": "580",
         "rx": "12",
         "fill": "$bg-card",
         "stroke": "$border-card",
@@ -120,8 +120,8 @@
       "tag": "circle",
       "attrs": {
         "cx": "324",
-        "cy": "222",
-        "r": "180",
+        "cy": "232",
+        "r": "200",
         "fill": "$d-cyan",
         "fill-opacity": "0.12",
         "stroke": "$d-cyan-ink",
@@ -132,8 +132,8 @@
       "tag": "circle",
       "attrs": {
         "cx": "556",
-        "cy": "222",
-        "r": "180",
+        "cy": "232",
+        "r": "200",
         "fill": "$d-purple",
         "fill-opacity": "0.11",
         "stroke": "$d-purple-ink",
@@ -144,8 +144,8 @@
       "tag": "circle",
       "attrs": {
         "cx": "440",
-        "cy": "384",
-        "r": "180",
+        "cy": "400",
+        "r": "192",
         "fill": "$d-pink",
         "fill-opacity": "0.10",
         "stroke": "$d-pink-ink",
@@ -371,7 +371,7 @@
       "id": "f14-base",
       "box": [
         28,
-        592,
+        620,
         824,
         74
       ],
@@ -384,7 +384,7 @@
       "tag": "text",
       "attrs": {
         "x": "440",
-        "y": "615",
+        "y": "643",
         "text-anchor": "middle",
         "font-family": "@sans",
         "font-size": "@body",
@@ -397,7 +397,7 @@
       "tag": "text",
       "attrs": {
         "x": "440",
-        "y": "651",
+        "y": "679",
         "text-anchor": "middle",
         "font-family": "@sans",
         "font-size": "@label",
@@ -406,5 +406,130 @@
       },
       "text": "Arquitectura · Automatización · Pruebas · Mantenimiento · Documentación"
     }
-  ]
+  ],
+  "htmlLayout": {
+    "mode": "map",
+    "labelSlots": [
+      {
+        "labels": [
+          0
+        ],
+        "box": [
+          164,
+          112,
+          196,
+          36
+        ]
+      },
+      {
+        "labels": [
+          1,
+          2,
+          3
+        ],
+        "box": [
+          163,
+          148,
+          198,
+          84
+        ],
+        "lineBreaks": true
+      },
+      {
+        "labels": [
+          4
+        ],
+        "box": [
+          500,
+          112,
+          216,
+          36
+        ]
+      },
+      {
+        "labels": [
+          5,
+          6
+        ],
+        "box": [
+          512,
+          148,
+          192,
+          62
+        ],
+        "lineBreaks": true
+      },
+      {
+        "labels": [
+          7
+        ],
+        "box": [
+          302,
+          426,
+          276,
+          40
+        ]
+      },
+      {
+        "labels": [
+          8,
+          9
+        ],
+        "box": [
+          297,
+          467,
+          286,
+          65
+        ],
+        "lineBreaks": true
+      },
+      {
+        "labels": [
+          10,
+          11
+        ],
+        "box": [
+          374,
+          143,
+          132,
+          60
+        ]
+      },
+      {
+        "labels": [
+          12
+        ],
+        "box": [
+          251,
+          321,
+          156,
+          48
+        ]
+      },
+      {
+        "labels": [
+          13
+        ],
+        "box": [
+          468,
+          321,
+          156,
+          48
+        ]
+      },
+      {
+        "labels": [
+          14,
+          15,
+          16
+        ],
+        "box": [
+          374,
+          241,
+          132,
+          88
+        ]
+      }
+    ]
+  }
 }

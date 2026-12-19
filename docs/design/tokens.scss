@@ -80,6 +80,18 @@ $border-radius: .4rem;
   --content-max: 890px;
   --print-table-font: 10pt;
   --print-matrix-font: 9pt;
+  --diagram-body-font: 18px;
+  --diagram-heading-font: 20px;
+  --diagram-title-font: 23px;
+  --diagram-label-font: 17.5px;
+  --diagram-meta-font: 17px;
+  --diagram-map-min-width: 820px;
+  --diagram-flow-two-min-width: 560px;
+  --diagram-flow-three-min-width: 700px;
+  --diagram-row-gap: 32px;
+  --diagram-column-gap: 18px;
+  --diagram-card-padding: 12px;
+  --diagram-print-font: 11pt;
 }
 $editorial-accents: (cyan, purple, green, orange, pink);
 $matrix-accents: (purple, cyan, green, orange, slate, pink, dark);
