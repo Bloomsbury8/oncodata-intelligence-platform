@@ -42,7 +42,7 @@ main#quarto-document-content a.anchorjs-link { border-bottom: 0; color: var(--in
 
 /* Title plate: no extra chapter labels or markup required. */
 #title-block-header { background: var(--bg-card); border: 1px solid var(--border-card); border-radius: var(--radius-card); overflow: hidden; box-shadow: var(--shadow-card); margin-bottom: 32px; }
-#title-block-header::before { content: ''; display: block; height: 7px; background: linear-gradient(to right, var(--d-dark) 0 16.666%, var(--d-cyan) 16.666% 33.333%, var(--d-purple) 33.333% 50%, var(--d-pink) 50% 66.666%, var(--d-orange) 66.666% 83.333%, var(--d-green) 83.333% 100%); }
+#title-block-header::before { content: ''; display: block; height: 7px; background: linear-gradient(to right, var(--d-cyan) 0 20%, var(--d-purple) 20% 40%, var(--d-pink) 40% 60%, var(--d-orange) 60% 80%, var(--d-green) 80% 100%); }
 #title-block-header .quarto-title { padding: 22px 28px 26px; }
 #title-block-header h1.title { margin: 0; font-size: var(--chapter-title-font); font-weight: 800; line-height: 1.18; letter-spacing: -.028em; }
 #title-block-header .chapter-number { font-family: var(--font-mono); color: var(--d-purple-ink); font-weight: 700; }
