@@ -1,1 +1,88 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="505" viewBox="0 0 880 505" role="img" aria-labelledby="title description"><title id="title">Marco de análisis funcional</title><desc id="description">Adquisición y gestión; armonización y calidad; integración e interoperabilidad; conocimiento; descubrimiento y acceso; explotación científica; computación.</desc><defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#80929A"/></marker><marker id="green" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#327B70"/></marker><marker id="gold" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#B08742"/></marker></defs><rect width="880" height="505" fill="#ffffff"/><g font-family="system-ui, -apple-system, Segoe UI, sans-serif"><rect x="8" y="8" width="864" height="63" rx="8" fill="#DAE8F7"/><text x="24" y="32" font-size="21" font-weight="650" fill="#315984" text-anchor="start">Adquisición y gestión</text><text x="24" y="54" font-size="15" font-weight="400" fill="#315984" text-anchor="start">Ingestión · almacenamiento · metadatos · trazabilidad</text><rect x="8" y="79" width="864" height="63" rx="8" fill="#CDE9E2"/><text x="24" y="103" font-size="21" font-weight="650" fill="#19695F" text-anchor="start">Armonización y calidad</text><text x="24" y="125" font-size="15" font-weight="400" fill="#19695F" text-anchor="start">Armonización computacional, estructural y semántica · control de calidad</text><rect x="8" y="150" width="864" height="63" rx="8" fill="#CDE9E2"/><text x="24" y="174" font-size="21" font-weight="650" fill="#19695F" text-anchor="start">Integración e interoperabilidad</text><text x="24" y="196" font-size="15" font-weight="400" fill="#19695F" text-anchor="start">Agregación · resolución de entidades · integración multimodal · federación</text><rect x="8" y="221" width="864" height="63" rx="8" fill="#F7E9CD"/><text x="24" y="245" font-size="21" font-weight="650" fill="#8C611F" text-anchor="start">Gestión del conocimiento</text><text x="24" y="267" font-size="15" font-weight="400" fill="#8C611F" text-anchor="start">Curación de evidencia · anotación y enriquecimiento</text><rect x="8" y="292" width="864" height="63" rx="8" fill="#E1E7EC"/><text x="24" y="316" font-size="21" font-weight="650" fill="#435666" text-anchor="start">Descubrimiento y acceso</text><text x="24" y="338" font-size="15" font-weight="400" fill="#435666" text-anchor="start">Búsqueda y selección · API · distribución de datos</text><rect x="8" y="363" width="864" height="63" rx="8" fill="#E7DFF3"/><text x="24" y="387" font-size="21" font-weight="650" fill="#69488C" text-anchor="start">Explotación científica</text><text x="24" y="409" font-size="15" font-weight="400" fill="#69488C" text-anchor="start">Análisis · visualización</text><rect x="8" y="434" width="864" height="63" rx="8" fill="#E1E7EC"/><text x="24" y="458" font-size="21" font-weight="650" fill="#435666" text-anchor="start">Computación</text><text x="24" y="480" font-size="15" font-weight="400" fill="#435666" text-anchor="start">Ejecución de procesos y workflows</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 606" width="100%" role="img" aria-label="Figura 1.8: Marco de análisis funcional de las plataformas">
+  <defs>
+  <filter id="f18-card-shadow" x="-6%" y="-6%" width="112%" height="118%">
+    <feDropShadow dx="0" dy="2" stdDeviation="3.5" flood-color="#282A36" flood-opacity="0.08"/>
+  </filter>
+  <marker id="f18-arrow-slate" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 0 1.3 L 9 5 L 0 8.7 z" fill="#44475A"/>
+  </marker>
+  <marker id="f18-arrow-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 0 1.3 L 9 5 L 0 8.7 z" fill="#1E7949"/>
+  </marker>
+  <marker id="f18-arrow-orange" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 0 1.3 L 9 5 L 0 8.7 z" fill="#A15810"/>
+  </marker>
+</defs>
+  <rect x="0" y="0" width="880" height="606" fill="#FAF9F6"/>
+  
+  <g filter="url(#f18-card-shadow)">
+    <rect x="26" y="22" width="828" height="70" rx="9" fill="#FFFFFF" stroke="#CFD3E2" stroke-width="1.3"/>
+  </g>
+  <clipPath id="f18-c0">
+    <rect x="26" y="22" width="828" height="70" rx="9"/>
+  </clipPath>
+  <rect x="26" y="22" width="828" height="32" fill="#9E7DE3" clip-path="url(#f18-c0)"/>
+  <line x1="26" y1="54" x2="854" y2="54" stroke="#16171F" stroke-opacity="0.16" stroke-width="1" clip-path="url(#f18-c0)"/>
+  <rect x="26" y="22" width="828" height="70" rx="9" fill="none" stroke="#CFD3E2" stroke-width="1"/>
+<text x="48" y="43.5" font-family="Inter, system-ui, sans-serif" font-size="15.5" font-weight="700" fill="#16171F">Adquisición y gestión</text><text x="48" y="78" font-family="Inter, system-ui, sans-serif" font-size="13.8" fill="#282A36">Ingestión · almacenamiento · metadatos · trazabilidad</text>
+  <g filter="url(#f18-card-shadow)">
+    <rect x="26" y="104" width="828" height="70" rx="9" fill="#FFFFFF" stroke="#CFD3E2" stroke-width="1.3"/>
+  </g>
+  <clipPath id="f18-c1">
+    <rect x="26" y="104" width="828" height="70" rx="9"/>
+  </clipPath>
+  <rect x="26" y="104" width="828" height="32" fill="#4CC4DE" clip-path="url(#f18-c1)"/>
+  <line x1="26" y1="136" x2="854" y2="136" stroke="#16171F" stroke-opacity="0.16" stroke-width="1" clip-path="url(#f18-c1)"/>
+  <rect x="26" y="104" width="828" height="70" rx="9" fill="none" stroke="#CFD3E2" stroke-width="1"/>
+<text x="48" y="125.5" font-family="Inter, system-ui, sans-serif" font-size="15.5" font-weight="700" fill="#16171F">Armonización y calidad</text><text x="48" y="160" font-family="Inter, system-ui, sans-serif" font-size="13.8" fill="#282A36">Armonización computacional, estructural y semántica · control de calidad</text>
+  <g filter="url(#f18-card-shadow)">
+    <rect x="26" y="186" width="828" height="70" rx="9" fill="#FFFFFF" stroke="#CFD3E2" stroke-width="1.3"/>
+  </g>
+  <clipPath id="f18-c2">
+    <rect x="26" y="186" width="828" height="70" rx="9"/>
+  </clipPath>
+  <rect x="26" y="186" width="828" height="32" fill="#42D186" clip-path="url(#f18-c2)"/>
+  <line x1="26" y1="218" x2="854" y2="218" stroke="#16171F" stroke-opacity="0.16" stroke-width="1" clip-path="url(#f18-c2)"/>
+  <rect x="26" y="186" width="828" height="70" rx="9" fill="none" stroke="#CFD3E2" stroke-width="1"/>
+<text x="48" y="207.5" font-family="Inter, system-ui, sans-serif" font-size="15.5" font-weight="700" fill="#16171F">Integración e interoperabilidad</text><text x="48" y="242" font-family="Inter, system-ui, sans-serif" font-size="13.8" fill="#282A36">Agregación · resolución de entidades · integración multimodal · federación</text>
+  <g filter="url(#f18-card-shadow)">
+    <rect x="26" y="268" width="828" height="70" rx="9" fill="#FFFFFF" stroke="#CFD3E2" stroke-width="1.3"/>
+  </g>
+  <clipPath id="f18-c3">
+    <rect x="26" y="268" width="828" height="70" rx="9"/>
+  </clipPath>
+  <rect x="26" y="268" width="828" height="32" fill="#ED9B49" clip-path="url(#f18-c3)"/>
+  <line x1="26" y1="300" x2="854" y2="300" stroke="#16171F" stroke-opacity="0.16" stroke-width="1" clip-path="url(#f18-c3)"/>
+  <rect x="26" y="268" width="828" height="70" rx="9" fill="none" stroke="#CFD3E2" stroke-width="1"/>
+<text x="48" y="289.5" font-family="Inter, system-ui, sans-serif" font-size="15.5" font-weight="700" fill="#16171F">Gestión del conocimiento</text><text x="48" y="324" font-family="Inter, system-ui, sans-serif" font-size="13.8" fill="#282A36">Curación de evidencia · anotación y enriquecimiento</text>
+  <g filter="url(#f18-card-shadow)">
+    <rect x="26" y="350" width="828" height="70" rx="9" fill="#FFFFFF" stroke="#CFD3E2" stroke-width="1.3"/>
+  </g>
+  <clipPath id="f18-c4">
+    <rect x="26" y="350" width="828" height="70" rx="9"/>
+  </clipPath>
+  <rect x="26" y="350" width="828" height="32" fill="#44475A" clip-path="url(#f18-c4)"/>
+  <line x1="26" y1="382" x2="854" y2="382" stroke="#16171F" stroke-opacity="0.16" stroke-width="1" clip-path="url(#f18-c4)"/>
+  <rect x="26" y="350" width="828" height="70" rx="9" fill="none" stroke="#CFD3E2" stroke-width="1"/>
+<text x="48" y="371.5" font-family="Inter, system-ui, sans-serif" font-size="15.5" font-weight="700" fill="#F8F8F2">Descubrimiento y acceso</text><text x="48" y="406" font-family="Inter, system-ui, sans-serif" font-size="13.8" fill="#282A36">Búsqueda y selección · API · distribución de datos</text>
+  <g filter="url(#f18-card-shadow)">
+    <rect x="26" y="432" width="828" height="70" rx="9" fill="#FFFFFF" stroke="#CFD3E2" stroke-width="1.3"/>
+  </g>
+  <clipPath id="f18-c5">
+    <rect x="26" y="432" width="828" height="70" rx="9"/>
+  </clipPath>
+  <rect x="26" y="432" width="828" height="32" fill="#DE5C94" clip-path="url(#f18-c5)"/>
+  <line x1="26" y1="464" x2="854" y2="464" stroke="#16171F" stroke-opacity="0.16" stroke-width="1" clip-path="url(#f18-c5)"/>
+  <rect x="26" y="432" width="828" height="70" rx="9" fill="none" stroke="#CFD3E2" stroke-width="1"/>
+<text x="48" y="453.5" font-family="Inter, system-ui, sans-serif" font-size="15.5" font-weight="700" fill="#16171F">Explotación científica</text><text x="48" y="488" font-family="Inter, system-ui, sans-serif" font-size="13.8" fill="#282A36">Análisis · visualización</text>
+  <g filter="url(#f18-card-shadow)">
+    <rect x="26" y="514" width="828" height="70" rx="9" fill="#FFFFFF" stroke="#CFD3E2" stroke-width="1.3"/>
+  </g>
+  <clipPath id="f18-c6">
+    <rect x="26" y="514" width="828" height="70" rx="9"/>
+  </clipPath>
+  <rect x="26" y="514" width="828" height="32" fill="#282A36" clip-path="url(#f18-c6)"/>
+  <line x1="26" y1="546" x2="854" y2="546" stroke="#16171F" stroke-opacity="0.16" stroke-width="1" clip-path="url(#f18-c6)"/>
+  <rect x="26" y="514" width="828" height="70" rx="9" fill="none" stroke="#CFD3E2" stroke-width="1"/>
+<text x="48" y="535.5" font-family="Inter, system-ui, sans-serif" font-size="15.5" font-weight="700" fill="#F8F8F2">Computación</text><text x="48" y="570" font-family="Inter, system-ui, sans-serif" font-size="13.8" fill="#282A36">Ejecución de procesos y workflows</text>
+</svg>

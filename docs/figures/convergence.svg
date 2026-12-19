@@ -1,1 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="750" viewBox="0 0 880 750" role="img"><title>Convergencia disciplinar en investigación oncológica</title><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L8 4 L0 8 Z" fill="#8294a5"/></marker></defs><rect width="880" height="750" fill="#ffffff"/><g font-family="system-ui, -apple-system, sans-serif"><circle cx="318" cy="210" r="205" fill="#0d9488" fill-opacity="0.13" stroke="#0d9488" stroke-width="2"/><circle cx="562" cy="210" r="205" fill="#2563eb" fill-opacity="0.13" stroke="#2563eb" stroke-width="2"/><circle cx="440" cy="403" r="205" fill="#7c3aed" fill-opacity="0.12" stroke="#7c3aed" stroke-width="2"/><text x="235" y="105" text-anchor="middle" fill="#087c78" font-size="25" font-weight="650">Bioinformática</text><text x="215" y="137" text-anchor="middle" fill="#253447" font-size="20" font-weight="400">Datos ómicos</text><text x="207" y="163" text-anchor="middle" fill="#253447" font-size="20" font-weight="400">Anotación</text><text x="202" y="189" text-anchor="middle" fill="#253447" font-size="20" font-weight="400">Biología</text><text x="645" y="105" text-anchor="middle" fill="#275aa4" font-size="25" font-weight="650">Ingeniería de datos</text><text x="665" y="137" text-anchor="middle" fill="#253447" font-size="20" font-weight="400">Integración</text><text x="675" y="163" text-anchor="middle" fill="#253447" font-size="20" font-weight="400">Procesamiento</text><text x="440" y="170" text-anchor="middle" fill="#253447" font-size="18" font-weight="400">Datos</text><text x="440" y="194" text-anchor="middle" fill="#253447" font-size="18" font-weight="400">armonizados</text><text x="440" y="268" text-anchor="middle" fill="#253447" font-size="22" font-weight="650">Análisis</text><text x="440" y="294" text-anchor="middle" fill="#253447" font-size="22" font-weight="650">oncológico</text><text x="440" y="320" text-anchor="middle" fill="#253447" font-size="22" font-weight="650">integrado</text><text x="315" y="364" text-anchor="middle" fill="#253447" font-size="18" font-weight="400">Interpretación</text><text x="565" y="364" text-anchor="middle" fill="#253447" font-size="18" font-weight="400">Datos analíticos</text><text x="440" y="477" text-anchor="middle" fill="#6b46a4" font-size="25" font-weight="650">Ciencia de datos</text><text x="440" y="512" text-anchor="middle" fill="#253447" font-size="20" font-weight="400">Estadística · ML · Visualización</text><text x="440" y="539" text-anchor="middle" fill="#253447" font-size="20" font-weight="400">Modelización y validación</text><rect x="40" y="634" width="800" height="102" rx="14" fill="#f0f3f6" stroke="#526476" stroke-width="1.5"/><text x="440" y="668" text-anchor="middle" fill="#526476" font-size="22" font-weight="650">Ingeniería del software</text><text x="440" y="696" text-anchor="middle" fill="#253447" font-size="17" font-weight="400">Arquitectura · Automatización · Pruebas · Mantenimiento · Documentación</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 688" width="100%" role="img" aria-label="Figura 1.4: Convergencia disciplinar en el desarrollo de sistemas computacionales para la investigación oncológica">
+  <defs>
+  <filter id="f14-card-shadow" x="-6%" y="-6%" width="112%" height="118%">
+    <feDropShadow dx="0" dy="2" stdDeviation="3.5" flood-color="#282A36" flood-opacity="0.08"/>
+  </filter>
+  <marker id="f14-arrow-slate" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 0 1.3 L 9 5 L 0 8.7 z" fill="#44475A"/>
+  </marker>
+  <marker id="f14-arrow-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 0 1.3 L 9 5 L 0 8.7 z" fill="#1E7949"/>
+  </marker>
+  <marker id="f14-arrow-orange" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 0 1.3 L 9 5 L 0 8.7 z" fill="#A15810"/>
+  </marker>
+</defs>
+  <rect x="0" y="0" width="880" height="688" fill="#FAF9F6"/>
+
+  <!-- White inner plate for crisp Venn readability -->
+  <rect x="28" y="20" width="824" height="552" rx="12" fill="#FFFFFF" stroke="#CFD3E2" stroke-width="1.2"/>
+
+  <!-- Translucent Dracula Venn circles with crisp darkened same-hue strokes -->
+  <circle cx="324" cy="222" r="180" fill="#4CC4DE" fill-opacity="0.12" stroke="#197487" stroke-width="2.2"/>
+  <circle cx="556" cy="222" r="180" fill="#9E7DE3" fill-opacity="0.11" stroke="#7A4DD9" stroke-width="2.2"/>
+  <circle cx="440" cy="384" r="180" fill="#DE5C94" fill-opacity="0.10" stroke="#C6286C" stroke-width="2.2"/>
+
+  <!-- Bioinformática -->
+  <text x="246" y="138" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="20.5" font-weight="700" fill="#197487">Bioinformática</text>
+  <text x="246" y="172" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#282A36">Datos ómicos</text>
+  <text x="246" y="196" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#282A36">Anotación</text>
+  <text x="246" y="220" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#282A36">Biología</text>
+
+  <!-- Ingeniería de datos -->
+  <text x="634" y="138" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="700" fill="#7A4DD9">Ingeniería de datos</text>
+  <text x="634" y="172" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#282A36">Integración</text>
+  <text x="634" y="196" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#282A36">Procesamiento</text>
+
+  <!-- Ciencia de datos -->
+  <text x="440" y="456" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="20.5" font-weight="700" fill="#C6286C">Ciencia de datos</text>
+  <text x="440" y="488" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#282A36">Estadística · ML · Visualización</text>
+  <text x="440" y="512" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#282A36">Modelización y validación</text>
+
+  <!-- Pairwise overlaps -->
+  <text x="440" y="158" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="13.8" font-weight="600" fill="#44475A">Datos</text>
+  <text x="440" y="176" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="13.8" font-weight="600" fill="#44475A">armonizados</text>
+
+  <text x="314" y="349" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="13.8" font-weight="600" fill="#44475A">Interpretación</text>
+  <text x="566" y="349" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="13.8" font-weight="600" fill="#44475A">Datos analíticos</text>
+
+  <!-- Triple center -->
+  <text x="440" y="271" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="800" fill="#16171F">Análisis</text>
+  <text x="440" y="292" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="800" fill="#16171F">oncológico</text>
+  <text x="440" y="313" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="800" fill="#16171F">integrado</text>
+
+  <!-- Base foundation card (#282A36) -->
+  
+  <g filter="url(#f14-card-shadow)">
+    <rect x="28" y="592" width="824" height="74" rx="10" fill="#FFFFFF" stroke="#CFD3E2" stroke-width="1.3"/>
+  </g>
+  <clipPath id="f14-base">
+    <rect x="28" y="592" width="824" height="74" rx="10"/>
+  </clipPath>
+  <rect x="28" y="592" width="824" height="34" fill="#282A36" clip-path="url(#f14-base)"/>
+  <line x1="28" y1="626" x2="852" y2="626" stroke="#16171F" stroke-opacity="0.16" stroke-width="1" clip-path="url(#f14-base)"/>
+  <rect x="28" y="592" width="824" height="74" rx="10" fill="none" stroke="#CFD3E2" stroke-width="1"/>
+
+  <text x="440" y="615" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="700" fill="#F8F8F2">Ingeniería del software</text>
+  <text x="440" y="651" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="500" fill="#282A36">Arquitectura · Automatización · Pruebas · Mantenimiento · Documentación</text>
+</svg>

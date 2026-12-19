@@ -15,7 +15,18 @@ number-depth: 2
 
 format:
   html:
-    theme: [cosmo, styles.scss]
+    theme: [cosmo, oncodata-editorial.scss]
     toc: true
     toc-depth: 3
     link-external-newwindow: true
+    grid:
+      sidebar-width: 268px
+      body-width: 890px
+      margin-width: 248px
+      gutter-width: 32px
+    highlight-style: dracula
+    include-in-header:
+      text: |
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
