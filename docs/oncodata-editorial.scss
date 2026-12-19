@@ -273,10 +273,10 @@ main#quarto-document-content .od-diagram {
   line-height: 1.35; text-align: center;
 }
 .od-diagram * { box-sizing: border-box; }
-.od-flow { position: relative; padding: 18px 22px 22px; display: flex; flex-direction: column; gap: var(--diagram-row-gap); isolation: isolate; }
+.od-flow { position: relative; padding: 16px 20px 20px; display: flex; flex-direction: column; gap: var(--diagram-row-gap); isolation: isolate; }
 .od-flow[data-max-cols="2"] { min-width: var(--diagram-flow-two-min-width); }
 .od-flow[data-max-cols="3"] { min-width: var(--diagram-flow-three-min-width); }
-.od-flow:has(.od-unconnected) { gap: 14px; }
+.od-flow:has(.od-unconnected) { gap: 12px; }
 .od-row { display: grid; grid-template-columns: repeat(var(--od-cols), minmax(0, 1fr)); gap: var(--diagram-column-gap); position: relative; z-index: 1; align-items: stretch; }
 .od-row[style="--od-cols:1"] { width: 94%; align-self: center; }
 .od-row.od-unconnected[style="--od-cols:1"] { width: 100%; }
@@ -294,9 +294,9 @@ main#quarto-document-content .od-diagram {
   border-radius: calc(var(--radius-card) - 1px) calc(var(--radius-card) - 1px) 0 0;
   background: var(--section-accent); color: var(--header-ink, var(--ink-deep));
   font-size: var(--diagram-heading-font); font-weight: 700;
-  padding: 8px var(--diagram-card-padding); line-height: 1.25;
+  padding: 6px var(--diagram-card-padding); line-height: 1.25;
 }
-.od-card-body { padding: var(--diagram-card-padding); font-size: var(--diagram-body-font); line-height: 1.36; display: flex; flex-direction: column; justify-content: center; flex: 1; gap: 3px; }
+.od-card-body { padding: var(--diagram-card-padding); font-size: var(--diagram-body-font); line-height: 1.34; display: flex; flex-direction: column; justify-content: center; flex: 1; gap: 3px; }
 .od-card-meta { color: var(--ink-muted); font-family: var(--font-mono); font-size: var(--diagram-meta-font); margin-top: 3px; }
 .od-card.od-left { text-align: left; }
 .od-step { display: grid; grid-template-columns: 58px minmax(0,1fr); overflow: visible; }
@@ -322,9 +322,9 @@ main#quarto-document-content .od-diagram {
   .od-flow { padding: 8px 10px 12px; gap: 16px; }
   .od-flow:has(.od-unconnected) { gap: 7px; }
   .od-card { box-shadow: none; }
-  .od-card-title, .od-map-label.od-map-heading { font-size: 11pt; padding: 4px 6px; }
+  .od-card-title, .od-map-label.od-map-heading { font-size: var(--diagram-print-heading-font); padding: 4px 6px; }
   .od-card-body, .od-map-label, .od-card-meta, .od-diagram-footer { font-size: var(--diagram-print-font); padding: 4px 6px; }
   .od-map-label, .od-map-label.od-map-heading { padding: 0; }
-  .od-diagram-title { font-size: 14pt; }
+  .od-diagram-title { font-size: var(--diagram-print-title-font); }
   .od-diagram .od-row { break-inside: avoid; }
 }
