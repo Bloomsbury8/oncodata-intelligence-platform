@@ -98,3 +98,86 @@ Por tanto, el desarrollo de infraestructuras computacionales para la oncología 
 A partir de esta problemática, resulta necesario estudiar las soluciones desarrolladas hasta el momento, analizar las estrategias de integración y gestión de datos que implementan y examinar sus capacidades y limitaciones.
 
 **Este análisis constituirá el punto de partida para la fundamentación científica, funcional y tecnológica de OncoData Intelligence Platform.**
+
+## Estado del arte {#sec-estado-arte}
+
+### Objetivos y metodología de la investigación
+
+El estado del arte tiene por objeto caracterizar las soluciones computacionales existentes para la gestión, integración y análisis de datos en oncología de precisión. El estudio se plantea como una revisión técnica y científica estructurada, comparativa y crítica de plataformas representativas del dominio, no como una revisión sistemática exhaustiva de la literatura oncológica.
+
+Su finalidad es establecer una base de conocimiento que permita fundamentar el problema, el alcance funcional y las decisiones arquitectónicas de OncoData. La selección de las plataformas no estará condicionada a priori por una fuente de datos, una arquitectura o una tecnología determinada.
+
+#### Preguntas de investigación
+
+| Dimensión | Pregunta de investigación |
+|---|---|
+| Científica | ¿A qué problemas de investigación oncológica responden las soluciones existentes? |
+| Funcional | ¿Qué servicios ofrecen, a qué usuarios se dirigen y qué casos de uso permiten abordar? |
+| Informacional | ¿Qué datos gestionan, de dónde proceden y mediante qué modelos y mecanismos se integran? |
+| Tecnológica | ¿Qué arquitecturas, tecnologías, estándares y estrategias de procesamiento utilizan? |
+| Crítica | ¿Qué problemas resuelven, qué limitaciones se encuentran documentadas y qué necesidades permanecen abiertas? |
+
+: Preguntas que orientan el análisis del estado del arte. {#tbl-review-questions}
+
+#### Delimitación del universo de estudio y criterios de selección
+
+La cartografía inicial distinguirá las infraestructuras de datos, los servicios de descubrimiento y acceso, las plataformas de integración y análisis, las bases de conocimiento y los entornos de computación científica. Los consorcios productores de datos, los conjuntos de datos y los estándares se identificarán como recursos relacionados, sin atribuirles necesariamente la condición de plataforma.
+
+Se considerarán los recursos pertinentes para los problemas identificados en el apartado anterior. La selección de plataformas centrales atenderá a su relevancia científica, representatividad funcional o arquitectónica, vigencia, disponibilidad de documentación verificable y capacidad de aportar evidencia diferenciada al análisis. Se excluirán del estudio detallado los recursos cuyo propósito quede fuera del dominio delimitado o que no aporten evidencia suficiente para una comparación fundamentada; se registrará el motivo de exclusión. Las plataformas históricas o sustituidas podrán incluirse como antecedentes, pero no se evaluarán como soluciones actualmente operativas sin comprobar su estado.
+
+El análisis se organizará en tres niveles de profundidad:
+
+- **Nivel I — Plataformas centrales:** análisis individual completo de sus dimensiones científica, funcional, informacional y tecnológica.
+- **Nivel II — Plataformas complementarias:** caracterización de capacidades distintivas, relaciones con las plataformas centrales y contribución al ecosistema.
+- **Nivel III — Recursos de referencia:** contextualización de fuentes de datos, consorcios, estándares y herramientas especializadas.
+
+La selección será razonada y se orientará a cubrir funciones y patrones arquitectónicos relevantes, evitando tanto la acumulación de recursos semejantes como la imposición de un número arbitrario de plataformas o fuentes de datos.
+
+#### Estrategia de búsqueda y evaluación de las evidencias
+
+Se combinarán publicaciones científicas indexadas en bases bibliográficas como PubMed y Europe PMC, documentación institucional y técnica, repositorios de código accesibles, registros de versiones y, cuando resulte pertinente, evaluaciones comparativas independientes. Las búsquedas utilizarán combinaciones de términos en inglés relativos a oncología de precisión, integración y armonización de datos, interoperabilidad, infraestructuras, plataformas, farmacogenómica y arquitecturas de procesamiento. Se ampliarán mediante referencias bibliográficas y documentación oficial de los recursos identificados.
+
+Se priorizarán las publicaciones de 2023–2026 en la revisión inicial, sin excluir trabajos fundacionales o antecedentes que sigan siendo pertinentes. La vigencia de una descripción tecnológica se verificará frente a la documentación y las versiones disponibles en la fecha de consulta. Las versiones históricas se distinguirán de las actuales; los desarrollos anunciados no se presentarán como funcionalidades implementadas.
+
+Se registrarán las consultas realizadas, la fecha, los recursos identificados y los motivos de selección. Para las afirmaciones relevantes se conservará la referencia de la evidencia y, cuando corresponda, la versión del recurso al que se refiere. Se distinguirán tres situaciones:
+
+- **Documentada:** capacidad, componente o limitación respaldados por una fuente identificable.
+- **Comprobada:** evidencia obtenida mediante una verificación directa y registrada, por ejemplo, una consulta a una API, una inspección de código o una prueba con datos.
+- **Inferida:** interpretación explícita a partir de evidencias indirectas, que no se presentará como un hecho verificado.
+
+La ausencia de documentación accesible se registrará como información no disponible, sin equipararla a la inexistencia de una funcionalidad. Las publicaciones preliminares y los resultados no validados se identificarán como tales.
+
+#### Protocolo de análisis individual
+
+El estudio de cada plataforma central utilizará una ficha homogénea que permita comparar los resultados sin perder las particularidades de cada solución.
+
+| Bloque de análisis | Criterios |
+|---|---|
+| Identificación y evolución | Institución, propósito, origen, vigencia y versiones relevantes. |
+| Funcionalidad | Usuarios, servicios y casos de uso. |
+| Datos | Procedencia, tipos, formatos, cobertura y granularidad. |
+| Modelo de información | Entidades, relaciones, identificadores y vocabularios. |
+| Integración | Adquisición, transformación, armonización y comparabilidad. |
+| Arquitectura y tecnologías | Componentes, almacenamiento, procesamiento, interfaces y estándares. |
+| Calidad y trazabilidad | Validaciones, procedencia de datos, versionado y reproducibilidad. |
+| Acceso y gobernanza | Mecanismos de acceso, licencias y condiciones de reutilización. |
+| Evaluación crítica | Fortalezas, límites documentados y cuestiones pendientes. |
+| Evidencias | Publicaciones, documentación técnica, versiones y comprobaciones. |
+
+: Marco de análisis comparativo de plataformas. {#tbl-platform-review}
+
+Las representaciones gráficas incluirán mapas del ecosistema, diagramas de arquitectura funcional, flujos de datos y modelos conceptuales de información, en la medida en que la evidencia disponible permita elaborarlos. Se distinguirán las relaciones verificadas de las abstracciones conceptuales. Una matriz transversal permitirá comparar las plataformas atendiendo a sus objetivos y ámbito de aplicación, sin utilizar una clasificación universal de plataformas como mejores o peores.
+
+#### Fases y criterios de finalización
+
+La investigación se desarrollará secuencialmente:
+
+1. Cartografía y clasificación del ecosistema.
+2. Selección justificada de las plataformas centrales y complementarias.
+3. Análisis individual mediante fichas y diagramas.
+4. Comparación transversal de las capacidades, los modelos informacionales y las arquitecturas.
+5. Síntesis crítica de necesidades y oportunidades.
+
+Cada fase producirá un resultado verificable antes de iniciar la siguiente, y la selección se revisará únicamente cuando se identifique una función, un patrón arquitectónico o una cuestión científica relevante que no esté suficientemente representada.
+
+La revisión se considerará suficiente cuando las preguntas de investigación puedan responderse con evidencia trazable, las plataformas seleccionadas estén analizadas bajo criterios comunes y la síntesis permita identificar necesidades concretas que puedan orientar la definición de OncoData. No será necesario agotar todos los recursos disponibles ni demostrar que un problema carece por completo de soluciones; la evaluación de la viabilidad de una propuesta específica se abordará posteriormente.
