@@ -20,3 +20,26 @@ table { font-size: .93rem; }
 table thead th { background: #e9f4f3; color: #155e63; border-bottom: 2px solid #9cc9c6; }
 table td { vertical-align: top; }
 .sidebar-title { color: #155e63; font-weight: 650; }
+
+/* Scoped qualitative comparison matrix. */
+.functional-matrix { overflow-x: auto; margin: 1.5rem 0; }
+.functional-matrix table { min-width: 630px; font-size: .82rem; }
+.functional-matrix table td:first-child { min-width: 165px; }
+.functional-matrix table th:not(:first-child),
+.functional-matrix table td:not(:first-child) { text-align: center; vertical-align: middle; }
+.functional-matrix table td { padding: .36rem .3rem; }
+.functional-matrix .matrix-section {
+  display: block; color: #155e63; font-size: .76rem; font-weight: 700;
+  letter-spacing: .015em;
+}
+.functional-matrix tr:has(.matrix-section) { background: #e9f4f3; }
+.matrix-p, .matrix-s, .matrix-e, .matrix-nd {
+  display: inline-block; border-radius: .35rem; min-width: 2rem;
+  padding: .24rem .46rem; text-align: center; font-weight: 600;
+  font-variant-numeric: tabular-nums; white-space: nowrap;
+}
+.matrix-p { background: #108e83; color: #fff; }
+.matrix-s { background: #9bd4cf; color: #174f4b; }
+.matrix-e { background: #f4e4bd; color: #705017; }
+.matrix-nd { background: #f0f1f2; color: #59636b; }
+.matrix-legend { font-size: .85rem; line-height: 2; margin: .6rem 0; }
