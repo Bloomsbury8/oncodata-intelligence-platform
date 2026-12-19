@@ -228,3 +228,225 @@ CBP: cBioPortal. CMP: Cell Model Passports. PhDB: PharmacoDB. ND no implica nece
 La matriz muestra que las plataformas estudiadas comparten determinadas capacidades, pero presentan diferentes grados de especialización. En particular, permite distinguir entre estrategias de armonización molecular, agregación de datos distribuidos, resolución de entidades, federación y explotación científica.
 
 Asimismo, pone de manifiesto el carácter complementario de los recursos de conocimiento y de computación, que, aun desempeñando funciones esenciales dentro del ecosistema, pueden constituir servicios especializados independientes de las plataformas analíticas.
+
+### 1.2.2 Estrategias de integración y arquitecturas computacionales {#sec-estrategias-integracion-arquitecturas}
+
+La diversidad funcional de las plataformas descritas en el apartado anterior se corresponde con diferentes formas de organizar, integrar, procesar y explotar la información biomédica. Las diferencias entre ellas no se limitan a los tipos de datos que gestionan, sino que afectan a sus modelos de información, sus mecanismos de persistencia, sus estrategias de integración y sus servicios computacionales.
+
+La armonización de datos moleculares, la localización de información distribuida, la identificación de entidades biológicas y la integración de evidencia científica constituyen problemas relacionados, pero no equivalentes. Su resolución implica decisiones arquitectónicas que dependen tanto de las características de los datos como de los objetivos científicos de cada plataforma.
+
+El análisis de las siete plataformas seleccionadas se articula a través de un marco común que permite relacionar los problemas de gestión de datos con las estrategias computacionales empleadas para abordarlos.
+
+![Dimensiones del análisis de las arquitecturas computacionales. El esquema representa responsabilidades funcionales, no una secuencia de ejecución obligatoria.](figures/architecture-analysis-framework.svg){#fig-architecture-analysis-framework width=100%}
+
+Se distingue entre los patrones arquitectónicos (centralización, agregación, federación, armonización o resolución de entidades) y las tecnologías utilizadas para implementarlos. Esta distinción permite analizar soluciones conceptualmente comparables sin identificar una función del sistema con una tecnología concreta, cuya implementación puede evolucionar con el tiempo.
+
+#### Genomic Data Commons (GDC): armonización y gestión centralizada de datos genómicos
+
+El GDC constituye una infraestructura de gestión de datos genómicos y clínicos cuyo objetivo es facilitar la reutilización y comparación de información procedente de diferentes proyectos de investigación oncológica. Entre sus características más relevantes se encuentra la armonización de datos mediante procedimientos bioinformáticos estandarizados y la organización de las entidades y los metadatos asociados mediante un modelo común [@gdc-harmonized; @gdc-model].
+
+La armonización se desarrolla en dos planos complementarios: el computacional, mediante procedimientos de procesamiento molecular y referencias genómicas comunes, y el informacional, mediante la definición de entidades, propiedades, relaciones y criterios de validación. Por ejemplo, el procesamiento de expresión génica utiliza STAR y la referencia GRCh38 [@gdc-mrna].
+
+![Organización de datos, procesamiento y servicios de acceso del GDC.](figures/architecture-gdc.svg){#fig-architecture-gdc width=100%}
+
+El modelo de datos relaciona entidades como casos, muestras, alícuotas y archivos. Los archivos se gestionan separadamente de los metadatos que permiten identificarlos y localizarlos. La API y el portal proporcionan mecanismos de consulta, selección y recuperación de información; el entorno analítico permite realizar determinadas exploraciones sin necesidad de descargar todos los datos [@gdc-dictionary; @gdc-model; @gdc-api; @gdc-analysis].
+
+| Componente | Implementación o estrategia |
+|---|---|
+| Procesamiento molecular | Pipelines bioinformáticos estandarizados; STAR y GRCh38 en el procesamiento de expresión génica. |
+| Modelado y validación | Modelo de datos en grafo, diccionario de datos, esquemas, propiedades y vocabularios. |
+| Persistencia | Gestión de archivos y metadatos indexados; almacenamiento de objetos. |
+| Acceso | API HTTP/REST con respuestas JSON, portal y Data Transfer Tool. |
+
+: Componentes técnicos representativos del GDC [@gdc-harmonized; @gdc-model; @gdc-mrna; @gdc-api]. {#tbl-architecture-gdc}
+
+La armonización computacional permite reducir diferencias introducidas por los procedimientos de procesamiento, pero no elimina por sí misma la variabilidad biológica, experimental o clínica de los estudios.
+
+#### Cancer Data Aggregator (CDA): agregación e integración de información distribuida
+
+El CRDC distribuye la gestión de distintas modalidades de datos entre repositorios especializados. El CDA responde a la dificultad de localizar y relacionar información repartida entre estas infraestructuras, ofreciendo mecanismos de búsqueda transversal a partir de una representación común de entidades y metadatos [@cda-concept; @cda-home].
+
+La integración no consiste necesariamente en trasladar los archivos moleculares originales a un único repositorio, sino en extraer, transformar y relacionar la información que permite identificarlos y recuperarlos. La documentación de septiembre de 2026 incluye seis fuentes: GDC, PDC, IDC, GC, ICDC y CTDC [@cda-home].
+
+![Estrategia de agregación e integración del CDA. Los archivos permanecen vinculados a los recursos que los proporcionan.](figures/architecture-cda.svg){#fig-architecture-cda width=100%}
+
+El modelo permite realizar búsquedas relacionadas con sujetos y archivos, así como recuperar resultados mediante la interfaz interactiva o el cliente cdapython. Los resultados pueden utilizarse posteriormente en entornos de análisis y computación externos [@cda-concept; @cda-search; @cda-home].
+
+| Componente | Implementación o estrategia |
+|---|---|
+| Integración | Procesos ETL y correspondencias entre representaciones de las fuentes. |
+| Modelado | Representaciones comunes de sujetos y archivos; identificadores y vocabularios controlados. |
+| Acceso y consulta | API de consulta, interfaz interactiva y cliente Python (cdapython). |
+| Intercambio | Resultados tabulares, DataFrames y exportación TSV. |
+| Persistencia documentada en R3 (2022) | Tablas de Google BigQuery empleadas en los procesos ETL de aquella implementación. |
+
+: Componentes técnicos representativos del CDA [@cda-home; @cda-concept; @cda-search; @cda-etl-r3]. {#tbl-architecture-cda}
+
+La documentación técnica de la release R3 describe un proceso de extracción, transformación y carga sobre BigQuery. Dicha descripción permite identificar una estrategia arquitectónica concreta, pero no acredita que el almacenamiento interno de todas las versiones posteriores permanezca inalterado. La documentación actual identifica además BigQuery en el flujo de mutaciones del ISB Cancer Gateway in the Cloud (ISB-CGC), que actúa como fuente de datos armonizados para el CDA [@cda-sources].
+
+El CDA ilustra la distinción entre integrar información para descubrir y recuperar datos y armonizar los propios datos moleculares para su comparación científica.
+
+#### cBioPortal: integración clínico-genómica y arquitectura analítica
+
+cBioPortal está orientado a la exploración integrada de datos clínicos y moleculares de cohortes oncológicas. Su funcionamiento requiere transformar conjuntos de datos de procedencias diversas en representaciones compatibles con el modelo de estudios de la plataforma, asociar los perfiles moleculares con los datos clínicos correspondientes y proporcionar servicios de consulta y visualización [@cbio-architecture; @cbio-faq; @cbio-loading].
+
+A diferencia de una infraestructura cuya responsabilidad principal es generar o armonizar datos genómicos, cBioPortal se especializa en organizar datos preparados para su explotación analítica y en enriquecer determinadas observaciones con evidencia procedente de recursos como OncoKB y CIViC.
+
+![Flujo de integración y arquitectura analítica de cBioPortal 7. La incorporación de anotaciones externas es complementaria al flujo principal de los estudios.](figures/architecture-cbioportal.svg){#fig-architecture-cbioportal width=100%}
+
+La versión 7, publicada el 26 de mayo de 2026, introduce ClickHouse como base de datos analítica, con tablas de base y tablas derivadas que favorecen las consultas de la aplicación. La rama 6 permanece como versión de mantenimiento con MySQL; por ello, no todos los despliegues existentes deben identificarse con la arquitectura de la versión 7 [@cbio-news; @cbio-versions; @cbio-clickhouse].
+
+| Componente | Implementación o estrategia |
+|---|---|
+| Ingestión | Formatos de estudio y herramientas de validación e importación; Python (metaImport.py). |
+| Persistencia analítica | ClickHouse en la versión 7; MySQL en la versión 6. |
+| Servicios | Java y Spring; API REST documentada mediante OpenAPI. |
+| Servicios auxiliares | Redis opcional para caché; MongoDB para el servicio de sesiones. |
+| Interfaz | TypeScript, React, MobX y Bootstrap. |
+| Despliegue | Docker Compose; ClickHouse Cloud en la implementación pública documentada. |
+
+: Componentes técnicos representativos de cBioPortal [@cbio-architecture; @cbio-loading; @cbio-clickhouse; @cbio-deployment; @cbio-versions; @cbio-development]. {#tbl-architecture-cbioportal}
+
+El diseño refleja la necesidad de diferenciar los procesos de preparación de datos de los mecanismos orientados a optimizar su consulta. La documentación de agosto de 2026 también incorpora una interfaz conversacional y un servidor MCP (Model Context Protocol) para interactuar con asistentes externos [@cbio-news]. Estos servicios son complementarios a la arquitectura analítica. La integración de cohortes exige además considerar las diferencias en sus criterios de selección, modalidades disponibles y características clínicas.
+
+#### UCSC Xena: federación y exploración multidimensional
+
+UCSC Xena presenta una estrategia de integración basada en servidores de datos (*hubs*) distribuidos, públicos o privados, y una aplicación de exploración que puede consultar conjuntamente datos almacenados en diferentes servidores [@goldman2020; @xena-private].
+
+Los hubs organizan matrices y otros conjuntos de datos que pueden ser consultados desde el navegador. Esto permite combinar, por ejemplo, datos públicos y datos propios de investigación sin que sea necesario trasladar estos últimos a un repositorio público centralizado.
+
+![Arquitectura de exploración federada de UCSC Xena. Los datos públicos y privados se mantienen en sus respectivos hubs.](figures/architecture-xena.svg){#fig-architecture-xena width=100%}
+
+La integración se apoya en representaciones compatibles y correspondencias entre las entidades de los conjuntos de datos. El cliente proporciona visualizaciones que permiten explorar patrones moleculares y clínicos, comparar grupos y estudiar asociaciones y supervivencia. Los repositorios de software documentan la separación entre el servidor, el cliente web y el cliente programático en Python [@xena-client-code; @xena-server-code; @xena-python].
+
+| Componente | Implementación o estrategia |
+|---|---|
+| Distribución | Hubs públicos y privados; consultas distribuidas desde el cliente. |
+| Datos | Matrices y archivos tabulares con identificadores de muestras y variables. |
+| Servidor | Implementación sobre la JVM (repositorio de código). |
+| Cliente web | JavaScript, React, RxJS y HTML Canvas (repositorio de código). |
+| Acceso programático | Consultas HTTP y cliente xenaPython. |
+
+: Componentes técnicos representativos de UCSC Xena [@goldman2020; @xena-private; @xena-client-code; @xena-server-code; @xena-python]. {#tbl-architecture-xena}
+
+La federación proporciona un mecanismo de acceso distribuido, pero no garantiza por sí misma la compatibilidad semántica ni la comparabilidad científica de los datos. La preparación de los conjuntos de datos y la correspondencia entre sus identificadores siguen siendo necesarias [@xena-combine].
+
+#### DepMap: integración de datos moleculares y experimentales
+
+DepMap integra información molecular de modelos de cáncer con datos procedentes de experimentos de perturbación genética y farmacológica. Su objetivo es facilitar el estudio de las dependencias génicas y de las características moleculares asociadas a la vulnerabilidad de determinados modelos tumorales [@depmap-ccle; @depmap-data; @depmap-portal].
+
+Desde la perspectiva de la ingeniería de datos, resulta especialmente relevante la organización de las entidades experimentales. El modelo distingue el paciente de origen, el modelo celular, las condiciones de cultivo, los perfiles ómicos y los experimentos de cribado. Los identificadores de estos niveles permiten vincular la información sin confundir la identidad del modelo con las observaciones realizadas bajo condiciones particulares [@depmap-structure].
+
+![Organización de entidades, procesamiento de datos y explotación científica en DepMap.](figures/architecture-depmap.svg){#fig-architecture-depmap width=100%}
+
+La plataforma distribuye versiones de sus conjuntos de datos y proporciona servicios de exploración de dependencias, perfiles moleculares y otros resultados experimentales. La documentación de sus repositorios permite identificar procedimientos de procesamiento ómico en Python y R, flujos descritos mediante WDL y entornos de ejecución como Terra. El componente Breadbox proporciona servicios para consultar los conjuntos de datos y cuenta con una API REST pública de lectura documentada por el cliente dmx [@depmap-omics-code; @depmap-breadbox; @depmap-dmx].
+
+| Componente | Implementación o estrategia |
+|---|---|
+| Modelado | Identificadores de modelos, condiciones, perfiles ómicos y cribados. |
+| Procesamiento | Python, R, Jupyter, WDL y procedimientos de control de calidad (repositorio de procesamiento ómico). |
+| Ejecución | Terra, Google Cloud y Docker (repositorio de procesamiento ómico). |
+| Servicios de datos | Breadbox; FastAPI, OpenAPI, Celery y Redis en el código del componente; API REST de lectura mediante dmx. |
+| Distribución | Releases de datos y archivos de correspondencias entre entidades. |
+
+: Componentes técnicos representativos de DepMap [@depmap-data; @depmap-structure; @depmap-omics-code; @depmap-breadbox; @depmap-dmx]. {#tbl-architecture-depmap}
+
+La documentación de la API de Breadbox amplía la evidencia utilizada en la matriz funcional del apartado anterior, en la que el acceso programático se había clasificado como no documentado.
+
+La organización y el versionado de los datos experimentales permiten preservar el contexto de las observaciones, aspecto especialmente relevante al integrar perfiles obtenidos mediante diferentes técnicas o bajo distintas condiciones.
+
+#### Cell Model Passports: curación y resolución de entidades biológicas
+
+Cell Model Passports proporciona un registro de modelos de cáncer que reúne información relativa a su origen, caracterización molecular y funcional y correspondencia con recursos externos. Su función principal es facilitar la identificación inequívoca de modelos que pueden aparecer representados mediante diferentes denominaciones e identificadores en distintos conjuntos de datos [@cmp-institute; @vandermeer2019].
+
+![Organización de entidades, curación de identificadores y acceso a Cell Model Passports.](figures/architecture-cmp.svg){#fig-architecture-cmp width=100%}
+
+El registro permite establecer relaciones entre pacientes, muestras y modelos, conservar atributos de caracterización y relacionar identificadores de recursos diferentes. Un ejemplo es la línea celular CCK-81, identificada en Cell Model Passports como SIDM00487, en DepMap como ACH-000963, en Cellosaurus como CVCL_2873 y en COSMIC como 1240123 [@cmp-cck81].
+
+![Correspondencias de identificadores de la línea celular CCK-81. Las líneas discontinuas representan equivalencia de identidad, no transferencia de datos ni igualdad de condiciones experimentales.](figures/architecture-cmp-crosswalk.svg){#fig-architecture-cmp-crosswalk width=100%}
+
+| Componente | Implementación o estrategia |
+|---|---|
+| Modelado | Entidades relacionadas de paciente, muestra y modelo. |
+| Curación | Normalización de atributos, correspondencias entre identificadores y vinculación de datos externos. |
+| Acceso actual documentado | API 2.0, REST, JSON:API y especificación OpenAPI. |
+| Arquitectura publicada en 2019 | PostgreSQL, almacenamiento de objetos S3, Python, Flask, SQLAlchemy, React y Bootstrap. |
+
+: Componentes técnicos representativos de Cell Model Passports [@cmp-api; @cmp-cck81; @vandermeer2019]. {#tbl-architecture-cmp}
+
+Las tecnologías de persistencia y desarrollo identificadas en la publicación de 2019 describen la arquitectura de aquella implementación; la documentación pública de la API actual no permite verificar que todos esos componentes permanezcan sin cambios.
+
+La resolución de entidades constituye una condición necesaria para integrar información de diferentes fuentes, pero identificar un mismo modelo celular no implica que los experimentos realizados sobre él sean directamente comparables.
+
+#### PharmacoDB: integración y armonización farmacogenómica
+
+PharmacoDB aborda la integración de conjuntos de datos de farmacogenómica preclínica procedentes de diferentes estudios. La comparación de respuestas a fármacos requiere resolver las correspondencias entre modelos celulares y compuestos, representar las condiciones experimentales y armonizar las métricas de sensibilidad [@feizi2022; @pharmacodb-docs].
+
+La arquitectura publicada de PharmacoDB 2.0 describe una cadena de procesamiento que combina la generación de objetos de datos estandarizados, la extracción y transformación de información, su carga en una base de datos relacional y su publicación mediante servicios de consulta.
+
+![Arquitectura de integración farmacogenómica de PharmacoDB 2.0 descrita en 2022. Los componentes tecnológicos corresponden a la implementación publicada, no necesariamente al despliegue actual.](figures/architecture-pharmacodb.svg){#fig-architecture-pharmacodb width=100%}
+
+En esta implementación, ORCESTRA permite generar objetos PharmacoSet mediante procesos reproducibles; PharmacoDI articula el ETL de datos, que se enriquecen con identificadores y anotaciones de recursos como Cellosaurus y ChEMBL. La aplicación facilita la consulta de curvas de respuesta, métricas de sensibilidad y asociaciones farmacogenómicas [@feizi2022; @pharmacodi-code; @pharmacodb-docs].
+
+| Componente | Implementación publicada en 2022 |
+|---|---|
+| Procesamiento y representación | R, PharmacoGx y objetos PharmacoSet; ORCESTRA/Pachyderm. |
+| ETL y calidad | rPharmacoDI (R), PharmacoDI (Python), Datatable, Snakemake y SQLAlchemy. |
+| Armonización de entidades | Correspondencias entre modelos, compuestos y estudios; Cellosaurus y ChEMBL. |
+| Persistencia | MySQL en Microsoft Azure. |
+| Servicios y acceso | Node.js, Express y GraphQL. |
+| Reproducibilidad | Objetos versionados y procedencia vinculada a depósitos con DOI (Zenodo). |
+
+: Componentes técnicos representativos de PharmacoDB 2.0 [@feizi2022; @pharmacodi-code]. {#tbl-architecture-pharmacodb}
+
+La documentación funcional actual acredita las capacidades de consulta y exploración, pero no permite confirmar la continuidad de todos los componentes de la arquitectura publicada en 2022.
+
+La armonización de datos de respuesta farmacológica presenta además dificultades científicas que no se resuelven únicamente mediante la correspondencia de identificadores. Las curvas dosis-respuesta, los intervalos de concentración y la definición de las métricas condicionan la comparabilidad de los resultados entre estudios [@chen2026].
+
+#### Análisis comparativo de estrategias computacionales
+
+Las plataformas analizadas representan aproximaciones complementarias a los problemas de gestión e integración de datos. Aunque sus capacidades funcionales presentan solapamientos, sus arquitecturas ponen el énfasis en diferentes aspectos de la transformación de información biomédica en información utilizable para la investigación.
+
+| Plataforma | Problema predominante | Estrategia computacional |
+|---|---|---|
+| GDC | Heterogeneidad de datos genómicos y clínicos | Armonización computacional y repositorio gestionado con modelo común. |
+| CDA | Fragmentación de información entre repositorios | Agregación de metadatos y modelo de consulta transversal. |
+| cBioPortal | Exploración conjunta de datos clínicos y moleculares | ETL de estudios, persistencia analítica y servicios especializados. |
+| UCSC Xena | Distribución de datos entre servidores | Federación y análisis integrado desde el cliente. |
+| DepMap | Heterogeneidad molecular y experimental | Procesamiento, versionado y modelado de condiciones y perfiles. |
+| Cell Model Passports | Identidad de los modelos biológicos | Registro curado y resolución de entidades. |
+| PharmacoDB | Comparabilidad de estudios farmacogenómicos | Estandarización de datos, resolución de entidades y ETL. |
+
+: Relación entre problemas de gestión de datos y estrategias computacionales de las plataformas. {#tbl-computational-strategies}
+
+El análisis permite distinguir tres dimensiones complementarias: la organización y el acceso a las fuentes de datos, la integración estructural y semántica de la información y su preparación para la explotación científica.
+
+![Dimensiones complementarias de integración y explotación de datos en las plataformas analizadas.](figures/architecture-strategies-synthesis.svg){#fig-architecture-strategies-synthesis width=100%}
+
+La integración puede producirse, por tanto, en diferentes niveles del sistema. Una plataforma puede resolver el acceso a datos distribuidos sin armonizar sus observaciones experimentales, mientras que otra puede especializarse en establecer correspondencias entre entidades o en procesar datos para permitir determinadas comparaciones científicas.
+
+#### Convergencia tecnológica de las plataformas
+
+El análisis de las implementaciones revela la coexistencia de tecnologías de ingeniería de datos, desarrollo de software, bioinformática y análisis científico. Resulta especialmente relevante su articulación en torno a problemas concretos, más que la identificación aislada de lenguajes, herramientas o servicios.
+
+La tabla sintetiza las tecnologías y mecanismos documentados en las siete plataformas estudiadas. Distingue las implementaciones históricas publicadas (**H**, con el año correspondiente) de los componentes identificados en repositorios de código (**R**), que no acreditan necesariamente el despliegue en producción. Las demás entradas se apoyan en la documentación funcional o técnica consultada. No constituye un inventario exhaustivo de dependencias ni una prescripción de tecnologías para OncoData.
+
+| Ámbito tecnológico | Tecnologías y mecanismos identificados | Plataformas de referencia | Finalidad |
+|---|---|---|---|
+| Lenguajes y procesamiento bioinformático | STAR y referencia GRCh38; Python; R, PharmacoGx y PharmacoSet | GDC (STAR/GRCh38) [@gdc-mrna]; DepMap (Python y R; repositorio) [@depmap-omics-code]; PharmacoDB (R/Python, PharmacoGx/PharmacoSet; H 2022) [@feizi2022] | Procesamiento molecular, transformaciones de datos y representación de resultados. |
+| Ingestión e integración | ETL, esquemas de importación, metaImport.py, rPharmacoDI/PharmacoDI, Datatable y SQLAlchemy | CDA (ETL, H 2022) [@cda-etl-r3]; cBioPortal (validación e importación Python) [@cbio-loading]; PharmacoDB (ETL R/Python, Datatable y SQLAlchemy, H 2022) [@feizi2022; @pharmacodi-code] | Adquirir, validar, transformar e integrar datos heterogéneos. |
+| Orquestación de procesos | WDL (descripción de workflows); Snakemake (gestión de workflows); ORCESTRA/Pachyderm; Celery (ejecución de tareas) | DepMap (WDL y Celery, R) [@depmap-omics-code; @depmap-breadbox]; PharmacoDB (Snakemake y ORCESTRA/Pachyderm, H 2022) [@feizi2022; @pharmacodi-code] | Automatizar procesamiento, controlar dependencias y facilitar la reproducción. |
+| Modelado e interoperabilidad | Modelo en grafo, diccionarios y esquemas; entidades comunes; correspondencias de identificadores y vocabularios | GDC (grafo/diccionario) [@gdc-model; @gdc-dictionary]; CDA (sujetos/archivos y vocabularios) [@cda-home]; DepMap (modelos/condiciones/perfiles) [@depmap-structure]; CMP y PharmacoDB (identificadores y anotaciones) [@cmp-api; @feizi2022] | Representar entidades y relaciones, asegurar consistencia y permitir integración semántica. |
+| Bases de datos analíticas y relacionales | ClickHouse, MySQL, BigQuery, PostgreSQL | cBioPortal (ClickHouse v7, MySQL v6) [@cbio-versions; @cbio-clickhouse]; CDA (BigQuery, H 2022; también en el flujo de mutaciones ISB-CGC) [@cda-etl-r3; @cda-sources]; CMP (PostgreSQL, H 2019) [@vandermeer2019]; PharmacoDB (MySQL, H 2022) [@feizi2022] | Persistir información estructurada y optimizar consultas según las necesidades del sistema. |
+| Almacenamiento y servicios auxiliares | Almacenamiento de objetos, metadatos indexados; S3; Redis; MongoDB; Breadbox | GDC (archivos/metadatos) [@gdc-model]; CMP (S3, H 2019) [@vandermeer2019]; cBioPortal (Redis opcional y MongoDB para sesiones) [@cbio-architecture; @cbio-deployment]; DepMap (Breadbox y Redis para workers, R) [@depmap-breadbox] | Gestionar archivos, indexación y acceso a datasets; separar caché y sesiones de la persistencia analítica. |
+| Federación de datos | Hubs públicos y privados; consultas distribuidas desde el navegador | UCSC Xena [@goldman2020; @xena-private] | Consultar conjuntamente datos conservados en diferentes servidores. |
+| Backend y servicios de aplicación | Java/Spring; JVM; Python/FastAPI; Python/Flask y SQLAlchemy; Node.js/Express | cBioPortal (Java/Spring) [@cbio-architecture]; UCSC Xena (JVM, R) [@xena-server-code]; DepMap (FastAPI, R) [@depmap-breadbox]; CMP (Flask/SQLAlchemy, H 2019) [@vandermeer2019]; PharmacoDB (Node.js/Express, H 2022) [@feizi2022] | Implementar lógica de aplicación y servicios de consulta y recuperación de información. |
+| Interfaces programáticas | HTTP/REST, JSON, OpenAPI, JSON:API, API de consulta, GraphQL, MCP | GDC (REST/JSON) [@gdc-api]; cBioPortal (REST/OpenAPI y servidor MCP) [@cbio-architecture; @cbio-news]; CDA (API de consulta) [@cda-home]; Xena (HTTP) [@xena-python]; DepMap (REST de lectura; OpenAPI, R) [@depmap-dmx; @depmap-breadbox]; CMP (REST/JSON:API/OpenAPI) [@cmp-api]; PharmacoDB (GraphQL, H 2022) [@feizi2022] | Facilitar la interoperabilidad y reutilización programática. |
+| Clientes científicos e intercambio | cdapython, xenaPython, dmx; Jupyter, DataFrames, TSV y matrices | CDA (cdapython y resultados tabulares) [@cda-home]; Xena (xenaPython y matrices) [@xena-python; @goldman2020]; DepMap (dmx y Jupyter en el procesamiento ómico) [@depmap-dmx; @depmap-omics-code]; cBioPortal (formatos de estudio) [@cbio-loading] | Consumir datos desde entornos de análisis y facilitar su transformación posterior. |
+| Desarrollo de interfaces y visualización | JavaScript, TypeScript, React, MobX, Bootstrap, RxJS y HTML Canvas | cBioPortal (TypeScript/React/MobX/Bootstrap) [@cbio-architecture; @cbio-development]; Xena (JavaScript/React/RxJS/Canvas, R) [@xena-client-code]; CMP (React/Bootstrap, H 2019) [@vandermeer2019] | Explorar datos, representar resultados científicos e interactuar con servicios analíticos. |
+| Infraestructura de ejecución y despliegue | Docker, Docker Compose, Terra, Google Cloud, ClickHouse Cloud, Microsoft Azure | DepMap (Docker/Terra/Google Cloud, R) [@depmap-omics-code]; cBioPortal (Docker Compose y ClickHouse Cloud) [@cbio-deployment; @cbio-clickhouse]; PharmacoDB (MySQL en Azure, H 2022) [@feizi2022] | Gestionar entornos de ejecución, recursos computacionales, despliegues y servicios de datos. |
+| Trazabilidad, control de calidad y reproducibilidad | Validación de esquemas y datos; releases; identificadores de entidades y experimentos; DOI (Zenodo) | GDC (validación y procedencia) [@gdc-dictionary; @gdc-harmonized]; cBioPortal (validación de estudios) [@cbio-loading]; DepMap (releases y entidades) [@depmap-data; @depmap-structure]; CMP (identificadores) [@cmp-api]; PharmacoDB (objetos y DOI, H 2022) [@feizi2022] | Preservar el contexto de los datos, su procedencia y la reproducibilidad de los resultados. |
+
+: Síntesis de tecnologías y mecanismos computacionales documentados en las plataformas de referencia. H: implementación histórica publicada; R: componente identificado en el repositorio de código. CMP: Cell Model Passports. {#tbl-platform-technology-convergence}
+
+La convergencia tecnológica observada pone de manifiesto la estrecha relación entre el procesamiento bioinformático, la ingeniería de datos, el desarrollo de servicios computacionales y la explotación científica de información. La selección de tecnologías para una nueva solución debe atender a los problemas que pretende resolver, a las características de sus datos y a las exigencias de calidad, interoperabilidad y evolución del sistema, evitando identificar la complejidad tecnológica con el valor científico de la solución.
