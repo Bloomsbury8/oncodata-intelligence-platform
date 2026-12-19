@@ -12,6 +12,8 @@ book:
 filters:
   - at: post-render
     path: design/diagrams.lua
+  - at: post-render
+    path: design/editorial.lua
 
 lang: es
 bibliography: references.bib
@@ -20,6 +22,8 @@ number-depth: 2
 format:
   html:
     theme: [cosmo, design/tokens.scss, oncodata-editorial.scss]
+    template-partials:
+      - design/title-block.html
     toc: true
     toc-depth: 3
     link-external-newwindow: true

@@ -23,6 +23,19 @@ pero la presentación procede de los mismos tokens. Una modificación sustancial
 del tamaño de letra en las escenas de composición libre requiere comprobar
 también sus posiciones (no se reordenan automáticamente los mapas o el Venn).
 
+## Cabecera y jerarquía editorial
+
+El nombre del proyecto se obtiene de `book.title` en `_quarto.yml`. El filtro
+`editorial.lua` lo pasa a la plantilla parcial `title-block.html` para mostrarlo
+antes del título de cada capítulo. En la portada se utiliza directamente su H1,
+sin repetir el nombre. La plantilla conserva los campos estándar de subtítulo,
+categorías, descripción y metadatos de Quarto. No se requiere editar los QMD.
+
+Los tamaños de capítulo, sección, subsección, apartado, pies de figura y tablas
+se definen en los mismos tokens que los tamaños de las tarjetas y el texto
+general. Se conserva la escala específica de impresión y la de los SVG
+autónomos; las figuras HTML utilizan la escala editorial compartida.
+
 ## Cambiar el estilo
 
 Desde la raíz del repositorio:
