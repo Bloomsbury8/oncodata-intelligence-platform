@@ -109,17 +109,13 @@ Este ecosistema no está constituido por soluciones independientes. Su funcionam
 
 Un ejemplo representativo de esta evolución es el *Cancer Research Data Commons* (CRDC) del National Cancer Institute (NCI), que articula repositorios especializados, modelos de datos, servicios de acceso, mecanismos de interoperabilidad e infraestructuras de computación en la nube dentro de un mismo ecosistema de investigación [@wang2024; @crdc-about].
 
-#### Clasificación funcional del ecosistema
+#### Organización del ecosistema según el contexto científico
 
-Atendiendo a su contribución a la investigación oncológica, pueden distinguirse seis grandes ámbitos funcionales.
+Atendiendo a su contribución a la investigación oncológica, pueden distinguirse seis grandes ámbitos funcionales: generación de datos, gestión y armonización, agregación e integración, exploración y análisis, gestión del conocimiento e infraestructuras de computación.
 
-![Principales responsabilidades funcionales dentro del ecosistema de datos en oncología de precisión.](figures/ecosystem-functional-classification.svg){#fig-ecosystem-functional-classification width=100%}
-
-Esta clasificación no establece categorías mutuamente excluyentes. Una misma plataforma puede desarrollar varias funciones, integrarlas dentro de una arquitectura común o delegar parte de ellas en servicios externos.
+Estos ámbitos no constituyen categorías mutuamente excluyentes. Una misma plataforma puede desarrollar varias funciones, integrarlas dentro de una arquitectura común o delegar parte de ellas en servicios externos.
 
 Asimismo, es necesario distinguir entre los programas de investigación que generan información y las plataformas que proporcionan los mecanismos computacionales para gestionarla, integrarla y explotarla.
-
-#### Organización del ecosistema según el contexto científico
 
 Las relaciones entre los componentes del ecosistema adquieren características diferentes en función de la naturaleza de los datos y de los objetivos de investigación. En particular, resulta conveniente distinguir entre la investigación clínico-genómica y la investigación preclínica.
 
@@ -165,9 +161,11 @@ La selección no pretende establecer un inventario exhaustivo de plataformas, si
 
 #### Análisis funcional comparativo
 
-Para caracterizar las plataformas seleccionadas se establece un marco común de análisis que distingue sus responsabilidades y capacidades funcionales.
+Para caracterizar las plataformas seleccionadas, el marco de análisis funcional relaciona las responsabilidades generales del ecosistema con las dimensiones y capacidades computacionales que se examinan en la matriz.
 
-![Marco de análisis funcional de las plataformas.](figures/functional-analysis-framework.svg){#fig-functional-analysis-framework width=100%}
+![Relación entre las responsabilidades del ecosistema y las dimensiones del análisis funcional comparativo.](figures/functional-analysis-framework.svg){#fig-functional-analysis-framework width=100%}
+
+Estas correspondencias son orientativas y no excluyentes. El descubrimiento y el acceso, por ejemplo, son capacidades transversales a la gestión, la integración y la exploración de datos. La generación de datos constituye el contexto de procedencia de la información, pero no se evalúa como una capacidad independiente en la matriz.
 
 La evaluación distingue las capacidades principales de una plataforma de aquellas que desempeñan una función complementaria. Asimismo, permite señalar la dependencia de servicios externos y las capacidades que no han podido identificarse en la documentación consultada.
 
