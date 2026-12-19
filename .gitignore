@@ -1,7 +1,7 @@
 # Quarto: rendered output and local cache
-/_book/
-/.quarto/
-/_freeze/
+/docs/_book/
+/docs/.quarto/
+/docs/_freeze/
 *_files/
 # RStudio and R session state
 .Rproj.user/

@@ -14,7 +14,7 @@ El desarrollo de las tecnologías de secuenciación, los estudios multiómicos, 
 
 La revisión de @liu2026 destaca la importancia de integrar información procedente de diferentes niveles moleculares con otras modalidades de datos, como la información clínica y las imágenes médicas, para avanzar hacia una comprensión sistémica de los procesos tumorales.
 
-![Relación entre la complejidad biológica del cáncer, la generación de datos y su integración computacional.](../figures/precision-oncology.svg){#fig-precision-oncology width=95%}
+![Relación entre la complejidad biológica del cáncer, la generación de datos y su integración computacional.](figures/precision-oncology.svg){#fig-precision-oncology width=95%}
 
 En este escenario, los datos no constituyen únicamente un producto derivado de la actividad experimental y clínica, sino uno de los recursos fundamentales sobre los que se articula la investigación oncológica contemporánea.
 
@@ -42,7 +42,7 @@ Junto a esta diversidad informacional, existe una distinción fundamental entre 
 
 Ambos contextos son complementarios, pero presentan objetivos, unidades de observación y limitaciones diferentes.
 
-![Contextos de generación de datos en investigación oncológica.](../figures/research-contexts.svg){#fig-research-contexts width=95%}
+![Contextos de generación de datos en investigación oncológica.](figures/research-contexts.svg){#fig-research-contexts width=95%}
 
 La integración de información procedente de estos ámbitos puede contribuir al estudio de mecanismos de enfermedad, la identificación de biomarcadores y el análisis de la respuesta a tratamientos. Sin embargo, los resultados obtenidos en modelos preclínicos no son directamente extrapolables a pacientes y requieren procesos específicos de validación.
 
@@ -77,7 +77,7 @@ En el ámbito farmacogenómico, @chen2026 analizan cómo las diferencias en los 
 
 Estos ejemplos ilustran una distinción fundamental: **la accesibilidad de los datos no garantiza por sí sola su interoperabilidad ni su comparabilidad científica**.
 
-![Dimensiones progresivas de la integración de datos. Modelo conceptual; no constituye un estándar formal.](../figures/integration-levels.svg){#fig-integration-levels width=95%}
+![Dimensiones progresivas de la integración de datos. Modelo conceptual; no constituye un estándar formal.](figures/integration-levels.svg){#fig-integration-levels width=95%}
 
 ### Convergencia entre bioinformática, ingeniería de datos y ciencia de datos
 
@@ -87,7 +87,7 @@ La bioinformática aporta métodos para procesar, caracterizar e interpretar los
 
 Estas disciplinas dependen a su vez de principios y prácticas de ingeniería del software que permitan construir sistemas mantenibles, verificables y extensibles.
 
-![Convergencia disciplinar en el desarrollo de sistemas computacionales para la investigación oncológica.](../figures/convergence.svg){#fig-convergence width=95%}
+![Convergencia disciplinar en el desarrollo de sistemas computacionales para la investigación oncológica.](figures/convergence.svg){#fig-convergence width=95%}
 
 En este contexto, resultan especialmente relevantes los principios FAIR —*Findability, Accessibility, Interoperability and Reusability*—, formulados por @wilkinson2016, que proporcionan un marco conceptual para orientar la gestión y reutilización de recursos científicos digitales, extensible a los métodos y flujos computacionales empleados para su procesamiento.
 

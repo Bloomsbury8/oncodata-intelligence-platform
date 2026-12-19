@@ -6,7 +6,7 @@ book:
   title: "OncoData Intelligence Platform"
   chapters:
     - index.qmd
-    - docs/context-and-motivation.qmd
+    - context-and-motivation.qmd
     - references.qmd
 
 lang: es
