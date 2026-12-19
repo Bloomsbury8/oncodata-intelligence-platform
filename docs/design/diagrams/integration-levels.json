@@ -1,0 +1,397 @@
+{
+  "type": "scene",
+  "viewBox": "0 0 880 540",
+  "label": "Figura 1.3: Dimensiones progresivas de la integración de datos",
+  "elements": [
+    {
+      "tag": "defs",
+      "children": [
+        {
+          "tag": "filter",
+          "attrs": {
+            "id": "f13-card-shadow",
+            "x": "-6%",
+            "y": "-6%",
+            "width": "112%",
+            "height": "118%"
+          },
+          "children": [
+            {
+              "tag": "feDropShadow",
+              "attrs": {
+                "dx": "0",
+                "dy": "2",
+                "stdDeviation": "3.5",
+                "flood-color": "$ink-primary",
+                "flood-opacity": "0.08"
+              }
+            }
+          ]
+        },
+        {
+          "tag": "marker",
+          "attrs": {
+            "id": "f13-arrow-slate",
+            "viewBox": "0 0 10 10",
+            "refX": "8.5",
+            "refY": "5",
+            "markerWidth": "6.5",
+            "markerHeight": "6.5",
+            "orient": "auto-start-reverse"
+          },
+          "children": [
+            {
+              "tag": "path",
+              "attrs": {
+                "d": "M 0 1.3 L 9 5 L 0 8.7 z",
+                "fill": "$ink-muted"
+              }
+            }
+          ]
+        },
+        {
+          "tag": "marker",
+          "attrs": {
+            "id": "f13-arrow-green",
+            "viewBox": "0 0 10 10",
+            "refX": "8.5",
+            "refY": "5",
+            "markerWidth": "6.5",
+            "markerHeight": "6.5",
+            "orient": "auto-start-reverse"
+          },
+          "children": [
+            {
+              "tag": "path",
+              "attrs": {
+                "d": "M 0 1.3 L 9 5 L 0 8.7 z",
+                "fill": "$d-green-ink"
+              }
+            }
+          ]
+        },
+        {
+          "tag": "marker",
+          "attrs": {
+            "id": "f13-arrow-orange",
+            "viewBox": "0 0 10 10",
+            "refX": "8.5",
+            "refY": "5",
+            "markerWidth": "6.5",
+            "markerHeight": "6.5",
+            "orient": "auto-start-reverse"
+          },
+          "children": [
+            {
+              "tag": "path",
+              "attrs": {
+                "d": "M 0 1.3 L 9 5 L 0 8.7 z",
+                "fill": "$d-orange-ink"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "rect",
+      "attrs": {
+        "x": "0",
+        "y": "0",
+        "width": "880",
+        "height": "540",
+        "fill": "$bg-canvas"
+      }
+    },
+    {
+      "component": "frame",
+      "id": "f13-c0",
+      "box": [
+        28,
+        26,
+        824,
+        76
+      ],
+      "accent": "neutral",
+      "variant": "step",
+      "band": 78,
+      "shadowId": "f13-card-shadow"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "67",
+        "y": "71",
+        "text-anchor": "middle",
+        "font-family": "@mono",
+        "font-size": "@step",
+        "font-weight": "700",
+        "fill": "$d-fg"
+      },
+      "text": "01"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "128",
+        "y": "60",
+        "font-family": "@sans",
+        "font-size": "@body",
+        "font-weight": "700",
+        "fill": "$ink-primary"
+      },
+      "text": "Accesibilidad"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "128",
+        "y": "83",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "¿Podemos localizar y obtener los datos?"
+    },
+    {
+      "tag": "path",
+      "attrs": {
+        "d": "M 440 102 L 440 124",
+        "stroke": "$ink-muted",
+        "stroke-width": "1.9",
+        "fill": "none",
+        "marker-end": "url(#f13-arrow-slate)"
+      }
+    },
+    {
+      "component": "frame",
+      "id": "f13-c1",
+      "box": [
+        28,
+        128,
+        824,
+        76
+      ],
+      "accent": "storage",
+      "variant": "step",
+      "band": 78,
+      "shadowId": "f13-card-shadow"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "67",
+        "y": "173",
+        "text-anchor": "middle",
+        "font-family": "@mono",
+        "font-size": "@step",
+        "font-weight": "700",
+        "fill": "$ink-deep"
+      },
+      "text": "02"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "128",
+        "y": "162",
+        "font-family": "@sans",
+        "font-size": "@body",
+        "font-weight": "700",
+        "fill": "$d-cyan-ink"
+      },
+      "text": "Interoperabilidad sintáctica"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "128",
+        "y": "185",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "¿Pueden procesarse mediante estructuras compatibles?"
+    },
+    {
+      "tag": "path",
+      "attrs": {
+        "d": "M 440 204 L 440 226",
+        "stroke": "$ink-muted",
+        "stroke-width": "1.9",
+        "fill": "none",
+        "marker-end": "url(#f13-arrow-slate)"
+      }
+    },
+    {
+      "component": "frame",
+      "id": "f13-c2",
+      "box": [
+        28,
+        230,
+        824,
+        76
+      ],
+      "accent": "input",
+      "variant": "step",
+      "band": 78,
+      "shadowId": "f13-card-shadow"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "67",
+        "y": "275",
+        "text-anchor": "middle",
+        "font-family": "@mono",
+        "font-size": "@step",
+        "font-weight": "700",
+        "fill": "$ink-deep"
+      },
+      "text": "03"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "128",
+        "y": "264",
+        "font-family": "@sans",
+        "font-size": "@body",
+        "font-weight": "700",
+        "fill": "$d-purple-ink"
+      },
+      "text": "Interoperabilidad semántica"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "128",
+        "y": "287",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "¿Las entidades y variables tienen significados compatibles?"
+    },
+    {
+      "tag": "path",
+      "attrs": {
+        "d": "M 440 306 L 440 328",
+        "stroke": "$ink-muted",
+        "stroke-width": "1.9",
+        "fill": "none",
+        "marker-end": "url(#f13-arrow-slate)"
+      }
+    },
+    {
+      "component": "frame",
+      "id": "f13-c3",
+      "box": [
+        28,
+        332,
+        824,
+        76
+      ],
+      "accent": "service",
+      "variant": "step",
+      "band": 78,
+      "shadowId": "f13-card-shadow"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "67",
+        "y": "377",
+        "text-anchor": "middle",
+        "font-family": "@mono",
+        "font-size": "@step",
+        "font-weight": "700",
+        "fill": "$ink-deep"
+      },
+      "text": "04"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "128",
+        "y": "366",
+        "font-family": "@sans",
+        "font-size": "@body",
+        "font-weight": "700",
+        "fill": "$d-orange-ink"
+      },
+      "text": "Comparabilidad científica"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "128",
+        "y": "389",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "¿Los datos permiten realizar comparaciones válidas?"
+    },
+    {
+      "tag": "path",
+      "attrs": {
+        "d": "M 440 408 L 440 430",
+        "stroke": "$ink-muted",
+        "stroke-width": "1.9",
+        "fill": "none",
+        "marker-end": "url(#f13-arrow-slate)"
+      }
+    },
+    {
+      "component": "frame",
+      "id": "f13-c4",
+      "box": [
+        28,
+        434,
+        824,
+        76
+      ],
+      "accent": "integration",
+      "variant": "step",
+      "band": 78,
+      "shadowId": "f13-card-shadow"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "67",
+        "y": "479",
+        "text-anchor": "middle",
+        "font-family": "@mono",
+        "font-size": "@step",
+        "font-weight": "700",
+        "fill": "$ink-deep"
+      },
+      "text": "05"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "128",
+        "y": "468",
+        "font-family": "@sans",
+        "font-size": "@body",
+        "font-weight": "700",
+        "fill": "$d-green-ink"
+      },
+      "text": "Reutilización fiable"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "128",
+        "y": "491",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "¿Pueden sustentar nuevos análisis verificables?"
+    }
+  ]
+}

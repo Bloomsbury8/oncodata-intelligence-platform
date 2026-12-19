@@ -1,0 +1,303 @@
+{
+  "type": "scene",
+  "viewBox": "0 0 880 398",
+  "label": "Figura 1.2: Contextos de generación de datos en investigación oncológica",
+  "elements": [
+    {
+      "tag": "defs",
+      "children": [
+        {
+          "tag": "filter",
+          "attrs": {
+            "id": "f12-card-shadow",
+            "x": "-6%",
+            "y": "-6%",
+            "width": "112%",
+            "height": "118%"
+          },
+          "children": [
+            {
+              "tag": "feDropShadow",
+              "attrs": {
+                "dx": "0",
+                "dy": "2",
+                "stdDeviation": "3.5",
+                "flood-color": "$ink-primary",
+                "flood-opacity": "0.08"
+              }
+            }
+          ]
+        },
+        {
+          "tag": "marker",
+          "attrs": {
+            "id": "f12-arrow-slate",
+            "viewBox": "0 0 10 10",
+            "refX": "8.5",
+            "refY": "5",
+            "markerWidth": "6.5",
+            "markerHeight": "6.5",
+            "orient": "auto-start-reverse"
+          },
+          "children": [
+            {
+              "tag": "path",
+              "attrs": {
+                "d": "M 0 1.3 L 9 5 L 0 8.7 z",
+                "fill": "$ink-muted"
+              }
+            }
+          ]
+        },
+        {
+          "tag": "marker",
+          "attrs": {
+            "id": "f12-arrow-green",
+            "viewBox": "0 0 10 10",
+            "refX": "8.5",
+            "refY": "5",
+            "markerWidth": "6.5",
+            "markerHeight": "6.5",
+            "orient": "auto-start-reverse"
+          },
+          "children": [
+            {
+              "tag": "path",
+              "attrs": {
+                "d": "M 0 1.3 L 9 5 L 0 8.7 z",
+                "fill": "$d-green-ink"
+              }
+            }
+          ]
+        },
+        {
+          "tag": "marker",
+          "attrs": {
+            "id": "f12-arrow-orange",
+            "viewBox": "0 0 10 10",
+            "refX": "8.5",
+            "refY": "5",
+            "markerWidth": "6.5",
+            "markerHeight": "6.5",
+            "orient": "auto-start-reverse"
+          },
+          "children": [
+            {
+              "tag": "path",
+              "attrs": {
+                "d": "M 0 1.3 L 9 5 L 0 8.7 z",
+                "fill": "$d-orange-ink"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "rect",
+      "attrs": {
+        "x": "0",
+        "y": "0",
+        "width": "880",
+        "height": "398",
+        "fill": "$bg-canvas"
+      }
+    },
+    {
+      "tag": "path",
+      "attrs": {
+        "d": "M 228 182 L 228 214 L 440 214 L 440 238",
+        "stroke": "$ink-muted",
+        "stroke-width": "1.9",
+        "fill": "none",
+        "marker-end": "url(#f12-arrow-slate)"
+      }
+    },
+    {
+      "tag": "path",
+      "attrs": {
+        "d": "M 652 182 L 652 214 L 440 214",
+        "stroke": "$ink-muted",
+        "stroke-width": "1.9",
+        "fill": "none"
+      }
+    },
+    {
+      "component": "frame",
+      "id": "f12-c1",
+      "box": [
+        36,
+        28,
+        384,
+        154
+      ],
+      "accent": "analysis",
+      "variant": "header",
+      "band": 43,
+      "shadowId": "f12-card-shadow"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "228",
+        "y": "56",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@body",
+        "font-weight": "700",
+        "fill": "$ink-deep"
+      },
+      "text": "Investigación clínica"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "228",
+        "y": "102",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "Pacientes y tumores"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "228",
+        "y": "130",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "Biopsias y muestras"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "228",
+        "y": "158",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "Seguimiento clínico"
+    },
+    {
+      "component": "frame",
+      "id": "f12-c2",
+      "box": [
+        460,
+        28,
+        384,
+        154
+      ],
+      "accent": "storage",
+      "variant": "header",
+      "band": 43,
+      "shadowId": "f12-card-shadow"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "652",
+        "y": "56",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@body",
+        "font-weight": "700",
+        "fill": "$ink-deep"
+      },
+      "text": "Investigación preclínica"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "652",
+        "y": "102",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "Líneas celulares"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "652",
+        "y": "130",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "Organoides"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "652",
+        "y": "158",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "Otros modelos experimentales"
+    },
+    {
+      "component": "frame",
+      "id": "f12-c3",
+      "box": [
+        136,
+        242,
+        608,
+        128
+      ],
+      "accent": "input",
+      "variant": "header",
+      "band": 43,
+      "shadowId": "f12-card-shadow"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "440",
+        "y": "270",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@heading",
+        "font-weight": "700",
+        "fill": "$ink-deep"
+      },
+      "text": "Investigación traslacional"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "440",
+        "y": "314",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "Conexión entre conocimiento experimental y problemas clínicos,"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "440",
+        "y": "340",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "mediante procedimientos de validación apropiados"
+    }
+  ]
+}

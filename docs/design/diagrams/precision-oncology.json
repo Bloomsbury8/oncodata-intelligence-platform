@@ -1,0 +1,495 @@
+{
+  "type": "scene",
+  "viewBox": "0 0 880 618",
+  "label": "Figura 1.1: Relación entre la complejidad biológica del cáncer, la generación de datos y su integración computacional",
+  "elements": [
+    {
+      "tag": "defs",
+      "children": [
+        {
+          "tag": "filter",
+          "attrs": {
+            "id": "f11-card-shadow",
+            "x": "-6%",
+            "y": "-6%",
+            "width": "112%",
+            "height": "118%"
+          },
+          "children": [
+            {
+              "tag": "feDropShadow",
+              "attrs": {
+                "dx": "0",
+                "dy": "2",
+                "stdDeviation": "3.5",
+                "flood-color": "$ink-primary",
+                "flood-opacity": "0.08"
+              }
+            }
+          ]
+        },
+        {
+          "tag": "marker",
+          "attrs": {
+            "id": "f11-arrow-slate",
+            "viewBox": "0 0 10 10",
+            "refX": "8.5",
+            "refY": "5",
+            "markerWidth": "6.5",
+            "markerHeight": "6.5",
+            "orient": "auto-start-reverse"
+          },
+          "children": [
+            {
+              "tag": "path",
+              "attrs": {
+                "d": "M 0 1.3 L 9 5 L 0 8.7 z",
+                "fill": "$ink-muted"
+              }
+            }
+          ]
+        },
+        {
+          "tag": "marker",
+          "attrs": {
+            "id": "f11-arrow-green",
+            "viewBox": "0 0 10 10",
+            "refX": "8.5",
+            "refY": "5",
+            "markerWidth": "6.5",
+            "markerHeight": "6.5",
+            "orient": "auto-start-reverse"
+          },
+          "children": [
+            {
+              "tag": "path",
+              "attrs": {
+                "d": "M 0 1.3 L 9 5 L 0 8.7 z",
+                "fill": "$d-green-ink"
+              }
+            }
+          ]
+        },
+        {
+          "tag": "marker",
+          "attrs": {
+            "id": "f11-arrow-orange",
+            "viewBox": "0 0 10 10",
+            "refX": "8.5",
+            "refY": "5",
+            "markerWidth": "6.5",
+            "markerHeight": "6.5",
+            "orient": "auto-start-reverse"
+          },
+          "children": [
+            {
+              "tag": "path",
+              "attrs": {
+                "d": "M 0 1.3 L 9 5 L 0 8.7 z",
+                "fill": "$d-orange-ink"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "rect",
+      "attrs": {
+        "x": "0",
+        "y": "0",
+        "width": "880",
+        "height": "618",
+        "fill": "$bg-canvas"
+      }
+    },
+    {
+      "tag": "path",
+      "attrs": {
+        "d": "M 440 112 L 440 158",
+        "stroke": "$ink-muted",
+        "stroke-width": "1.9",
+        "fill": "none",
+        "marker-end": "url(#f11-arrow-slate)"
+      }
+    },
+    {
+      "tag": "path",
+      "attrs": {
+        "d": "M 440 135 L 155 135 L 155 158",
+        "stroke": "$ink-muted",
+        "stroke-width": "1.9",
+        "fill": "none",
+        "marker-end": "url(#f11-arrow-slate)"
+      }
+    },
+    {
+      "tag": "path",
+      "attrs": {
+        "d": "M 440 135 L 725 135 L 725 158",
+        "stroke": "$ink-muted",
+        "stroke-width": "1.9",
+        "fill": "none",
+        "marker-end": "url(#f11-arrow-slate)"
+      }
+    },
+    {
+      "tag": "path",
+      "attrs": {
+        "d": "M 155 314 L 155 339 L 440 339 L 440 362",
+        "stroke": "$ink-muted",
+        "stroke-width": "1.9",
+        "fill": "none",
+        "marker-end": "url(#f11-arrow-slate)"
+      }
+    },
+    {
+      "tag": "path",
+      "attrs": {
+        "d": "M 440 314 L 440 362",
+        "stroke": "$ink-muted",
+        "stroke-width": "1.9",
+        "fill": "none",
+        "marker-end": "url(#f11-arrow-slate)"
+      }
+    },
+    {
+      "tag": "path",
+      "attrs": {
+        "d": "M 725 314 L 725 339 L 440 339",
+        "stroke": "$ink-muted",
+        "stroke-width": "1.9",
+        "fill": "none"
+      }
+    },
+    {
+      "tag": "path",
+      "attrs": {
+        "d": "M 440 456 L 440 484",
+        "stroke": "$ink-muted",
+        "stroke-width": "1.9",
+        "fill": "none",
+        "marker-end": "url(#f11-arrow-slate)"
+      }
+    },
+    {
+      "component": "frame",
+      "id": "f11-c1",
+      "box": [
+        190,
+        26,
+        500,
+        86
+      ],
+      "accent": "neutral",
+      "variant": "header",
+      "band": 43,
+      "shadowId": "f11-card-shadow"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "440",
+        "y": "54",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@heading",
+        "font-weight": "700",
+        "fill": "$d-fg"
+      },
+      "text": "Complejidad del cáncer"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "440",
+        "y": "96",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "font-weight": "500",
+        "fill": "$ink-primary"
+      },
+      "text": "Heterogeneidad y evolución tumoral"
+    },
+    {
+      "component": "frame",
+      "id": "f11-c2",
+      "box": [
+        32,
+        162,
+        246,
+        152
+      ],
+      "accent": "storage",
+      "variant": "header",
+      "band": 42,
+      "shadowId": "f11-card-shadow"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "155",
+        "y": "189",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@body",
+        "font-weight": "700",
+        "fill": "$ink-deep"
+      },
+      "text": "Escala molecular"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "155",
+        "y": "233",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "ADN · ARN"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "155",
+        "y": "261",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "Proteínas"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "155",
+        "y": "289",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "Epigenética"
+    },
+    {
+      "component": "frame",
+      "id": "f11-c3",
+      "box": [
+        317,
+        162,
+        246,
+        152
+      ],
+      "accent": "input",
+      "variant": "header",
+      "band": 42,
+      "shadowId": "f11-card-shadow"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "440",
+        "y": "189",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@body",
+        "font-weight": "700",
+        "fill": "$ink-deep"
+      },
+      "text": "Escala celular"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "440",
+        "y": "233",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "Poblaciones"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "440",
+        "y": "261",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "Estados celulares"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "440",
+        "y": "289",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "Microambiente"
+    },
+    {
+      "component": "frame",
+      "id": "f11-c4",
+      "box": [
+        602,
+        162,
+        246,
+        152
+      ],
+      "accent": "analysis",
+      "variant": "header",
+      "band": 42,
+      "shadowId": "f11-card-shadow"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "725",
+        "y": "189",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@body",
+        "font-weight": "700",
+        "fill": "$ink-deep"
+      },
+      "text": "Escala clínica"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "725",
+        "y": "233",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "Diagnóstico"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "725",
+        "y": "261",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "Tratamientos"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "725",
+        "y": "289",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "Evolución"
+    },
+    {
+      "component": "frame",
+      "id": "f11-c5",
+      "box": [
+        102,
+        366,
+        676,
+        90
+      ],
+      "accent": "service",
+      "variant": "header",
+      "band": 41,
+      "shadowId": "f11-card-shadow"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "440",
+        "y": "393",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@body",
+        "font-weight": "700",
+        "fill": "$ink-deep"
+      },
+      "text": "Integración y análisis de datos"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "440",
+        "y": "436",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "Bioinformática · Estadística · Ingeniería de datos · Inteligencia artificial"
+    },
+    {
+      "component": "frame",
+      "id": "f11-c6",
+      "box": [
+        102,
+        488,
+        676,
+        104
+      ],
+      "accent": "integration",
+      "variant": "header",
+      "band": 41,
+      "shadowId": "f11-card-shadow"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "440",
+        "y": "515",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@body",
+        "font-weight": "700",
+        "fill": "$ink-deep"
+      },
+      "text": "Generación de conocimiento"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "440",
+        "y": "553",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "Caracterización de mecanismos tumorales · Identificación de biomarcadores"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "440",
+        "y": "576",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "Investigación de la respuesta terapéutica"
+    }
+  ]
+}

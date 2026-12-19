@@ -1,0 +1,93 @@
+{
+  "type": "flow",
+  "title": "Cancer Data Aggregator (CDA)",
+  "description": "Agregación de datos descriptivos y acceso transversal a seis recursos especializados.",
+  "nodes": {
+    "n0": {
+      "role": "input",
+      "title": "Repositorios del CRDC",
+      "body": "GDC · PDC · IDC · GC · ICDC · CTDC"
+    },
+    "n1": {
+      "role": "integration",
+      "title": "Extracción y transformación",
+      "body": "ETL · correspondencias entre campos de las fuentes"
+    },
+    "n2": {
+      "role": "storage",
+      "title": "Representación común",
+      "body": "Vista de sujetos · vista de archivos · identificadores · vocabularios"
+    },
+    "n3": {
+      "role": "service",
+      "title": "API de consulta",
+      "body": "Búsqueda transversal · selección y localización de información"
+    },
+    "n4": {
+      "role": "analysis",
+      "title": "Búsqueda interactiva",
+      "body": "Interfaz web"
+    },
+    "n5": {
+      "role": "analysis",
+      "title": "cdapython",
+      "body": "Consultas desde Python · resultados tabulares"
+    },
+    "n6": {
+      "role": "storage",
+      "title": "Reutilización externa",
+      "body": "Recuperación de archivos en recursos de origen · análisis y computación"
+    }
+  },
+  "rows": [
+    [
+      "n0"
+    ],
+    [
+      "n1"
+    ],
+    [
+      "n2"
+    ],
+    [
+      "n3"
+    ],
+    [
+      "n4",
+      "n5"
+    ],
+    [
+      "n6"
+    ]
+  ],
+  "edges": [
+    [
+      "n0",
+      "n1"
+    ],
+    [
+      "n1",
+      "n2"
+    ],
+    [
+      "n2",
+      "n3"
+    ],
+    [
+      "n3",
+      "n4"
+    ],
+    [
+      "n3",
+      "n5"
+    ],
+    [
+      "n4",
+      "n6"
+    ],
+    [
+      "n5",
+      "n6"
+    ]
+  ]
+}

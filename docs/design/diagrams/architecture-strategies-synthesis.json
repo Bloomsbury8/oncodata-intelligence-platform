@@ -1,0 +1,35 @@
+{
+  "type": "flow",
+  "title": "Dimensiones de integración y explotación",
+  "description": "Tres dimensiones complementarias del análisis, sin orden de ejecución.",
+  "nodes": {
+    "n0": {
+      "role": "input",
+      "title": "Organización y acceso a las fuentes",
+      "body": "Agregación de información distribuida (CDA) · federación de hubs (UCSC Xena)"
+    },
+    "n1": {
+      "role": "integration",
+      "title": "Integración estructural y semántica",
+      "body": "Modelos y metadatos (GDC, CDA, DepMap) · resolución de entidades (Cell Model Passports, PharmacoDB)"
+    },
+    "n2": {
+      "role": "analysis",
+      "title": "Preparación y explotación científica",
+      "body": "Armonización y procesamiento (GDC, DepMap, PharmacoDB) · análisis integrado (cBioPortal, UCSC Xena, DepMap, PharmacoDB)"
+    }
+  },
+  "rows": [
+    [
+      "n0"
+    ],
+    [
+      "n1"
+    ],
+    [
+      "n2"
+    ]
+  ],
+  "edges": [],
+  "rowGap": 17
+}

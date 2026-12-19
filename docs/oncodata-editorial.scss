@@ -1,94 +1,34 @@
-/*-- scss:defaults --*/
-// Swiss Light editorial geometry and modulated Dracula palette.
-// This single theme is shared by every HTML chapter in the Quarto book.
-$body-bg: #FAF9F6;
-$body-color: #2E3140;
-$primary: #7A4DD9;
-$link-color: #197487;
-$link-hover-color: #C6286C;
-$font-family-sans-serif: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-$font-family-monospace: 'JetBrains Mono', 'Courier New', monospace;
-$font-size-root: 15.5px;
-$font-size-base: 1rem;
-$line-height-base: 1.72;
-$headings-color: #282A36;
-$headings-font-weight: 700;
-$border-radius: .4rem;
-$border-color: #E2E0DA;
-$sidebar-bg: #F4F2ED;
-$sidebar-fg: #44475A;
-$code-color: #7A4DD9;
-$code-block-bg: #282A36;
-$code-block-border-left: #9E7DE3;
-
 /*-- scss:rules --*/
+/* Components consume generated tokens; chapter selectors are compatibility only. */
 :root {
-  --bg-canvas: #FAF9F6;
-  --bg-card: #FFFFFF;
-  --bg-sidebar: #F4F2ED;
-  --bg-subtle: #ECE9E2;
-  --border-light: #E2E0DA;
-  --border-card: #CFD3E2;
-  --border-strong: #BFC5D9;
-  --ink-primary: #282A36;
-  --ink-deep: #16171F;
-  --ink-body: #2E3140;
-  --ink-muted: #44475A;
-  --ink-dim: #5B6A9C;
-  --d-dark: #282A36;
-  --d-line: #44475A;
-  --d-comment: #6272A4;
-  --d-fg: #F8F8F2;
-  --d-cyan: #4CC4DE;
-  --d-purple: #9E7DE3;
-  --d-pink: #DE5C94;
-  --d-orange: #ED9B49;
-  --d-green: #42D186;
-  --d-cyan-ink: #197487;
-  --d-purple-ink: #7A4DD9;
-  --d-pink-ink: #C6286C;
-  --d-orange-ink: #A15810;
-  --d-green-ink: #1E7949;
-  --d-slate-ink: #5B6A9C;
-  --d-cyan-tint: rgba(76, 196, 222, .20);
-  --d-purple-tint: rgba(158, 125, 227, .15);
-  --d-pink-tint: rgba(222, 92, 148, .14);
-  --d-orange-tint: rgba(237, 155, 73, .22);
-  --d-green-tint: rgba(66, 209, 134, .18);
-  --d-yellow-tint: rgba(245, 224, 118, .58);
-  --shadow-card: 0 2px 6px rgba(40, 42, 54, .05), 0 8px 20px rgba(40, 42, 54, .05);
-  --shadow-pop: 0 14px 34px rgba(40, 42, 54, .16);
-  --radius-card: 10px;
-  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  --font-mono: 'JetBrains Mono', 'Courier New', monospace;
   --section-accent: var(--d-cyan);
   --section-ink: var(--d-cyan-ink);
   --item-accent: var(--d-cyan);
   --item-ink: var(--d-cyan-ink);
 }
-html { scroll-behavior: smooth; scroll-padding-top: 28px; font-size: 15.5px; background: var(--bg-canvas); }
+html { scroll-behavior: smooth; scroll-padding-top: 28px; font-size: var(--root-font); background: var(--bg-canvas); }
 body { font-family: var(--font-sans); color: var(--ink-body); background: var(--bg-canvas); -webkit-font-smoothing: antialiased; }
-main#quarto-document-content { min-width: 0; max-width: 890px; font-size: 1rem; line-height: 1.72; padding-bottom: 48px; }
+main#quarto-document-content { min-width: 0; max-width: var(--content-max); font-size: 1rem; line-height: var(--body-leading); padding-bottom: 48px; }
 main#quarto-document-content p { margin: 0 0 15px; text-align: justify; hyphens: auto; }
 main#quarto-document-content strong { color: var(--d-dark); font-weight: 700; }
-main#quarto-document-content a { color: var(--d-cyan-ink); text-decoration: none; border-bottom: 1px solid rgba(25, 116, 135, .35); overflow-wrap: anywhere; }
+main#quarto-document-content a { color: var(--d-cyan-ink); text-decoration: none; border-bottom: 1px solid color-mix(in srgb, var(--d-cyan-ink) 35%, transparent); overflow-wrap: anywhere; }
 main#quarto-document-content a:hover { color: var(--d-pink-ink); border-bottom-color: var(--d-pink-ink); }
-main#quarto-document-content .citation a { color: var(--d-purple-ink); font-weight: 500; border-bottom: 1px dotted rgba(122, 77, 217, .45); }
+main#quarto-document-content .citation a { color: var(--d-purple-ink); font-weight: 500; border-bottom: 1px dotted color-mix(in srgb, var(--d-purple-ink) 45%, transparent); }
 main#quarto-document-content .citation a:hover { color: var(--d-pink-ink); }
 main#quarto-document-content a.anchorjs-link { border-bottom: 0; color: var(--ink-dim); text-decoration: none; }
 :focus-visible { outline: 2px solid var(--d-purple-ink); outline-offset: 3px; }
 
 /* Use Quarto's own grid, sidebar, search and mobile navigation. */
 #quarto-sidebar { background: var(--bg-sidebar); border-right: 1px solid var(--border-light); padding: 22px 14px; }
-#quarto-sidebar .sidebar-title { display: block; background: var(--bg-card); border: 1px solid var(--border-card); border-top: 4px solid var(--d-dark); border-radius: 8px; padding: 14px !important; box-shadow: 0 1px 2px rgba(40,42,54,.05); line-height: 1.3; }
+#quarto-sidebar .sidebar-title { display: block; background: var(--bg-card); border: 1px solid var(--border-card); border-top: 4px solid var(--d-dark); border-radius: 8px; padding: 14px !important; box-shadow: 0 1px 2px color-mix(in srgb, var(--ink-primary) 5%, transparent); line-height: 1.3; }
 #quarto-sidebar .sidebar-title a { font-size: .96rem; font-weight: 800; color: var(--ink-primary); letter-spacing: -.02em; text-decoration: none; }
 #quarto-sidebar .sidebar-menu-container { margin-top: 15px; }
 #quarto-sidebar .sidebar-item-text { display: block; padding: 8px 11px; border-radius: 5px; color: var(--ink-muted); font-weight: 500; font-size: .87rem; line-height: 1.35; border-left: 3px solid transparent; }
 #quarto-sidebar .sidebar-item-text:hover { background: var(--bg-subtle); color: var(--ink-primary); }
-#quarto-sidebar .sidebar-item-text.active { background: var(--bg-card); color: var(--ink-primary); font-weight: 700; border-left-color: var(--d-purple); box-shadow: 0 1px 2px rgba(40,42,54,.06); }
+#quarto-sidebar .sidebar-item-text.active { background: var(--bg-card); color: var(--ink-primary); font-weight: 700; border-left-color: var(--d-purple); box-shadow: 0 1px 2px color-mix(in srgb, var(--ink-primary) 6%, transparent); }
 #quarto-sidebar .chapter-number { font-family: var(--font-mono); color: var(--d-purple-ink); font-size: .76rem; font-weight: 700; }
-#quarto-search .aa-Form { background: var(--bg-card); border: 1px solid var(--border-strong); border-radius: 6px; }
-#quarto-search .aa-Form:focus-within { border-color: var(--d-purple-ink); box-shadow: 0 0 0 2px rgba(158, 125, 227, .28); }
+#quarto-search .aa-Form { background: var(--bg-card); border: 1px solid var(--border-strong); border-radius: var(--radius-small); }
+#quarto-search .aa-Form:focus-within { border-color: var(--d-purple-ink); box-shadow: 0 0 0 2px color-mix(in srgb, var(--d-purple) 28%, transparent); }
 #quarto-search .aa-Input { font-family: var(--font-sans); font-size: .84rem; color: var(--ink-primary); }
 .quarto-secondary-nav { background: var(--bg-canvas); border-bottom-color: var(--border-light); }
 #quarto-margin-sidebar { border-left: 1px solid var(--border-light); padding-left: 18px; }
@@ -111,7 +51,6 @@ main#quarto-document-content a.anchorjs-link { border-bottom: 0; color: var(--in
 
 /* Structural colors: repeat within each chapter, without chapter-specific classes.
    A section may opt in to an explicit accent using acc-cyan/purple/pink/orange/green. */
-$editorial-accents: (cyan, purple, green, orange, pink);
 @for $i from 1 through length($editorial-accents) {
   $accent: nth($editorial-accents, $i);
   main#quarto-document-content section.level2:nth-of-type(5n + #{$i}) {
@@ -132,16 +71,17 @@ $editorial-accents: (cyan, purple, green, orange, pink);
     --item-ink: var(--d-#{$accent}-ink);
     --table-accent: var(--d-#{$accent});
     --table-ink: var(--d-#{$accent}-ink);
-    --callout-accent: var(--d-#{$accent});
-    --callout-ink: var(--d-#{$accent}-ink);
+    --explicit-accent: var(--d-#{$accent});
+    --explicit-ink: var(--d-#{$accent}-ink);
+    --header-ink: var(--ink-deep);
     --figure-accent: var(--d-#{$accent});
   }
 }
 main#quarto-document-content h2 { margin: 48px 0 18px; padding: 16px 0 8px; border-top: 2px solid var(--d-dark); border-bottom: 1px solid var(--border-light); color: var(--d-dark); font-size: 1.38rem; font-weight: 800; line-height: 1.28; letter-spacing: -.02em; }
-main#quarto-document-content h2 .header-section-number { display: inline-block; font: 700 .86rem var(--font-mono); color: var(--ink-deep); background: var(--section-accent); padding: 3px 8px; border-radius: 4px; margin-right: 8px; vertical-align: .13em; }
+main#quarto-document-content h2 .header-section-number { display: inline-block; font: 700 .86rem var(--font-mono); color: var(--header-ink, var(--ink-deep)); background: var(--section-accent); padding: 3px 8px; border-radius: var(--badge-radius); margin-right: 8px; vertical-align: .13em; }
 main#quarto-document-content h3 { margin: 32px 0 12px; padding-bottom: 6px; border-bottom: 1px solid var(--border-light); color: var(--d-dark); font-size: 1.14rem; font-weight: 700; line-height: 1.35; letter-spacing: -.012em; }
 main#quarto-document-content h4 { margin: 26px 0 10px; color: var(--d-dark); font-size: .99rem; font-weight: 700; line-height: 1.4; }
-main#quarto-document-content h4::before { content: ''; display: inline-block; width: 9px; height: 9px; margin-right: 8px; border-radius: 2px; background: var(--item-accent, var(--d-pink)); border: 1px solid rgba(40,42,54,.16); vertical-align: .06em; }
+main#quarto-document-content h4::before { content: ''; display: inline-block; width: 9px; height: 9px; margin-right: 8px; border-radius: 2px; background: var(--item-accent, var(--d-pink)); border: 1px solid color-mix(in srgb, var(--ink-primary) 16%, transparent); vertical-align: .06em; }
 
 /* Table and figure float wrappers generated by Quarto, rather than mock HTML classes. */
 main#quarto-document-content .quarto-float { margin: 28px 0 30px; min-width: 0; }
@@ -153,51 +93,52 @@ main#quarto-document-content .quarto-float-fig > p:has(> img.figure-img) {
 main#quarto-document-content .quarto-float-fig img.figure-img { display: block; margin: 0 auto; width: 100% !important; max-width: 100%; height: auto; }
 main#quarto-document-content figcaption.quarto-float-caption-bottom { margin: 10px 0 0; padding: 0 10px; font-size: .95rem; line-height: 1.5; color: var(--ink-muted); text-align: center; }
 main#quarto-document-content figcaption.quarto-float-caption-top { margin: 0 0 9px; font-size: .98rem; font-weight: 600; color: var(--d-dark); line-height: 1.5; text-align: left; }
-#fig-precision-oncology { --figure-accent: var(--d-cyan); }
-#fig-research-contexts { --figure-accent: var(--d-pink); }
-#fig-integration-levels { --figure-accent: var(--d-orange); }
-#fig-convergence, #fig-ecosystem-functional-classification { --figure-accent: var(--d-purple); }
-#fig-ecosystem-clinical-genomic, #fig-ecosystem-preclinical { --figure-accent: var(--d-green); }
-#fig-functional-analysis-framework { --figure-accent: var(--d-dark); }
 
 main#quarto-document-content figure.quarto-float-tbl > div:has(> table),
 main#quarto-document-content figure.quarto-float-tbl > .table-responsive {
-  background: var(--bg-card); border: 1px solid var(--border-card); border-radius: 9px; overflow-x: auto; box-shadow: var(--shadow-card); max-width: 100%;
+  background: var(--bg-card); border: 1px solid var(--border-card); border-radius: var(--radius-card); overflow-x: auto; box-shadow: var(--shadow-card); max-width: 100%;
 }
-main#quarto-document-content table { width: 100%; border-collapse: collapse; margin: 0; font-size: 1rem; line-height: 1.55; font-variant-numeric: tabular-nums; background: var(--bg-card); color: var(--ink-body); }
-main#quarto-document-content table thead th { background: var(--table-accent, var(--item-accent, var(--d-dark))); color: var(--ink-deep); font-weight: 700; font-size: .94rem; letter-spacing: .005em; padding: 12px 14px; text-align: left; border: 0; border-bottom: 1px solid rgba(40,42,54,.16); overflow-wrap: anywhere; hyphens: none; }
-main#quarto-document-content table tbody td { padding: 10px 14px; border-bottom: 1px solid var(--border-light); color: var(--ink-body); text-align: left; vertical-align: top; overflow-wrap: anywhere; hyphens: auto; }
+main#quarto-document-content table { width: 100%; border-collapse: collapse; margin: 0; font-size: var(--table-font); line-height: var(--table-leading); font-variant-numeric: tabular-nums; background: var(--bg-card); color: var(--ink-body); }
+main#quarto-document-content table thead th { background: var(--table-accent, var(--item-accent, var(--d-dark))); color: var(--header-ink, var(--ink-deep)); font-weight: 700; font-size: var(--table-head-font); letter-spacing: .005em; padding: var(--table-pad-y) var(--table-pad-x); text-align: left; border: 0; border-bottom: 1px solid color-mix(in srgb, var(--ink-primary) 16%, transparent); overflow-wrap: anywhere; hyphens: none; }
+main#quarto-document-content table tbody td { padding: var(--table-pad-y) var(--table-pad-x); border-bottom: 1px solid var(--border-light); color: var(--ink-body); text-align: left; vertical-align: top; overflow-wrap: anywhere; hyphens: auto; }
 main#quarto-document-content table tbody tr:nth-child(even) td { background: var(--bg-canvas); }
-main#quarto-document-content table tbody tr:hover td { background: #F1F2F8; }
+main#quarto-document-content table tbody tr:hover td { background: var(--bg-hover); }
 main#quarto-document-content table tbody tr:last-child td { border-bottom: none; }
 main#quarto-document-content table tbody td p { margin: 0; text-align: left; font-size: inherit; }
 main#quarto-document-content table tbody td:first-child { font-weight: 650; color: var(--table-ink, var(--item-ink)); }
 main#quarto-document-content table tbody td:first-child strong { color: inherit; }
-/* Technical two-column tables use room for the implementation, not a 50/50 split. */
-main#quarto-document-content .quarto-float[id^="tbl-architecture-"] col:first-child { width: 31% !important; }
-main#quarto-document-content .quarto-float[id^="tbl-architecture-"] col:nth-child(2) { width: 69% !important; }
-main#quarto-document-content .quarto-float[id^="tbl-architecture-"] td { text-align: left !important; }
-#tbl-platform-technology-convergence tbody td:first-child { color: var(--table-ink, var(--item-ink)); }
-#tbl-data-modalities { --table-accent: var(--d-cyan); --table-ink: var(--d-cyan-ink); }
-#tbl-data-challenges { --table-accent: var(--d-orange); --table-ink: var(--d-orange-ink); }
-#tbl-representative-platforms { --table-accent: var(--d-purple); --table-ink: var(--d-purple-ink); }
-#tbl-functional-matrix { --table-accent: var(--d-green); }
-#tbl-functional-matrix-sources { --table-accent: var(--d-pink); --table-ink: var(--d-pink-ink); }
-#tbl-data-modalities tbody td:first-child, #tbl-functional-matrix-sources tbody td:first-child { color: var(--table-ink); font-weight: 700; }
-#tbl-data-challenges tbody td:first-child strong, #tbl-representative-platforms tbody td:first-child a { color: var(--table-ink); font-weight: 700; }
-#tbl-platform-technology-convergence col:nth-child(1) { width: 20% !important; }
-#tbl-platform-technology-convergence col:nth-child(2) { width: 24% !important; }
-#tbl-platform-technology-convergence col:nth-child(3) { width: 36% !important; }
-#tbl-platform-technology-convergence col:nth-child(4) { width: 20% !important; }
-#tbl-platform-technology-convergence th, #tbl-platform-technology-convergence td { padding-left: 11px; padding-right: 11px; }
-#tbl-platform-technology-convergence td:first-child { hyphens: none; }
+/* Reusable table layouts. Native captions and all cell content remain intact.
+   A minimum width exists only inside the scrollable container on narrow screens. */
+main#quarto-document-content table { table-layout: fixed; }
+main#quarto-document-content table :is(th, td) { white-space: normal; word-break: normal; overflow-wrap: anywhere; height: auto; }
+main#quarto-document-content table:has(> colgroup > col:nth-child(2):last-child) col:first-child,
+main#quarto-document-content .table-key-value col:first-child { width: 31% !important; }
+main#quarto-document-content table:has(> colgroup > col:nth-child(2):last-child) col:nth-child(2),
+main#quarto-document-content .table-key-value col:nth-child(2) { width: 69% !important; }
+main#quarto-document-content table:has(> colgroup > col:nth-child(4):last-child) col:nth-child(1),
+main#quarto-document-content .table-technology col:nth-child(1) { width: 20% !important; }
+main#quarto-document-content table:has(> colgroup > col:nth-child(4):last-child) col:nth-child(2),
+main#quarto-document-content .table-technology col:nth-child(2) { width: 24% !important; }
+main#quarto-document-content table:has(> colgroup > col:nth-child(4):last-child) col:nth-child(3),
+main#quarto-document-content .table-technology col:nth-child(3) { width: 36% !important; }
+main#quarto-document-content table:has(> colgroup > col:nth-child(4):last-child) col:nth-child(4),
+main#quarto-document-content .table-technology col:nth-child(4) { width: 20% !important; }
+main#quarto-document-content table:has(> colgroup > col:nth-child(4):last-child) :is(th, td),
+main#quarto-document-content .table-technology :is(th, td) { padding-inline: 10px; }
+main#quarto-document-content table tbody td:first-child :is(strong, a) { color: inherit; }
+main#quarto-document-content .quarto-float-tbl table { margin-bottom: 0; }
+main#quarto-document-content .table-responsive { overflow-x: auto; max-width: 100%; }
+main#quarto-document-content figure.quarto-float-tbl table:has(> thead th:nth-child(3)) { min-width: var(--three-col-min-width); }
+main#quarto-document-content figure.quarto-float-tbl table:has(> thead th:nth-child(4)) { min-width: var(--four-col-min-width); }
+main#quarto-document-content .functional-matrix figure.quarto-float-tbl table { min-width: var(--matrix-min-width); }
+
 
 /* Matrix: use the existing .matrix-section / .matrix-* spans and the real rows.
    The filtered nth-child selector counts only matrix group rows. */
-main#quarto-document-content .functional-matrix table { min-width: 640px; table-layout: fixed; }
+main#quarto-document-content .functional-matrix table { min-width: var(--matrix-min-width) !important; table-layout: fixed; font-size: var(--matrix-font); }
 main#quarto-document-content .functional-matrix table col:first-child { width: 30% !important; }
-main#quarto-document-content .functional-matrix table col:not(:first-child) { width: 10% !important; }
-main#quarto-document-content .functional-matrix table thead th { font-family: var(--font-mono); font-size: .88rem; letter-spacing: .015em; }
+main#quarto-document-content .functional-matrix table col:not(:first-child) { width: auto !important; }
+main#quarto-document-content .functional-matrix table thead th { font-family: var(--font-mono); font-size: var(--matrix-head-font); letter-spacing: .015em; }
 main#quarto-document-content .functional-matrix table th:not(:first-child),
 main#quarto-document-content .functional-matrix table td:not(:first-child) { text-align: center; padding: 9px 5px; vertical-align: middle; }
 main#quarto-document-content .functional-matrix table th:first-child,
@@ -205,9 +146,8 @@ main#quarto-document-content .functional-matrix table td:first-child { padding-l
 main#quarto-document-content .functional-matrix table tbody td:first-child { font-weight: 400; color: var(--ink-body); }
 main#quarto-document-content .functional-matrix tr:has(.matrix-section) td { background: var(--bg-sidebar) !important; padding: 8px 5px !important; border-top: 1px solid var(--border-strong); border-bottom: 1px solid var(--border-light); }
 main#quarto-document-content .functional-matrix tr:has(.matrix-section) td:first-child { padding-left: 12px !important; }
-.matrix-section { display: inline-block; font-weight: 700; font-size: .95rem; letter-spacing: .005em; color: var(--matrix-ink, var(--d-dark)); }
-.matrix-section::before { content: ''; display: inline-block; width: 10px; height: 10px; margin-right: 8px; border-radius: 2px; background: var(--matrix-accent, var(--d-dark)); border: 1px solid rgba(40,42,54,.16); }
-$matrix-accents: (purple, cyan, green, orange, slate, pink, dark);
+.matrix-section { display: inline-block; font-weight: 700; font-size: var(--matrix-font); letter-spacing: .005em; color: var(--matrix-ink, var(--d-dark)); }
+.matrix-section::before { content: ''; display: inline-block; width: 10px; height: 10px; margin-right: 8px; border-radius: 2px; background: var(--matrix-accent, var(--d-dark)); border: 1px solid color-mix(in srgb, var(--ink-primary) 16%, transparent); }
 @for $i from 1 through length($matrix-accents) {
   $accent: nth($matrix-accents, $i);
   .functional-matrix tr:nth-child(7n + #{$i} of tr:has(.matrix-section)) {
@@ -216,12 +156,12 @@ $matrix-accents: (purple, cyan, green, orange, slate, pink, dark);
     @else { --matrix-accent: var(--d-#{$accent}); --matrix-ink: var(--d-#{$accent}-ink); }
   }
 }
-.matrix-p, .matrix-s, .matrix-e, .matrix-nd { display: inline-flex; align-items: center; justify-content: center; min-width: 36px; padding: 3px 8px; border-radius: 4px; font: 700 .88rem var(--font-mono); letter-spacing: .02em; line-height: 1.5; white-space: nowrap; }
-.matrix-p { color: var(--ink-deep); background: var(--d-green); border: 1px solid rgba(30,121,73,.38); }
+.matrix-p, .matrix-s, .matrix-e, .matrix-nd { display: inline-flex; align-items: center; justify-content: center; min-width: 36px; padding: 3px 8px; border-radius: var(--badge-radius); font: 700 var(--matrix-badge-font) var(--font-mono); letter-spacing: .02em; line-height: 1.5; white-space: nowrap; }
+.matrix-p { color: var(--ink-deep); background: var(--d-green); border: 1px solid color-mix(in srgb, var(--d-green-ink) 38%, transparent); }
 .matrix-s { color: var(--d-cyan-ink); background: var(--d-cyan-tint); border: 1px solid var(--d-cyan-ink); }
 .matrix-e { color: var(--d-orange-ink); background: var(--d-orange-tint); border: 1px solid var(--d-orange-ink); }
-.matrix-nd { color: var(--d-slate-ink); background: #F1F2F7; border: 1px solid var(--border-card); font-weight: 500; }
-.matrix-legend { background: var(--bg-card); border: 1px solid var(--border-card); border-radius: 7px; padding: 11px 15px; margin: 12px 0 8px; font-size: .95rem; color: var(--ink-muted); box-shadow: 0 1px 3px rgba(40,42,54,.04); }
+.matrix-nd { color: var(--d-slate-ink); background: var(--bg-badge); border: 1px solid var(--border-card); font-weight: 500; }
+.matrix-legend { background: var(--bg-card); border: 1px solid var(--border-card); border-radius: 7px; padding: 11px 15px; margin: 12px 0 8px; font-size: .95rem; color: var(--ink-muted); box-shadow: 0 1px 3px color-mix(in srgb, var(--ink-primary) 4%, transparent); }
 main#quarto-document-content .matrix-legend p { margin: 0; text-align: left; color: var(--ink-muted); line-height: 2; }
 main#quarto-document-content .matrix-legend + p { font-size: .90rem; color: var(--ink-dim); text-align: left; }
 
@@ -229,9 +169,10 @@ main#quarto-document-content .matrix-legend + p { font-size: .90rem; color: var(
    Presentation-only selectors also reproduce the two highlighted passages from the supplied reference,
    without introducing wrappers, classes or changes to the QMD. */
 main#quarto-document-content .callout,
+main#quarto-document-content .od-highlight,
 main#quarto-document-content section:has(> #fig-integration-levels) > p:has(+ #fig-integration-levels),
 main#quarto-document-content section:has(> #fig-convergence) > p:last-child {
-  background: var(--bg-card); border: 1px solid var(--border-card); border-left: 5px solid var(--callout-accent, var(--d-orange)); border-radius: 6px; box-shadow: var(--shadow-card); margin: 22px 0;
+  background: var(--bg-card); border: 1px solid var(--border-card); border-left: 5px solid var(--explicit-accent, var(--callout-accent, var(--d-orange))); border-radius: var(--radius-small); box-shadow: var(--shadow-card); margin: 22px 0;
 }
 main#quarto-document-content .callout { --callout-accent: var(--section-accent); --callout-ink: var(--section-ink); }
 main#quarto-document-content .callout-note { --callout-accent: var(--d-cyan); --callout-ink: var(--d-cyan-ink); }
@@ -239,10 +180,11 @@ main#quarto-document-content .callout-tip { --callout-accent: var(--d-green); --
 main#quarto-document-content .callout-warning { --callout-accent: var(--d-orange); --callout-ink: var(--d-orange-ink); }
 main#quarto-document-content .callout-important { --callout-accent: var(--d-pink); --callout-ink: var(--d-pink-ink); }
 main#quarto-document-content .callout-caution { --callout-accent: var(--d-purple); --callout-ink: var(--d-purple-ink); }
-main#quarto-document-content .callout .callout-header { background: var(--bg-card); color: var(--callout-ink); font-weight: 700; border-bottom: 1px solid var(--border-light); padding: 10px 16px; }
+main#quarto-document-content .callout .callout-header { background: var(--bg-card); color: var(--explicit-ink, var(--callout-ink)); font-weight: 700; border-bottom: 1px solid var(--border-light); padding: 10px 16px; }
 main#quarto-document-content .callout .callout-body-container { padding: 12px 16px; }
 main#quarto-document-content .callout p { text-align: left; font-size: .96rem; line-height: 1.6; }
 main#quarto-document-content .callout p:last-child { margin-bottom: 0; }
+main#quarto-document-content .od-highlight,
 main#quarto-document-content section:has(> #fig-integration-levels) > p:has(+ #fig-integration-levels),
 main#quarto-document-content section:has(> #fig-convergence) > p:last-child { padding: 15px 20px; text-align: left; font-size: .96rem; line-height: 1.6; }
 main#quarto-document-content section:has(> #fig-integration-levels) > p:has(+ #fig-integration-levels) strong { color: var(--d-orange-ink); }
@@ -261,9 +203,9 @@ main#quarto-document-content .sourceCode span.kw, main#quarto-document-content .
 main#quarto-document-content .sourceCode span.st, main#quarto-document-content .sourceCode span.ch, main#quarto-document-content .sourceCode span.ss, main#quarto-document-content .sourceCode span.vs { color: var(--d-green); }
 main#quarto-document-content .sourceCode span.fu, main#quarto-document-content .sourceCode span.bu, main#quarto-document-content .sourceCode span.dt { color: var(--d-cyan); }
 main#quarto-document-content .sourceCode span.dv, main#quarto-document-content .sourceCode span.fl, main#quarto-document-content .sourceCode span.bn, main#quarto-document-content .sourceCode span.cn { color: var(--d-purple); }
-main#quarto-document-content .sourceCode span.co, main#quarto-document-content .sourceCode span.do, main#quarto-document-content .sourceCode span.an, main#quarto-document-content .sourceCode span.cv { color: #BFC5D9; font-style: italic; }
+main#quarto-document-content .sourceCode span.co, main#quarto-document-content .sourceCode span.do, main#quarto-document-content .sourceCode span.an, main#quarto-document-content .sourceCode span.cv { color: var(--border-strong); font-style: italic; }
 main#quarto-document-content .sourceCode span.er, main#quarto-document-content .sourceCode span.wa, main#quarto-document-content .sourceCode span.al { color: var(--d-orange); }
-main#quarto-document-content .code-copy-button { color: var(--d-fg); background-color: var(--d-line); border: 1px solid var(--d-comment); border-radius: 4px; min-width: 24px; min-height: 24px; }
+main#quarto-document-content .code-copy-button { color: var(--d-fg); background-color: var(--d-line); border: 1px solid var(--d-comment); border-radius: var(--badge-radius); min-width: 24px; min-height: 24px; }
 main#quarto-document-content .code-copy-button:hover { color: var(--d-dark); background-color: var(--d-cyan); }
 
 /* Bibliography, native citation popovers and page navigation. */
@@ -283,24 +225,24 @@ nav.page-navigation .pagination-link:hover { border-color: var(--d-purple-ink); 
   #title-block-header .quarto-title { padding: 18px 20px 20px; }
   main#quarto-document-content h2 { margin-top: 34px; }
   main#quarto-document-content figure.quarto-float-tbl > div:has(> table) { max-width: 100%; }
-  main#quarto-document-content table:has(> thead th:nth-child(3)):not(.functional-matrix table) { min-width: 480px; }
-  main#quarto-document-content table:has(> thead th:nth-child(4)):not(.functional-matrix table) { min-width: 760px; }
+  main#quarto-document-content table:has(> thead th:nth-child(3)):not(.functional-matrix table) { min-width: var(--three-col-min-width); }
+  main#quarto-document-content table:has(> thead th:nth-child(4)):not(.functional-matrix table) { min-width: var(--four-col-min-width); }
   main#quarto-document-content .quarto-float-fig > div:has(> img.figure-img[src$=".svg"]),
   main#quarto-document-content .quarto-float-fig > p:has(> img.figure-img[src$=".svg"]) { overflow-x: auto; }
-  main#quarto-document-content .quarto-float-fig img.figure-img[src$=".svg"] { min-width: 650px; max-width: none; }
+  main#quarto-document-content .quarto-float-fig img.figure-img[src$=".svg"] { min-width: var(--svg-min-width); max-width: none; }
   nav.page-navigation { flex-direction: column; }
 }
 
 @media print {
   @page { size: A4; margin: 15mm 14mm; }
   * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
-  html, body { background: #FFFFFF !important; font-size: 10.5pt; }
+  html, body { background: var(--bg-card) !important; font-size: 10.5pt; }
   #quarto-header, #quarto-sidebar, #quarto-margin-sidebar, #quarto-sidebar-glass, #quarto-search, .quarto-secondary-nav, nav.page-navigation, .code-copy-button, .anchorjs-link { display: none !important; }
   #quarto-content, #quarto-document-content { display: block !important; width: 100% !important; min-width: 0 !important; max-width: none !important; margin: 0 !important; padding: 0 !important; }
   #title-block-header, main#quarto-document-content .callout, .matrix-legend, main#quarto-document-content .quarto-float-fig { break-inside: avoid; box-shadow: none !important; }
   main#quarto-document-content h2, main#quarto-document-content h3, main#quarto-document-content h4, figcaption { break-after: avoid; }
   figcaption { break-inside: avoid; page-break-inside: avoid; }
-  #tbl-platform-technology-convergence { break-before: page; }
+  main#quarto-document-content .table-print-page, #tbl-platform-technology-convergence { break-before: page; }
   main#quarto-document-content .quarto-float-fig img.figure-img { max-height: 225mm; width: auto !important; min-width: 0 !important; max-width: 100%; object-fit: contain; }
   main#quarto-document-content .quarto-float-fig > div, main#quarto-document-content .quarto-float-tbl > div { box-shadow: none !important; overflow: visible !important; }
   main#quarto-document-content .quarto-float:has(> figure.quarto-float-tbl), main#quarto-document-content figure.quarto-float-tbl { break-inside: auto; }
@@ -308,13 +250,12 @@ nav.page-navigation .pagination-link:hover { border-color: var(--d-purple-ink); 
   main#quarto-document-content table, main#quarto-document-content .functional-matrix table { min-width: 0 !important; width: 100% !important; }
   main#quarto-document-content table thead { display: table-header-group; }
   main#quarto-document-content table tr { break-inside: avoid; page-break-inside: avoid; }
-  main#quarto-document-content table th, main#quarto-document-content table td { padding: 6px 7px; font-size: 10pt; }
+  main#quarto-document-content table th, main#quarto-document-content table td { padding: 6px 7px; font-size: var(--print-table-font); }
   main#quarto-document-content .functional-matrix table td:not(:first-child), main#quarto-document-content .functional-matrix table th:not(:first-child) { padding: 5px 3px; }
-  main#quarto-document-content .functional-matrix table thead th { font-size: 9pt; }
+  main#quarto-document-content .functional-matrix table thead th { font-size: var(--print-matrix-font); }
   .matrix-section { font-size: 9.5pt; }
-  .matrix-p, .matrix-s, .matrix-e, .matrix-nd { min-width: 0; padding: 1px 4px; font-size: 9pt; }
-  main#quarto-document-content #tbl-platform-technology-convergence td,
-  main#quarto-document-content #tbl-platform-technology-convergence th { font-size: 9.5pt; padding-left: 7px; padding-right: 7px; }
+  .matrix-p, .matrix-s, .matrix-e, .matrix-nd { min-width: 0; padding: 1px 4px; font-size: var(--print-matrix-font); }
+  main#quarto-document-content table:has(> colgroup > col:nth-child(4):last-child) :is(td, th) { font-size: 9.5pt; padding-left: 7px; padding-right: 7px; }
   main#quarto-document-content .sourceCode, main#quarto-document-content pre, main#quarto-document-content pre code { white-space: pre-wrap !important; overflow-wrap: anywhere; box-shadow: none !important; overflow: visible !important; }
   main#quarto-document-content #refs { box-shadow: none; }
   main#quarto-document-content #refs .csl-entry { break-inside: avoid; }

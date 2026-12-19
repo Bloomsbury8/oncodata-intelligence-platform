@@ -1,0 +1,117 @@
+{
+  "type": "flow",
+  "title": "DepMap",
+  "description": "Jerarquía de entidades de modelos y condiciones; perfiles y cribados se procesan y distribuyen en releases.",
+  "nodes": {
+    "n0": {
+      "role": "input",
+      "title": "Paciente de origen",
+      "body": "Información de procedencia del modelo"
+    },
+    "n1": {
+      "role": "input",
+      "title": "Modelo celular",
+      "body": "Identificador DepMap (ACH)"
+    },
+    "n2": {
+      "role": "integration",
+      "title": "Condición del modelo",
+      "body": "Identificador de condición (MC) · contexto experimental"
+    },
+    "n3": {
+      "role": "input",
+      "title": "Perfiles moleculares",
+      "body": "Perfil ómico · DNA/RNA y otros datos"
+    },
+    "n4": {
+      "role": "input",
+      "title": "Cribados experimentales",
+      "body": "Screen ID · perturbaciones CRISPR"
+    },
+    "n5": {
+      "role": "integration",
+      "title": "Procesamiento y control de calidad",
+      "body": "Flujos diferenciados por tipo de dato · Python/R · WDL"
+    },
+    "n6": {
+      "role": "storage",
+      "title": "Releases de datos",
+      "body": "Perfiles, dependencias, correspondencias y otros conjuntos, incluidos farmacológicos"
+    },
+    "n7": {
+      "role": "service",
+      "title": "Breadbox",
+      "body": "Servicios de consulta · API de lectura"
+    },
+    "n8": {
+      "role": "analysis",
+      "title": "Portal DepMap",
+      "body": "Data Explorer · Context Explorer · Celligner · descargas"
+    }
+  },
+  "rows": [
+    [
+      "n0"
+    ],
+    [
+      "n1"
+    ],
+    [
+      "n2"
+    ],
+    [
+      "n3",
+      "n4"
+    ],
+    [
+      "n5"
+    ],
+    [
+      "n6"
+    ],
+    [
+      "n7"
+    ],
+    [
+      "n8"
+    ]
+  ],
+  "edges": [
+    [
+      "n0",
+      "n1"
+    ],
+    [
+      "n1",
+      "n2"
+    ],
+    [
+      "n2",
+      "n3"
+    ],
+    [
+      "n2",
+      "n4"
+    ],
+    [
+      "n3",
+      "n5"
+    ],
+    [
+      "n4",
+      "n5"
+    ],
+    [
+      "n5",
+      "n6"
+    ],
+    [
+      "n6",
+      "n7"
+    ],
+    [
+      "n7",
+      "n8"
+    ]
+  ]
+}

@@ -10,3 +10,6 @@
 .Ruserdata
 # macOS
 .DS_Store
+# Python design tooling
+__pycache__/
+*.py[cod]

@@ -1,0 +1,410 @@
+{
+  "type": "scene",
+  "viewBox": "0 0 880 688",
+  "label": "Figura 1.4: Convergencia disciplinar en el desarrollo de sistemas computacionales para la investigación oncológica",
+  "elements": [
+    {
+      "tag": "defs",
+      "children": [
+        {
+          "tag": "filter",
+          "attrs": {
+            "id": "f14-card-shadow",
+            "x": "-6%",
+            "y": "-6%",
+            "width": "112%",
+            "height": "118%"
+          },
+          "children": [
+            {
+              "tag": "feDropShadow",
+              "attrs": {
+                "dx": "0",
+                "dy": "2",
+                "stdDeviation": "3.5",
+                "flood-color": "$ink-primary",
+                "flood-opacity": "0.08"
+              }
+            }
+          ]
+        },
+        {
+          "tag": "marker",
+          "attrs": {
+            "id": "f14-arrow-slate",
+            "viewBox": "0 0 10 10",
+            "refX": "8.5",
+            "refY": "5",
+            "markerWidth": "6.5",
+            "markerHeight": "6.5",
+            "orient": "auto-start-reverse"
+          },
+          "children": [
+            {
+              "tag": "path",
+              "attrs": {
+                "d": "M 0 1.3 L 9 5 L 0 8.7 z",
+                "fill": "$ink-muted"
+              }
+            }
+          ]
+        },
+        {
+          "tag": "marker",
+          "attrs": {
+            "id": "f14-arrow-green",
+            "viewBox": "0 0 10 10",
+            "refX": "8.5",
+            "refY": "5",
+            "markerWidth": "6.5",
+            "markerHeight": "6.5",
+            "orient": "auto-start-reverse"
+          },
+          "children": [
+            {
+              "tag": "path",
+              "attrs": {
+                "d": "M 0 1.3 L 9 5 L 0 8.7 z",
+                "fill": "$d-green-ink"
+              }
+            }
+          ]
+        },
+        {
+          "tag": "marker",
+          "attrs": {
+            "id": "f14-arrow-orange",
+            "viewBox": "0 0 10 10",
+            "refX": "8.5",
+            "refY": "5",
+            "markerWidth": "6.5",
+            "markerHeight": "6.5",
+            "orient": "auto-start-reverse"
+          },
+          "children": [
+            {
+              "tag": "path",
+              "attrs": {
+                "d": "M 0 1.3 L 9 5 L 0 8.7 z",
+                "fill": "$d-orange-ink"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "rect",
+      "attrs": {
+        "x": "0",
+        "y": "0",
+        "width": "880",
+        "height": "688",
+        "fill": "$bg-canvas"
+      }
+    },
+    {
+      "tag": "rect",
+      "attrs": {
+        "x": "28",
+        "y": "20",
+        "width": "824",
+        "height": "552",
+        "rx": "12",
+        "fill": "$bg-card",
+        "stroke": "$border-card",
+        "stroke-width": "1.2"
+      }
+    },
+    {
+      "tag": "circle",
+      "attrs": {
+        "cx": "324",
+        "cy": "222",
+        "r": "180",
+        "fill": "$d-cyan",
+        "fill-opacity": "0.12",
+        "stroke": "$d-cyan-ink",
+        "stroke-width": "2.2"
+      }
+    },
+    {
+      "tag": "circle",
+      "attrs": {
+        "cx": "556",
+        "cy": "222",
+        "r": "180",
+        "fill": "$d-purple",
+        "fill-opacity": "0.11",
+        "stroke": "$d-purple-ink",
+        "stroke-width": "2.2"
+      }
+    },
+    {
+      "tag": "circle",
+      "attrs": {
+        "cx": "440",
+        "cy": "384",
+        "r": "180",
+        "fill": "$d-pink",
+        "fill-opacity": "0.10",
+        "stroke": "$d-pink-ink",
+        "stroke-width": "2.2"
+      }
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "262",
+        "y": "138",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@legacy-20-5",
+        "font-weight": "700",
+        "fill": "$d-cyan-ink"
+      },
+      "text": "Bioinformática"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "262",
+        "y": "172",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "Datos ómicos"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "262",
+        "y": "196",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "Anotación"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "262",
+        "y": "220",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "Biología"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "608",
+        "y": "138",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@legacy-20",
+        "font-weight": "700",
+        "fill": "$d-purple-ink"
+      },
+      "text": "Ingeniería de datos"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "608",
+        "y": "172",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "Integración"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "608",
+        "y": "196",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "Procesamiento"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "440",
+        "y": "456",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@legacy-20-5",
+        "font-weight": "700",
+        "fill": "$d-pink-ink"
+      },
+      "text": "Ciencia de datos"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "440",
+        "y": "488",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "Estadística · ML · Visualización"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "440",
+        "y": "512",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "Modelización y validación"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "440",
+        "y": "158",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@small",
+        "font-weight": "600",
+        "fill": "$ink-muted"
+      },
+      "text": "Datos"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "440",
+        "y": "176",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@small",
+        "font-weight": "600",
+        "fill": "$ink-muted"
+      },
+      "text": "armonizados"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "329",
+        "y": "350",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "font-weight": "600",
+        "fill": "$ink-muted"
+      },
+      "text": "Interpretación"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "546",
+        "y": "350",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "font-weight": "600",
+        "fill": "$ink-muted"
+      },
+      "text": "Datos analíticos"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "440",
+        "y": "271",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@legacy-17-5",
+        "font-weight": "800",
+        "fill": "$ink-deep"
+      },
+      "text": "Análisis"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "440",
+        "y": "292",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@legacy-17-5",
+        "font-weight": "800",
+        "fill": "$ink-deep"
+      },
+      "text": "oncológico"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "440",
+        "y": "313",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@legacy-17-5",
+        "font-weight": "800",
+        "fill": "$ink-deep"
+      },
+      "text": "integrado"
+    },
+    {
+      "component": "frame",
+      "id": "f14-base",
+      "box": [
+        28,
+        592,
+        824,
+        74
+      ],
+      "accent": "neutral",
+      "variant": "header",
+      "band": 34,
+      "shadowId": "f14-card-shadow"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "440",
+        "y": "615",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@body",
+        "font-weight": "700",
+        "fill": "$d-fg"
+      },
+      "text": "Ingeniería del software"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "440",
+        "y": "651",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "font-weight": "500",
+        "fill": "$ink-primary"
+      },
+      "text": "Arquitectura · Automatización · Pruebas · Mantenimiento · Documentación"
+    }
+  ]
+}

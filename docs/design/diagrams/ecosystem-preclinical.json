@@ -1,0 +1,644 @@
+{
+  "type": "scene",
+  "viewBox": "0 0 880 688",
+  "label": "Figura 1.7: Relaciones seleccionadas del ecosistema preclínico",
+  "elements": [
+    {
+      "tag": "defs",
+      "children": [
+        {
+          "tag": "filter",
+          "attrs": {
+            "id": "f17-card-shadow",
+            "x": "-6%",
+            "y": "-6%",
+            "width": "112%",
+            "height": "118%"
+          },
+          "children": [
+            {
+              "tag": "feDropShadow",
+              "attrs": {
+                "dx": "0",
+                "dy": "2",
+                "stdDeviation": "3.5",
+                "flood-color": "$ink-primary",
+                "flood-opacity": "0.08"
+              }
+            }
+          ]
+        },
+        {
+          "tag": "marker",
+          "attrs": {
+            "id": "f17-arrow-slate",
+            "viewBox": "0 0 10 10",
+            "refX": "8.5",
+            "refY": "5",
+            "markerWidth": "6.5",
+            "markerHeight": "6.5",
+            "orient": "auto-start-reverse"
+          },
+          "children": [
+            {
+              "tag": "path",
+              "attrs": {
+                "d": "M 0 1.3 L 9 5 L 0 8.7 z",
+                "fill": "$ink-muted"
+              }
+            }
+          ]
+        },
+        {
+          "tag": "marker",
+          "attrs": {
+            "id": "f17-arrow-green",
+            "viewBox": "0 0 10 10",
+            "refX": "8.5",
+            "refY": "5",
+            "markerWidth": "6.5",
+            "markerHeight": "6.5",
+            "orient": "auto-start-reverse"
+          },
+          "children": [
+            {
+              "tag": "path",
+              "attrs": {
+                "d": "M 0 1.3 L 9 5 L 0 8.7 z",
+                "fill": "$d-green-ink"
+              }
+            }
+          ]
+        },
+        {
+          "tag": "marker",
+          "attrs": {
+            "id": "f17-arrow-orange",
+            "viewBox": "0 0 10 10",
+            "refX": "8.5",
+            "refY": "5",
+            "markerWidth": "6.5",
+            "markerHeight": "6.5",
+            "orient": "auto-start-reverse"
+          },
+          "children": [
+            {
+              "tag": "path",
+              "attrs": {
+                "d": "M 0 1.3 L 9 5 L 0 8.7 z",
+                "fill": "$d-orange-ink"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "rect",
+      "attrs": {
+        "x": "0",
+        "y": "0",
+        "width": "880",
+        "height": "688",
+        "fill": "$bg-canvas"
+      }
+    },
+    {
+      "tag": "rect",
+      "attrs": {
+        "x": "20",
+        "y": "20",
+        "width": "840",
+        "height": "546",
+        "rx": "14",
+        "fill": "$bg-card",
+        "stroke": "$border-card",
+        "stroke-width": "1.4"
+      }
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "440",
+        "y": "57",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@body",
+        "font-weight": "800",
+        "letter-spacing": "1.4",
+        "fill": "$ink-primary"
+      },
+      "text": "ECOSISTEMA PRECLÍNICO"
+    },
+    {
+      "tag": "line",
+      "attrs": {
+        "x1": "250",
+        "y1": "68",
+        "x2": "630",
+        "y2": "68",
+        "stroke": "$border-light",
+        "stroke-width": "1.4"
+      }
+    },
+    {
+      "tag": "path",
+      "attrs": {
+        "d": "M 185 166 L 185 212",
+        "stroke": "$ink-muted",
+        "stroke-width": "2",
+        "fill": "none",
+        "marker-end": "url(#f17-arrow-slate)"
+      }
+    },
+    {
+      "tag": "path",
+      "attrs": {
+        "d": "M 465 166 L 465 212",
+        "stroke": "$ink-muted",
+        "stroke-width": "2",
+        "fill": "none",
+        "marker-end": "url(#f17-arrow-slate)"
+      }
+    },
+    {
+      "tag": "path",
+      "attrs": {
+        "d": "M 717 166 L 717 212",
+        "stroke": "$ink-muted",
+        "stroke-width": "2",
+        "fill": "none",
+        "marker-end": "url(#f17-arrow-slate)"
+      }
+    },
+    {
+      "tag": "line",
+      "attrs": {
+        "x1": "185",
+        "y1": "304",
+        "x2": "185",
+        "y2": "390",
+        "stroke": "$d-green-ink",
+        "stroke-width": "2.2",
+        "stroke-dasharray": "6 4"
+      }
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "200",
+        "y": "352",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "font-weight": "600",
+        "fill": "$d-green-ink"
+      },
+      "text": "ID del modelo"
+    },
+    {
+      "tag": "path",
+      "attrs": {
+        "d": "M 650 390 L 650 308",
+        "stroke": "$d-orange-ink",
+        "stroke-width": "2.2",
+        "fill": "none",
+        "marker-end": "url(#f17-arrow-orange)"
+      }
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "666",
+        "y": "352",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "font-weight": "600",
+        "fill": "$d-orange-ink"
+      },
+      "text": "Anotación"
+    },
+    {
+      "tag": "path",
+      "attrs": {
+        "d": "M 231 478 L 231 516 L 650 516 L 650 478",
+        "stroke": "$d-green-ink",
+        "stroke-width": "2.2",
+        "stroke-dasharray": "6 4",
+        "fill": "none"
+      }
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "440",
+        "y": "544",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "font-weight": "600",
+        "fill": "$d-green-ink"
+      },
+      "text": "Correspondencia entre identificadores"
+    },
+    {
+      "component": "frame",
+      "id": "f17-ccle",
+      "box": [
+        48,
+        86,
+        274,
+        80
+      ],
+      "accent": "input",
+      "variant": "header",
+      "band": 38,
+      "shadowId": "f17-card-shadow"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "185",
+        "y": "111",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@body",
+        "font-weight": "700",
+        "fill": "$ink-deep"
+      },
+      "text": "CCLE"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "185",
+        "y": "149",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "Perfiles moleculares"
+    },
+    {
+      "component": "frame",
+      "id": "f17-gdsc",
+      "box": [
+        348,
+        86,
+        234,
+        80
+      ],
+      "accent": "input",
+      "variant": "header",
+      "band": 38,
+      "shadowId": "f17-card-shadow"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "465",
+        "y": "111",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@body",
+        "font-weight": "700",
+        "fill": "$ink-deep"
+      },
+      "text": "GDSC"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "465",
+        "y": "149",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "Farmacogenómica"
+    },
+    {
+      "component": "frame",
+      "id": "f17-prism",
+      "box": [
+        602,
+        86,
+        230,
+        80
+      ],
+      "accent": "input",
+      "variant": "header",
+      "band": 38,
+      "shadowId": "f17-card-shadow"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "717",
+        "y": "111",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@body",
+        "font-weight": "700",
+        "fill": "$ink-deep"
+      },
+      "text": "PRISM"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "717",
+        "y": "149",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "Cribado de fármacos"
+    },
+    {
+      "component": "frame",
+      "id": "f17-depmap",
+      "box": [
+        48,
+        216,
+        274,
+        88
+      ],
+      "accent": "analysis",
+      "variant": "header",
+      "band": 40,
+      "shadowId": "f17-card-shadow"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "185",
+        "y": "242",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@body",
+        "font-weight": "700",
+        "fill": "$ink-deep"
+      },
+      "text": "DepMap"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "185",
+        "y": "284",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "Dependencias génicas"
+    },
+    {
+      "component": "frame",
+      "id": "f17-phdb",
+      "box": [
+        348,
+        216,
+        484,
+        88
+      ],
+      "accent": "integration",
+      "variant": "header",
+      "band": 40,
+      "shadowId": "f17-card-shadow"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "590",
+        "y": "242",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@body",
+        "font-weight": "700",
+        "fill": "$ink-deep"
+      },
+      "text": "PharmacoDB"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "590",
+        "y": "284",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "Integración farmacogenómica"
+    },
+    {
+      "component": "frame",
+      "id": "f17-cmp",
+      "box": [
+        48,
+        390,
+        366,
+        88
+      ],
+      "accent": "integration",
+      "variant": "header",
+      "band": 40,
+      "shadowId": "f17-card-shadow"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "231",
+        "y": "416",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@body",
+        "font-weight": "700",
+        "fill": "$ink-deep"
+      },
+      "text": "Cell Model Passports"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "231",
+        "y": "458",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "Registro de modelos"
+    },
+    {
+      "component": "frame",
+      "id": "f17-cello",
+      "box": [
+        468,
+        390,
+        364,
+        88
+      ],
+      "accent": "service",
+      "variant": "header",
+      "band": 40,
+      "shadowId": "f17-card-shadow"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "650",
+        "y": "416",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@body",
+        "font-weight": "700",
+        "fill": "$ink-deep"
+      },
+      "text": "Cellosaurus"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "650",
+        "y": "458",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "Identificadores y anotación"
+    },
+    {
+      "tag": "rect",
+      "attrs": {
+        "x": "40",
+        "y": "586",
+        "width": "16",
+        "height": "16",
+        "rx": "3",
+        "fill": "$d-purple",
+        "stroke": "$ink-primary",
+        "stroke-opacity": "0.2",
+        "stroke-width": "0.8"
+      }
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "66",
+        "y": "599",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "font-weight": "500",
+        "fill": "$ink-primary"
+      },
+      "text": "Generación de datos"
+    },
+    {
+      "tag": "rect",
+      "attrs": {
+        "x": "460",
+        "y": "586",
+        "width": "16",
+        "height": "16",
+        "rx": "3",
+        "fill": "$d-green",
+        "stroke": "$ink-primary",
+        "stroke-opacity": "0.2",
+        "stroke-width": "0.8"
+      }
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "486",
+        "y": "599",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "font-weight": "500",
+        "fill": "$ink-primary"
+      },
+      "text": "Gestión e integración"
+    },
+    {
+      "tag": "rect",
+      "attrs": {
+        "x": "40",
+        "y": "618",
+        "width": "16",
+        "height": "16",
+        "rx": "3",
+        "fill": "$d-pink",
+        "stroke": "$ink-primary",
+        "stroke-opacity": "0.2",
+        "stroke-width": "0.8"
+      }
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "66",
+        "y": "631",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "font-weight": "500",
+        "fill": "$ink-primary"
+      },
+      "text": "Exploración y análisis"
+    },
+    {
+      "tag": "rect",
+      "attrs": {
+        "x": "460",
+        "y": "618",
+        "width": "16",
+        "height": "16",
+        "rx": "3",
+        "fill": "$d-orange",
+        "stroke": "$ink-primary",
+        "stroke-opacity": "0.2",
+        "stroke-width": "0.8"
+      }
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "486",
+        "y": "631",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "font-weight": "500",
+        "fill": "$ink-primary"
+      },
+      "text": "Conocimiento y anotación"
+    },
+    {
+      "tag": "rect",
+      "attrs": {
+        "x": "40",
+        "y": "650",
+        "width": "16",
+        "height": "16",
+        "rx": "3",
+        "fill": "$ink-primary"
+      }
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "66",
+        "y": "663",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "font-weight": "500",
+        "fill": "$ink-primary"
+      },
+      "text": "Computación"
+    }
+  ]
+}

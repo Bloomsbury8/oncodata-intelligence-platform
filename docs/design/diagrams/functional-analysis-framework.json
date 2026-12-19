@@ -1,0 +1,366 @@
+{
+  "type": "scene",
+  "viewBox": "0 0 880 606",
+  "label": "Figura 1.8: Marco de análisis funcional de las plataformas",
+  "elements": [
+    {
+      "tag": "defs",
+      "children": [
+        {
+          "tag": "filter",
+          "attrs": {
+            "id": "f18-card-shadow",
+            "x": "-6%",
+            "y": "-6%",
+            "width": "112%",
+            "height": "118%"
+          },
+          "children": [
+            {
+              "tag": "feDropShadow",
+              "attrs": {
+                "dx": "0",
+                "dy": "2",
+                "stdDeviation": "3.5",
+                "flood-color": "$ink-primary",
+                "flood-opacity": "0.08"
+              }
+            }
+          ]
+        },
+        {
+          "tag": "marker",
+          "attrs": {
+            "id": "f18-arrow-slate",
+            "viewBox": "0 0 10 10",
+            "refX": "8.5",
+            "refY": "5",
+            "markerWidth": "6.5",
+            "markerHeight": "6.5",
+            "orient": "auto-start-reverse"
+          },
+          "children": [
+            {
+              "tag": "path",
+              "attrs": {
+                "d": "M 0 1.3 L 9 5 L 0 8.7 z",
+                "fill": "$ink-muted"
+              }
+            }
+          ]
+        },
+        {
+          "tag": "marker",
+          "attrs": {
+            "id": "f18-arrow-green",
+            "viewBox": "0 0 10 10",
+            "refX": "8.5",
+            "refY": "5",
+            "markerWidth": "6.5",
+            "markerHeight": "6.5",
+            "orient": "auto-start-reverse"
+          },
+          "children": [
+            {
+              "tag": "path",
+              "attrs": {
+                "d": "M 0 1.3 L 9 5 L 0 8.7 z",
+                "fill": "$d-green-ink"
+              }
+            }
+          ]
+        },
+        {
+          "tag": "marker",
+          "attrs": {
+            "id": "f18-arrow-orange",
+            "viewBox": "0 0 10 10",
+            "refX": "8.5",
+            "refY": "5",
+            "markerWidth": "6.5",
+            "markerHeight": "6.5",
+            "orient": "auto-start-reverse"
+          },
+          "children": [
+            {
+              "tag": "path",
+              "attrs": {
+                "d": "M 0 1.3 L 9 5 L 0 8.7 z",
+                "fill": "$d-orange-ink"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "rect",
+      "attrs": {
+        "x": "0",
+        "y": "0",
+        "width": "880",
+        "height": "606",
+        "fill": "$bg-canvas"
+      }
+    },
+    {
+      "component": "frame",
+      "id": "f18-c0",
+      "box": [
+        26,
+        22,
+        828,
+        70
+      ],
+      "accent": "input",
+      "variant": "header",
+      "band": 32,
+      "shadowId": "f18-card-shadow"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "48",
+        "y": "43.5",
+        "font-family": "@sans",
+        "font-size": "@body",
+        "font-weight": "700",
+        "fill": "$ink-deep"
+      },
+      "text": "Adquisición y gestión"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "48",
+        "y": "78",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "Ingestión · almacenamiento · metadatos · trazabilidad"
+    },
+    {
+      "component": "frame",
+      "id": "f18-c1",
+      "box": [
+        26,
+        104,
+        828,
+        70
+      ],
+      "accent": "storage",
+      "variant": "header",
+      "band": 32,
+      "shadowId": "f18-card-shadow"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "48",
+        "y": "125.5",
+        "font-family": "@sans",
+        "font-size": "@body",
+        "font-weight": "700",
+        "fill": "$ink-deep"
+      },
+      "text": "Armonización y calidad"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "48",
+        "y": "160",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "Armonización computacional, estructural y semántica · control de calidad"
+    },
+    {
+      "component": "frame",
+      "id": "f18-c2",
+      "box": [
+        26,
+        186,
+        828,
+        70
+      ],
+      "accent": "integration",
+      "variant": "header",
+      "band": 32,
+      "shadowId": "f18-card-shadow"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "48",
+        "y": "207.5",
+        "font-family": "@sans",
+        "font-size": "@body",
+        "font-weight": "700",
+        "fill": "$ink-deep"
+      },
+      "text": "Integración e interoperabilidad"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "48",
+        "y": "242",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "Agregación · resolución de entidades · integración multimodal · federación"
+    },
+    {
+      "component": "frame",
+      "id": "f18-c3",
+      "box": [
+        26,
+        268,
+        828,
+        70
+      ],
+      "accent": "service",
+      "variant": "header",
+      "band": 32,
+      "shadowId": "f18-card-shadow"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "48",
+        "y": "289.5",
+        "font-family": "@sans",
+        "font-size": "@body",
+        "font-weight": "700",
+        "fill": "$ink-deep"
+      },
+      "text": "Gestión del conocimiento"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "48",
+        "y": "324",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "Curación de evidencia · anotación y enriquecimiento"
+    },
+    {
+      "component": "frame",
+      "id": "f18-c4",
+      "box": [
+        26,
+        350,
+        828,
+        70
+      ],
+      "accent": "compute",
+      "variant": "header",
+      "band": 32,
+      "shadowId": "f18-card-shadow"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "48",
+        "y": "371.5",
+        "font-family": "@sans",
+        "font-size": "@body",
+        "font-weight": "700",
+        "fill": "$d-fg"
+      },
+      "text": "Descubrimiento y acceso"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "48",
+        "y": "406",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "Búsqueda y selección · API · distribución de datos"
+    },
+    {
+      "component": "frame",
+      "id": "f18-c5",
+      "box": [
+        26,
+        432,
+        828,
+        70
+      ],
+      "accent": "analysis",
+      "variant": "header",
+      "band": 32,
+      "shadowId": "f18-card-shadow"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "48",
+        "y": "453.5",
+        "font-family": "@sans",
+        "font-size": "@body",
+        "font-weight": "700",
+        "fill": "$ink-deep"
+      },
+      "text": "Explotación científica"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "48",
+        "y": "488",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "Análisis · visualización"
+    },
+    {
+      "component": "frame",
+      "id": "f18-c6",
+      "box": [
+        26,
+        514,
+        828,
+        70
+      ],
+      "accent": "neutral",
+      "variant": "header",
+      "band": 32,
+      "shadowId": "f18-card-shadow"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "48",
+        "y": "535.5",
+        "font-family": "@sans",
+        "font-size": "@body",
+        "font-weight": "700",
+        "fill": "$d-fg"
+      },
+      "text": "Computación"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "48",
+        "y": "570",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "Ejecución de procesos y workflows"
+    }
+  ]
+}

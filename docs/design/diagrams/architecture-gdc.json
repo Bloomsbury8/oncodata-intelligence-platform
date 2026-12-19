@@ -1,0 +1,123 @@
+{
+  "type": "flow",
+  "title": "Genomic Data Commons (GDC)",
+  "description": "Dos flujos complementarios: procesamiento molecular y modelado informacional; archivos, metadatos, servicios y análisis.",
+  "nodes": {
+    "n0": {
+      "role": "input",
+      "title": "Proyectos de investigación",
+      "body": "TCGA y otros estudios oncológicos"
+    },
+    "n1": {
+      "role": "input",
+      "title": "Datos moleculares",
+      "body": "Secuenciación de DNA/RNA · metilación"
+    },
+    "n2": {
+      "role": "input",
+      "title": "Datos clínicos y biospecímenes",
+      "body": "Casos · muestras · alícuotas"
+    },
+    "n3": {
+      "role": "integration",
+      "title": "Armonización computacional",
+      "body": "Pipelines · control de calidad · GRCh38 · STAR para expresión"
+    },
+    "n4": {
+      "role": "integration",
+      "title": "Armonización informacional",
+      "body": "Diccionario de datos · esquemas · validación · vocabularios"
+    },
+    "n5": {
+      "role": "storage",
+      "title": "Gestión de archivos",
+      "body": "Archivos moleculares originales y procesados"
+    },
+    "n6": {
+      "role": "storage",
+      "title": "Modelo y metadatos",
+      "body": "Entidades y relaciones · identificadores · índices"
+    },
+    "n7": {
+      "role": "service",
+      "title": "Servicios de acceso",
+      "body": "API REST/JSON · selección y recuperación de datos"
+    },
+    "n8": {
+      "role": "analysis",
+      "title": "Data Portal / Analysis Center",
+      "body": "Exploración y análisis de cohortes"
+    },
+    "n9": {
+      "role": "analysis",
+      "title": "Data Transfer Tool",
+      "body": "Descarga de archivos autorizados"
+    }
+  },
+  "rows": [
+    [
+      "n0"
+    ],
+    [
+      "n1",
+      "n2"
+    ],
+    [
+      "n3",
+      "n4"
+    ],
+    [
+      "n5",
+      "n6"
+    ],
+    [
+      "n7"
+    ],
+    [
+      "n8",
+      "n9"
+    ]
+  ],
+  "edges": [
+    [
+      "n0",
+      "n1"
+    ],
+    [
+      "n0",
+      "n2"
+    ],
+    [
+      "n1",
+      "n3"
+    ],
+    [
+      "n2",
+      "n4"
+    ],
+    [
+      "n3",
+      "n5"
+    ],
+    [
+      "n4",
+      "n6"
+    ],
+    [
+      "n5",
+      "n7"
+    ],
+    [
+      "n6",
+      "n7"
+    ],
+    [
+      "n7",
+      "n8"
+    ],
+    [
+      "n7",
+      "n9"
+    ]
+  ]
+}

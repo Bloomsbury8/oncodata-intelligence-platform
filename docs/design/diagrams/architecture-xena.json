@@ -1,0 +1,97 @@
+{
+  "type": "flow",
+  "title": "UCSC Xena",
+  "description": "Dos flujos de datos separados, consultados por el mismo cliente desde hubs públicos y privados.",
+  "nodes": {
+    "n0": {
+      "role": "input",
+      "title": "Datos públicos",
+      "body": "TCGA/GDC · GTEx · otros conjuntos"
+    },
+    "n1": {
+      "role": "input",
+      "title": "Datos de investigación propios",
+      "body": "Información no depositada en hubs públicos"
+    },
+    "n2": {
+      "role": "integration",
+      "title": "Preparación de datos",
+      "body": "Curación · estructuras tabulares y matrices"
+    },
+    "n3": {
+      "role": "integration",
+      "title": "Preparación local",
+      "body": "Formato compatible · correspondencia de muestras"
+    },
+    "n4": {
+      "role": "storage",
+      "title": "Hubs públicos",
+      "body": "Servidores de datos distribuidos"
+    },
+    "n5": {
+      "role": "storage",
+      "title": "Hubs privados",
+      "body": "Servidor de datos local o privado"
+    },
+    "n6": {
+      "role": "service",
+      "title": "Cliente de consulta distribuida",
+      "body": "El navegador consulta los hubs sin centralizar necesariamente los datos"
+    },
+    "n7": {
+      "role": "analysis",
+      "title": "Visualización y exploración",
+      "body": "Perfiles clínico-moleculares · comparación de grupos · correlación · supervivencia"
+    }
+  },
+  "rows": [
+    [
+      "n0",
+      "n1"
+    ],
+    [
+      "n2",
+      "n3"
+    ],
+    [
+      "n4",
+      "n5"
+    ],
+    [
+      "n6"
+    ],
+    [
+      "n7"
+    ]
+  ],
+  "edges": [
+    [
+      "n0",
+      "n2"
+    ],
+    [
+      "n1",
+      "n3"
+    ],
+    [
+      "n2",
+      "n4"
+    ],
+    [
+      "n3",
+      "n5"
+    ],
+    [
+      "n4",
+      "n6"
+    ],
+    [
+      "n5",
+      "n6"
+    ],
+    [
+      "n6",
+      "n7"
+    ]
+  ]
+}

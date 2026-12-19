@@ -1,0 +1,101 @@
+{
+  "type": "flow",
+  "title": "PharmacoDB 2.0 · arquitectura publicada en 2022",
+  "description": "Flujo de armonización y ETL de estudios farmacogenómicos según la publicación de 2022.",
+  "nodes": {
+    "n0": {
+      "role": "input",
+      "title": "Estudios farmacogenómicos",
+      "body": "GDSC1/2 · PRISM · otros cribados"
+    },
+    "n1": {
+      "role": "integration",
+      "title": "ORCESTRA / Pachyderm",
+      "body": "Procesamiento reproducible y control de procedencia"
+    },
+    "n2": {
+      "role": "storage",
+      "title": "PharmacoGx / PharmacoSets",
+      "body": "Objetos de datos estandarizados en R"
+    },
+    "n3": {
+      "role": "service",
+      "title": "Recursos de referencia",
+      "body": "Cellosaurus · ChEMBL"
+    },
+    "n4": {
+      "role": "integration",
+      "title": "PharmacoDI",
+      "body": "rPharmacoDI (R) · Python · Datatable · Snakemake · calidad"
+    },
+    "n5": {
+      "role": "storage",
+      "title": "Persistencia relacional",
+      "body": "MySQL en Azure · modelos · compuestos · estudios · métricas"
+    },
+    "n6": {
+      "role": "service",
+      "title": "Servicios de consulta",
+      "body": "Node.js · Express · GraphQL"
+    },
+    "n7": {
+      "role": "analysis",
+      "title": "Aplicación PharmacoDB",
+      "body": "Curvas dosis-respuesta · sensibilidad · asociaciones farmacogenómicas"
+    }
+  },
+  "rows": [
+    [
+      "n0"
+    ],
+    [
+      "n1"
+    ],
+    [
+      "n2",
+      "n3"
+    ],
+    [
+      "n4"
+    ],
+    [
+      "n5"
+    ],
+    [
+      "n6"
+    ],
+    [
+      "n7"
+    ]
+  ],
+  "edges": [
+    [
+      "n0",
+      "n1"
+    ],
+    [
+      "n1",
+      "n2"
+    ],
+    [
+      "n2",
+      "n4"
+    ],
+    [
+      "n3",
+      "n4"
+    ],
+    [
+      "n4",
+      "n5"
+    ],
+    [
+      "n5",
+      "n6"
+    ],
+    [
+      "n6",
+      "n7"
+    ]
+  ]
+}

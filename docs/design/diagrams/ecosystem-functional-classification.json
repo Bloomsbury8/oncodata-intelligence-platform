@@ -1,0 +1,423 @@
+{
+  "type": "scene",
+  "viewBox": "0 0 880 692",
+  "label": "Figura 1.5: Principales responsabilidades funcionales dentro del ecosistema de datos en oncología de precisión",
+  "elements": [
+    {
+      "tag": "defs",
+      "children": [
+        {
+          "tag": "filter",
+          "attrs": {
+            "id": "f15-card-shadow",
+            "x": "-6%",
+            "y": "-6%",
+            "width": "112%",
+            "height": "118%"
+          },
+          "children": [
+            {
+              "tag": "feDropShadow",
+              "attrs": {
+                "dx": "0",
+                "dy": "2",
+                "stdDeviation": "3.5",
+                "flood-color": "$ink-primary",
+                "flood-opacity": "0.08"
+              }
+            }
+          ]
+        },
+        {
+          "tag": "marker",
+          "attrs": {
+            "id": "f15-arrow-slate",
+            "viewBox": "0 0 10 10",
+            "refX": "8.5",
+            "refY": "5",
+            "markerWidth": "6.5",
+            "markerHeight": "6.5",
+            "orient": "auto-start-reverse"
+          },
+          "children": [
+            {
+              "tag": "path",
+              "attrs": {
+                "d": "M 0 1.3 L 9 5 L 0 8.7 z",
+                "fill": "$ink-muted"
+              }
+            }
+          ]
+        },
+        {
+          "tag": "marker",
+          "attrs": {
+            "id": "f15-arrow-green",
+            "viewBox": "0 0 10 10",
+            "refX": "8.5",
+            "refY": "5",
+            "markerWidth": "6.5",
+            "markerHeight": "6.5",
+            "orient": "auto-start-reverse"
+          },
+          "children": [
+            {
+              "tag": "path",
+              "attrs": {
+                "d": "M 0 1.3 L 9 5 L 0 8.7 z",
+                "fill": "$d-green-ink"
+              }
+            }
+          ]
+        },
+        {
+          "tag": "marker",
+          "attrs": {
+            "id": "f15-arrow-orange",
+            "viewBox": "0 0 10 10",
+            "refX": "8.5",
+            "refY": "5",
+            "markerWidth": "6.5",
+            "markerHeight": "6.5",
+            "orient": "auto-start-reverse"
+          },
+          "children": [
+            {
+              "tag": "path",
+              "attrs": {
+                "d": "M 0 1.3 L 9 5 L 0 8.7 z",
+                "fill": "$d-orange-ink"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "rect",
+      "attrs": {
+        "x": "0",
+        "y": "0",
+        "width": "880",
+        "height": "692",
+        "fill": "$bg-canvas"
+      }
+    },
+    {
+      "component": "frame",
+      "id": "f15-c0",
+      "box": [
+        26,
+        22,
+        828,
+        91
+      ],
+      "accent": "input",
+      "variant": "header",
+      "band": 33,
+      "shadowId": "f15-card-shadow"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "48",
+        "y": "44",
+        "font-family": "@sans",
+        "font-size": "@body",
+        "font-weight": "700",
+        "fill": "$ink-deep"
+      },
+      "text": "Generación de datos"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "48",
+        "y": "78",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "Consorcios y proyectos experimentales que producen datos biomédicos."
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "48",
+        "y": "100",
+        "font-family": "@mono",
+        "font-size": "@small",
+        "font-weight": "500",
+        "fill": "$ink-muted"
+      },
+      "text": "TCGA · AACR Project GENIE · CCLE · GDSC · PRISM"
+    },
+    {
+      "component": "frame",
+      "id": "f15-c1",
+      "box": [
+        26,
+        126,
+        828,
+        91
+      ],
+      "accent": "storage",
+      "variant": "header",
+      "band": 33,
+      "shadowId": "f15-card-shadow"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "48",
+        "y": "148",
+        "font-family": "@sans",
+        "font-size": "@body",
+        "font-weight": "700",
+        "fill": "$ink-deep"
+      },
+      "text": "Gestión y armonización"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "48",
+        "y": "182",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "Almacenamiento, procesamiento, normalización, curación y distribución."
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "48",
+        "y": "204",
+        "font-family": "@mono",
+        "font-size": "@small",
+        "font-weight": "500",
+        "fill": "$ink-muted"
+      },
+      "text": "GDC · PDC · IDC · ICGC ARGO · Cell Model Passports"
+    },
+    {
+      "component": "frame",
+      "id": "f15-c2",
+      "box": [
+        26,
+        230,
+        828,
+        109
+      ],
+      "accent": "integration",
+      "variant": "header",
+      "band": 33,
+      "shadowId": "f15-card-shadow"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "48",
+        "y": "252",
+        "font-family": "@sans",
+        "font-size": "@body",
+        "font-weight": "700",
+        "fill": "$ink-deep"
+      },
+      "text": "Agregación e integración"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "48",
+        "y": "285",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "Localización y vinculación de datos de diversas fuentes mediante modelos comunes,"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "48",
+        "y": "304",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "correspondencias entre entidades o federación."
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "48",
+        "y": "326",
+        "font-family": "@mono",
+        "font-size": "@small",
+        "font-weight": "500",
+        "fill": "$ink-muted"
+      },
+      "text": "CDA · PharmacoDB · UCSC Xena"
+    },
+    {
+      "component": "frame",
+      "id": "f15-c3",
+      "box": [
+        26,
+        352,
+        828,
+        91
+      ],
+      "accent": "analysis",
+      "variant": "header",
+      "band": 33,
+      "shadowId": "f15-card-shadow"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "48",
+        "y": "374",
+        "font-family": "@sans",
+        "font-size": "@body",
+        "font-weight": "700",
+        "fill": "$ink-deep"
+      },
+      "text": "Exploración y análisis"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "48",
+        "y": "408",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "Consulta, visualización y explotación científica de datos biomédicos."
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "48",
+        "y": "430",
+        "font-family": "@mono",
+        "font-size": "@small",
+        "font-weight": "500",
+        "fill": "$ink-muted"
+      },
+      "text": "cBioPortal · DepMap · UCSC Xena"
+    },
+    {
+      "component": "frame",
+      "id": "f15-c4",
+      "box": [
+        26,
+        456,
+        828,
+        109
+      ],
+      "accent": "service",
+      "variant": "header",
+      "band": 33,
+      "shadowId": "f15-card-shadow"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "48",
+        "y": "478",
+        "font-family": "@sans",
+        "font-size": "@body",
+        "font-weight": "700",
+        "fill": "$ink-deep"
+      },
+      "text": "Gestión del conocimiento"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "48",
+        "y": "511",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "Representación de evidencia científica y significado biológico o clínico"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "48",
+        "y": "530",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "de las alteraciones moleculares."
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "48",
+        "y": "552",
+        "font-family": "@mono",
+        "font-size": "@small",
+        "font-weight": "500",
+        "fill": "$ink-muted"
+      },
+      "text": "OncoKB · CIViC"
+    },
+    {
+      "component": "frame",
+      "id": "f15-c5",
+      "box": [
+        26,
+        578,
+        828,
+        91
+      ],
+      "accent": "neutral",
+      "variant": "header",
+      "band": 33,
+      "shadowId": "f15-card-shadow"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "48",
+        "y": "600",
+        "font-family": "@sans",
+        "font-size": "@body",
+        "font-weight": "700",
+        "fill": "$d-fg"
+      },
+      "text": "Infraestructuras de computación"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "48",
+        "y": "634",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "Entornos de ejecución, procesamiento escalable y gestión de recursos."
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "48",
+        "y": "656",
+        "font-family": "@mono",
+        "font-size": "@small",
+        "font-weight": "500",
+        "fill": "$ink-muted"
+      },
+      "text": "NCI Cloud Resources · Cancer Genomics Cloud"
+    }
+  ]
+}

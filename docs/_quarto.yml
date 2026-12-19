@@ -15,7 +15,7 @@ number-depth: 2
 
 format:
   html:
-    theme: [cosmo, oncodata-editorial.scss]
+    theme: [cosmo, design/tokens.scss, oncodata-editorial.scss]
     toc: true
     toc-depth: 3
     link-external-newwindow: true

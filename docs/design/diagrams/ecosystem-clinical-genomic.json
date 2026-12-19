@@ -1,0 +1,593 @@
+{
+  "type": "scene",
+  "viewBox": "0 0 880 718",
+  "label": "Figura 1.6: Relaciones seleccionadas del ecosistema clínico-genómico",
+  "elements": [
+    {
+      "tag": "defs",
+      "children": [
+        {
+          "tag": "filter",
+          "attrs": {
+            "id": "f16-card-shadow",
+            "x": "-6%",
+            "y": "-6%",
+            "width": "112%",
+            "height": "118%"
+          },
+          "children": [
+            {
+              "tag": "feDropShadow",
+              "attrs": {
+                "dx": "0",
+                "dy": "2",
+                "stdDeviation": "3.5",
+                "flood-color": "$ink-primary",
+                "flood-opacity": "0.08"
+              }
+            }
+          ]
+        },
+        {
+          "tag": "marker",
+          "attrs": {
+            "id": "f16-arrow-slate",
+            "viewBox": "0 0 10 10",
+            "refX": "8.5",
+            "refY": "5",
+            "markerWidth": "6.5",
+            "markerHeight": "6.5",
+            "orient": "auto-start-reverse"
+          },
+          "children": [
+            {
+              "tag": "path",
+              "attrs": {
+                "d": "M 0 1.3 L 9 5 L 0 8.7 z",
+                "fill": "$ink-muted"
+              }
+            }
+          ]
+        },
+        {
+          "tag": "marker",
+          "attrs": {
+            "id": "f16-arrow-green",
+            "viewBox": "0 0 10 10",
+            "refX": "8.5",
+            "refY": "5",
+            "markerWidth": "6.5",
+            "markerHeight": "6.5",
+            "orient": "auto-start-reverse"
+          },
+          "children": [
+            {
+              "tag": "path",
+              "attrs": {
+                "d": "M 0 1.3 L 9 5 L 0 8.7 z",
+                "fill": "$d-green-ink"
+              }
+            }
+          ]
+        },
+        {
+          "tag": "marker",
+          "attrs": {
+            "id": "f16-arrow-orange",
+            "viewBox": "0 0 10 10",
+            "refX": "8.5",
+            "refY": "5",
+            "markerWidth": "6.5",
+            "markerHeight": "6.5",
+            "orient": "auto-start-reverse"
+          },
+          "children": [
+            {
+              "tag": "path",
+              "attrs": {
+                "d": "M 0 1.3 L 9 5 L 0 8.7 z",
+                "fill": "$d-orange-ink"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "rect",
+      "attrs": {
+        "x": "0",
+        "y": "0",
+        "width": "880",
+        "height": "718",
+        "fill": "$bg-canvas"
+      }
+    },
+    {
+      "tag": "rect",
+      "attrs": {
+        "x": "20",
+        "y": "20",
+        "width": "840",
+        "height": "678",
+        "rx": "14",
+        "fill": "$bg-card",
+        "stroke": "$border-card",
+        "stroke-width": "1.4"
+      }
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "440",
+        "y": "57",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@body",
+        "font-weight": "800",
+        "letter-spacing": "1.4",
+        "fill": "$ink-primary"
+      },
+      "text": "ECOSISTEMA CLÍNICO-GENÓMICO"
+    },
+    {
+      "tag": "line",
+      "attrs": {
+        "x1": "250",
+        "y1": "68",
+        "x2": "630",
+        "y2": "68",
+        "stroke": "$border-light",
+        "stroke-width": "1.4"
+      }
+    },
+    {
+      "tag": "rect",
+      "attrs": {
+        "x": "44",
+        "y": "184",
+        "width": "388",
+        "height": "404",
+        "rx": "14",
+        "fill": "$d-green",
+        "fill-opacity": "0.07",
+        "stroke": "$d-green-ink",
+        "stroke-width": "1.8",
+        "stroke-dasharray": "7 5"
+      }
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "238",
+        "y": "213",
+        "text-anchor": "middle",
+        "font-family": "@mono",
+        "font-size": "@small",
+        "font-weight": "700",
+        "letter-spacing": "1.2",
+        "fill": "$d-green-ink"
+      },
+      "text": "NCI · CRDC"
+    },
+    {
+      "tag": "path",
+      "attrs": {
+        "d": "M 238 158 L 238 228",
+        "stroke": "$ink-muted",
+        "stroke-width": "2",
+        "fill": "none",
+        "marker-end": "url(#f16-arrow-slate)"
+      }
+    },
+    {
+      "tag": "path",
+      "attrs": {
+        "d": "M 238 310 L 238 352",
+        "stroke": "$ink-muted",
+        "stroke-width": "2",
+        "fill": "none",
+        "marker-end": "url(#f16-arrow-slate)"
+      }
+    },
+    {
+      "tag": "path",
+      "attrs": {
+        "d": "M 238 434 L 238 480",
+        "stroke": "$d-green-ink",
+        "stroke-width": "2",
+        "stroke-dasharray": "6 4",
+        "fill": "none",
+        "marker-end": "url(#f16-arrow-green)"
+      }
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "252",
+        "y": "462",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "font-weight": "600",
+        "fill": "$d-green-ink"
+      },
+      "text": "Consultas"
+    },
+    {
+      "tag": "path",
+      "attrs": {
+        "d": "M 404 271 L 492 271",
+        "stroke": "$ink-muted",
+        "stroke-width": "2",
+        "fill": "none",
+        "marker-end": "url(#f16-arrow-slate)"
+      }
+    },
+    {
+      "tag": "path",
+      "attrs": {
+        "d": "M 404 395 L 643 395 L 643 431",
+        "stroke": "$ink-muted",
+        "stroke-width": "2",
+        "fill": "none",
+        "marker-end": "url(#f16-arrow-slate)"
+      }
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "488",
+        "y": "385",
+        "font-family": "@mono",
+        "font-size": "@small",
+        "font-weight": "600",
+        "fill": "$ink-muted"
+      },
+      "text": "ETL"
+    },
+    {
+      "tag": "path",
+      "attrs": {
+        "d": "M 790 120 L 826 120 L 826 476 L 794 476",
+        "stroke": "$ink-muted",
+        "stroke-width": "2",
+        "fill": "none",
+        "marker-end": "url(#f16-arrow-slate)"
+      }
+    },
+    {
+      "tag": "path",
+      "attrs": {
+        "d": "M 643 594 L 643 522",
+        "stroke": "$d-orange-ink",
+        "stroke-width": "2.2",
+        "fill": "none",
+        "marker-end": "url(#f16-arrow-orange)"
+      }
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "657",
+        "y": "562",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "font-weight": "600",
+        "fill": "$d-orange-ink"
+      },
+      "text": "Anotación"
+    },
+    {
+      "component": "frame",
+      "id": "f16-tcga",
+      "box": [
+        72,
+        82,
+        332,
+        76
+      ],
+      "accent": "input",
+      "variant": "header",
+      "band": 37,
+      "shadowId": "f16-card-shadow"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "238",
+        "y": "106",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@body",
+        "font-weight": "700",
+        "fill": "$ink-deep"
+      },
+      "text": "TCGA"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "238",
+        "y": "143",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "Caracterización tumoral"
+    },
+    {
+      "component": "frame",
+      "id": "f16-genie",
+      "box": [
+        476,
+        82,
+        314,
+        76
+      ],
+      "accent": "input",
+      "variant": "header",
+      "band": 37,
+      "shadowId": "f16-card-shadow"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "633",
+        "y": "106",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@body",
+        "font-weight": "700",
+        "fill": "$ink-deep"
+      },
+      "text": "AACR Project GENIE"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "633",
+        "y": "143",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "Genómica clínica"
+    },
+    {
+      "component": "frame",
+      "id": "f16-gdc",
+      "box": [
+        72,
+        232,
+        332,
+        78
+      ],
+      "accent": "storage",
+      "variant": "header",
+      "band": 37,
+      "shadowId": "f16-card-shadow"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "238",
+        "y": "256",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@body",
+        "font-weight": "700",
+        "fill": "$ink-deep"
+      },
+      "text": "GDC"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "238",
+        "y": "295",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "Armonización genómica"
+    },
+    {
+      "component": "frame",
+      "id": "f16-cda",
+      "box": [
+        72,
+        356,
+        332,
+        78
+      ],
+      "accent": "integration",
+      "variant": "header",
+      "band": 37,
+      "shadowId": "f16-card-shadow"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "238",
+        "y": "380",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@body",
+        "font-weight": "700",
+        "fill": "$ink-deep"
+      },
+      "text": "CDA"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "238",
+        "y": "419",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "Agregación de información"
+    },
+    {
+      "component": "frame",
+      "id": "f16-cr",
+      "box": [
+        72,
+        484,
+        332,
+        78
+      ],
+      "accent": "neutral",
+      "variant": "header",
+      "band": 37,
+      "shadowId": "f16-card-shadow"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "238",
+        "y": "508",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@body",
+        "font-weight": "700",
+        "fill": "$d-fg"
+      },
+      "text": "Cloud Resources"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "238",
+        "y": "547",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "Computación en la nube"
+    },
+    {
+      "component": "frame",
+      "id": "f16-xena",
+      "box": [
+        496,
+        232,
+        294,
+        78
+      ],
+      "accent": "analysis",
+      "variant": "header",
+      "band": 37,
+      "shadowId": "f16-card-shadow"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "643",
+        "y": "256",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@body",
+        "font-weight": "700",
+        "fill": "$ink-deep"
+      },
+      "text": "UCSC Xena"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "643",
+        "y": "295",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "Exploración federada"
+    },
+    {
+      "component": "frame",
+      "id": "f16-cbp",
+      "box": [
+        496,
+        435,
+        294,
+        83
+      ],
+      "accent": "analysis",
+      "variant": "header",
+      "band": 39,
+      "shadowId": "f16-card-shadow"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "643",
+        "y": "461",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@body",
+        "font-weight": "700",
+        "fill": "$ink-deep"
+      },
+      "text": "cBioPortal"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "643",
+        "y": "501",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "Análisis de cohortes"
+    },
+    {
+      "component": "frame",
+      "id": "f16-kb",
+      "box": [
+        496,
+        594,
+        294,
+        78
+      ],
+      "accent": "service",
+      "variant": "header",
+      "band": 37,
+      "shadowId": "f16-card-shadow"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "643",
+        "y": "618",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@body",
+        "font-weight": "700",
+        "fill": "$ink-deep"
+      },
+      "text": "CIViC · OncoKB"
+    },
+    {
+      "tag": "text",
+      "attrs": {
+        "x": "643",
+        "y": "657",
+        "text-anchor": "middle",
+        "font-family": "@sans",
+        "font-size": "@label",
+        "fill": "$ink-primary"
+      },
+      "text": "Evidencia científica"
+    }
+  ]
+}

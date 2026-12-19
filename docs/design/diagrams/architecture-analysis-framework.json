@@ -1,0 +1,67 @@
+{
+  "type": "flow",
+  "title": "Marco de análisis arquitectónico",
+  "description": "Cinco responsabilidades para comparar las arquitecturas de las plataformas.",
+  "nodes": {
+    "n0": {
+      "role": "input",
+      "title": "Datos de entrada",
+      "body": "Fuentes · modalidades · unidades de observación"
+    },
+    "n1": {
+      "role": "integration",
+      "title": "Procesamiento e integración",
+      "body": "Transformaciones · armonización · correspondencias entre entidades"
+    },
+    "n2": {
+      "role": "storage",
+      "title": "Organización y persistencia",
+      "body": "Modelos de datos · metadatos · almacenamiento"
+    },
+    "n3": {
+      "role": "service",
+      "title": "Servicios computacionales",
+      "body": "Interfaces de consulta · mecanismos de acceso"
+    },
+    "n4": {
+      "role": "analysis",
+      "title": "Explotación científica",
+      "body": "Exploración · análisis · reutilización"
+    }
+  },
+  "rows": [
+    [
+      "n0"
+    ],
+    [
+      "n1"
+    ],
+    [
+      "n2"
+    ],
+    [
+      "n3"
+    ],
+    [
+      "n4"
+    ]
+  ],
+  "edges": [
+    [
+      "n0",
+      "n1"
+    ],
+    [
+      "n1",
+      "n2"
+    ],
+    [
+      "n2",
+      "n3"
+    ],
+    [
+      "n3",
+      "n4"
+    ]
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "type": "flow",
+  "title": "cBioPortal · versión 7",
+  "description": "Preparación e importación de estudios, almacenamiento analítico ClickHouse, servicios REST y anotación externa.",
+  "nodes": {
+    "n0": {
+      "role": "input",
+      "title": "Estudios clínico-genómicos",
+      "body": "TCGA (parte vía CDA) · GENIE · otros estudios"
+    },
+    "n1": {
+      "role": "integration",
+      "title": "Preparación e importación",
+      "body": "Formatos de estudio · validación · metaImport.py (Python)"
+    },
+    "n2": {
+      "role": "storage",
+      "title": "ClickHouse: tablas de base",
+      "body": "Pacientes · muestras · datos clínicos · perfiles moleculares"
+    },
+    "n3": {
+      "role": "storage",
+      "title": "ClickHouse: tablas derivadas",
+      "body": "Precomputación y desnormalización para acelerar consultas"
+    },
+    "n4": {
+      "role": "service",
+      "title": "Servicios de aplicación",
+      "body": "Java/Spring · API REST/OpenAPI · caché Redis opcional"
+    },
+    "n5": {
+      "role": "service",
+      "title": "Anotaciones externas",
+      "body": "OncoKB · CIViC"
+    },
+    "n6": {
+      "role": "analysis",
+      "title": "Aplicación web",
+      "body": "React · MobX · visualización de cohortes, OncoPrint y supervivencia"
+    }
+  },
+  "rows": [
+    [
+      "n0"
+    ],
+    [
+      "n1"
+    ],
+    [
+      "n2"
+    ],
+    [
+      "n3"
+    ],
+    [
+      "n4",
+      "n5"
+    ],
+    [
+      "n6"
+    ]
+  ],
+  "edges": [
+    [
+      "n0",
+      "n1"
+    ],
+    [
+      "n1",
+      "n2"
+    ],
+    [
+      "n2",
+      "n3"
+    ],
+    [
+      "n3",
+      "n4"
+    ],
+    [
+      "n4",
+      "n6"
+    ],
+    [
+      "n5",
+      "n6"
+    ]
+  ]
+}

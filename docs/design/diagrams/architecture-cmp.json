@@ -1,0 +1,77 @@
+{
+  "type": "flow",
+  "title": "Cell Model Passports",
+  "description": "Curación de identidad y caracterización mediante un registro de entidades y vínculos externos.",
+  "nodes": {
+    "n0": {
+      "role": "input",
+      "title": "Origen y caracterización",
+      "body": "Pacientes · muestras · modelos · datos moleculares y funcionales"
+    },
+    "n1": {
+      "role": "integration",
+      "title": "Curación e integración",
+      "body": "Normalización de atributos · identificadores externos · procedencia"
+    },
+    "n2": {
+      "role": "storage",
+      "title": "Registro de entidades",
+      "body": "Relaciones paciente–muestra–modelo · enlaces a recursos de datos"
+    },
+    "n3": {
+      "role": "service",
+      "title": "API",
+      "body": "REST · JSON:API · OpenAPI"
+    },
+    "n4": {
+      "role": "analysis",
+      "title": "Pasaporte del modelo",
+      "body": "Características e identificadores del modelo"
+    },
+    "n5": {
+      "role": "analysis",
+      "title": "Acceso programático",
+      "body": "Consulta y recuperación de información vinculada"
+    }
+  },
+  "rows": [
+    [
+      "n0"
+    ],
+    [
+      "n1"
+    ],
+    [
+      "n2"
+    ],
+    [
+      "n3"
+    ],
+    [
+      "n4",
+      "n5"
+    ]
+  ],
+  "edges": [
+    [
+      "n0",
+      "n1"
+    ],
+    [
+      "n1",
+      "n2"
+    ],
+    [
+      "n2",
+      "n3"
+    ],
+    [
+      "n3",
+      "n4"
+    ],
+    [
+      "n3",
+      "n5"
+    ]
+  ]
+}
