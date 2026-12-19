@@ -1,1 +1,63 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="594" viewBox="0 0 880 594" role="img" aria-labelledby="title description"><title id="title">Marco de análisis arquitectónico</title><desc id="description">Cinco responsabilidades para comparar las arquitecturas de las plataformas.</desc><defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#80929A"/></marker></defs><rect width="880" height="594" fill="#ffffff"/><g font-family="system-ui, -apple-system, Segoe UI, sans-serif"><text x="440.0" y="31.0" text-anchor="middle" font-size="22" font-weight="650" fill="#253F4C">Marco de análisis arquitectónico</text><path d="M440.0,132.0 L440.0,164.0" stroke="#80929A" stroke-width="2" fill="none" marker-end="url(#arrow)"/><path d="M440.0,243.0 L440.0,275.0" stroke="#80929A" stroke-width="2" fill="none" marker-end="url(#arrow)"/><path d="M440.0,354.0 L440.0,386.0" stroke="#80929A" stroke-width="2" fill="none" marker-end="url(#arrow)"/><path d="M440.0,465.0 L440.0,497.0" stroke="#80929A" stroke-width="2" fill="none" marker-end="url(#arrow)"/><rect x="60.0" y="53.0" width="760.0" height="79.0" rx="10" fill="#DAE8F7" stroke="#315984" stroke-opacity=".23"/><text x="440.0" y="87.5" text-anchor="middle" font-size="18" font-weight="650" fill="#315984">Datos de entrada</text><text x="440.0" y="110.5" text-anchor="middle" font-size="16" font-weight="400" fill="#253447">Fuentes · modalidades · unidades de observación</text><rect x="60.0" y="164.0" width="760.0" height="79.0" rx="10" fill="#CDE9E2" stroke="#19695F" stroke-opacity=".23"/><text x="440.0" y="198.5" text-anchor="middle" font-size="18" font-weight="650" fill="#19695F">Procesamiento e integración</text><text x="440.0" y="221.5" text-anchor="middle" font-size="16" font-weight="400" fill="#253447">Transformaciones · armonización · correspondencias entre entidades</text><rect x="60.0" y="275.0" width="760.0" height="79.0" rx="10" fill="#E1E7EC" stroke="#435666" stroke-opacity=".23"/><text x="440.0" y="309.5" text-anchor="middle" font-size="18" font-weight="650" fill="#435666">Organización y persistencia</text><text x="440.0" y="332.5" text-anchor="middle" font-size="16" font-weight="400" fill="#253447">Modelos de datos · metadatos · almacenamiento</text><rect x="60.0" y="386.0" width="760.0" height="79.0" rx="10" fill="#F7E9CD" stroke="#8C611F" stroke-opacity=".23"/><text x="440.0" y="420.5" text-anchor="middle" font-size="18" font-weight="650" fill="#8C611F">Servicios computacionales</text><text x="440.0" y="443.5" text-anchor="middle" font-size="16" font-weight="400" fill="#253447">Interfaces de consulta · mecanismos de acceso</text><rect x="60.0" y="497.0" width="760.0" height="79.0" rx="10" fill="#E7DFF3" stroke="#69488C" stroke-opacity=".23"/><text x="440.0" y="531.5" text-anchor="middle" font-size="18" font-weight="650" fill="#69488C">Explotación científica</text><text x="440.0" y="554.5" text-anchor="middle" font-size="16" font-weight="400" fill="#253447">Exploración · análisis · reutilización</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 602" width="100%" role="img" aria-labelledby="title description">
+  <title id="title">Marco de análisis arquitectónico</title>
+  <desc id="description">Cinco responsabilidades para comparar las arquitecturas de las plataformas.</desc>
+  <defs>
+    <filter id="card-shadow" x="-6%" y="-6%" width="112%" height="118%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3.5" flood-color="#282A36" flood-opacity=".08"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.3 L 9 5 L 0 8.7 z" fill="#44475A"/>
+    </marker>
+    <clipPath id="card-0">
+      <rect x="60" y="61" width="760" height="79" rx="9"/>
+    </clipPath>
+    <clipPath id="card-1">
+      <rect x="60" y="172" width="760" height="79" rx="9"/>
+    </clipPath>
+    <clipPath id="card-2">
+      <rect x="60" y="283" width="760" height="79" rx="9"/>
+    </clipPath>
+    <clipPath id="card-3">
+      <rect x="60" y="394" width="760" height="79" rx="9"/>
+    </clipPath>
+    <clipPath id="card-4">
+      <rect x="60" y="505" width="760" height="79" rx="9"/>
+    </clipPath>
+  </defs>
+  <rect x="0" y="0" width="880" height="602" fill="#FAF9F6"/>
+  <text x="440" y="33" text-anchor="middle" font-size="24" font-weight="800" fill="#282A36" font-family="Inter, system-ui, sans-serif">Marco de análisis arquitectónico</text>
+  <path d="M440 140 L440 172" stroke="#44475A" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M440 251 L440 283" stroke="#44475A" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M440 362 L440 394" stroke="#44475A" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M440 473 L440 505" stroke="#44475A" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <rect x="60" y="61" width="760" height="79" rx="9" fill="#FFFFFF" stroke="#CFD3E2" stroke-width="1.3" filter="url(#card-shadow)"/>
+  <rect x="60" y="61" width="760" height="36" fill="#9E7DE3" clip-path="url(#card-0)"/>
+  <line x1="60" y1="97" x2="820" y2="97" stroke="#16171F" stroke-opacity=".16" clip-path="url(#card-0)"/>
+  <rect x="60" y="61" width="760" height="79" rx="9" fill="none" stroke="#CFD3E2" stroke-width="1"/>
+  <text x="440" y="86" text-anchor="middle" font-size="21" font-weight="700" fill="#16171F" font-family="Inter, system-ui, sans-serif">Datos de entrada</text>
+  <text x="440" y="125" text-anchor="middle" font-size="18.5" font-weight="400" fill="#282A36" font-family="Inter, system-ui, sans-serif">Fuentes · modalidades · unidades de observación</text>
+  <rect x="60" y="172" width="760" height="79" rx="9" fill="#FFFFFF" stroke="#CFD3E2" stroke-width="1.3" filter="url(#card-shadow)"/>
+  <rect x="60" y="172" width="760" height="36" fill="#42D186" clip-path="url(#card-1)"/>
+  <line x1="60" y1="208" x2="820" y2="208" stroke="#16171F" stroke-opacity=".16" clip-path="url(#card-1)"/>
+  <rect x="60" y="172" width="760" height="79" rx="9" fill="none" stroke="#CFD3E2" stroke-width="1"/>
+  <text x="440" y="197" text-anchor="middle" font-size="21" font-weight="700" fill="#16171F" font-family="Inter, system-ui, sans-serif">Procesamiento e integración</text>
+  <text x="440" y="236" text-anchor="middle" font-size="18.5" font-weight="400" fill="#282A36" font-family="Inter, system-ui, sans-serif">Transformaciones · armonización · correspondencias entre entidades</text>
+  <rect x="60" y="283" width="760" height="79" rx="9" fill="#FFFFFF" stroke="#CFD3E2" stroke-width="1.3" filter="url(#card-shadow)"/>
+  <rect x="60" y="283" width="760" height="36" fill="#4CC4DE" clip-path="url(#card-2)"/>
+  <line x1="60" y1="319" x2="820" y2="319" stroke="#16171F" stroke-opacity=".16" clip-path="url(#card-2)"/>
+  <rect x="60" y="283" width="760" height="79" rx="9" fill="none" stroke="#CFD3E2" stroke-width="1"/>
+  <text x="440" y="308" text-anchor="middle" font-size="21" font-weight="700" fill="#16171F" font-family="Inter, system-ui, sans-serif">Organización y persistencia</text>
+  <text x="440" y="347" text-anchor="middle" font-size="18.5" font-weight="400" fill="#282A36" font-family="Inter, system-ui, sans-serif">Modelos de datos · metadatos · almacenamiento</text>
+  <rect x="60" y="394" width="760" height="79" rx="9" fill="#FFFFFF" stroke="#CFD3E2" stroke-width="1.3" filter="url(#card-shadow)"/>
+  <rect x="60" y="394" width="760" height="36" fill="#ED9B49" clip-path="url(#card-3)"/>
+  <line x1="60" y1="430" x2="820" y2="430" stroke="#16171F" stroke-opacity=".16" clip-path="url(#card-3)"/>
+  <rect x="60" y="394" width="760" height="79" rx="9" fill="none" stroke="#CFD3E2" stroke-width="1"/>
+  <text x="440" y="419" text-anchor="middle" font-size="21" font-weight="700" fill="#16171F" font-family="Inter, system-ui, sans-serif">Servicios computacionales</text>
+  <text x="440" y="458" text-anchor="middle" font-size="18.5" font-weight="400" fill="#282A36" font-family="Inter, system-ui, sans-serif">Interfaces de consulta · mecanismos de acceso</text>
+  <rect x="60" y="505" width="760" height="79" rx="9" fill="#FFFFFF" stroke="#CFD3E2" stroke-width="1.3" filter="url(#card-shadow)"/>
+  <rect x="60" y="505" width="760" height="36" fill="#DE5C94" clip-path="url(#card-4)"/>
+  <line x1="60" y1="541" x2="820" y2="541" stroke="#16171F" stroke-opacity=".16" clip-path="url(#card-4)"/>
+  <rect x="60" y="505" width="760" height="79" rx="9" fill="none" stroke="#CFD3E2" stroke-width="1"/>
+  <text x="440" y="530" text-anchor="middle" font-size="21" font-weight="700" fill="#16171F" font-family="Inter, system-ui, sans-serif">Explotación científica</text>
+  <text x="440" y="569" text-anchor="middle" font-size="18.5" font-weight="400" fill="#282A36" font-family="Inter, system-ui, sans-serif">Exploración · análisis · reutilización</text>
+</svg>

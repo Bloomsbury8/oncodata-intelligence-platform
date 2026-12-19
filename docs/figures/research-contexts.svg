@@ -31,9 +31,9 @@
   <rect x="36" y="28" width="384" height="154" rx="10" fill="none" stroke="#CFD3E2" stroke-width="1"/>
 
   <text x="228" y="56" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="18.5" font-weight="700" fill="#16171F">Investigación clínica</text>
-  <text x="228" y="102" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#282A36">Pacientes y tumores</text>
-  <text x="228" y="130" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#282A36">Biopsias y muestras</text>
-  <text x="228" y="158" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#282A36">Seguimiento clínico</text>
+  <text x="228" y="102" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="17" fill="#282A36">Pacientes y tumores</text>
+  <text x="228" y="130" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="17" fill="#282A36">Biopsias y muestras</text>
+  <text x="228" y="158" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="17" fill="#282A36">Seguimiento clínico</text>
 
   <!-- Investigación preclínica (#4CC4DE) -->
   
@@ -48,9 +48,9 @@
   <rect x="460" y="28" width="384" height="154" rx="10" fill="none" stroke="#CFD3E2" stroke-width="1"/>
 
   <text x="652" y="56" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="18.5" font-weight="700" fill="#16171F">Investigación preclínica</text>
-  <text x="652" y="102" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#282A36">Líneas celulares</text>
-  <text x="652" y="130" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#282A36">Organoides</text>
-  <text x="652" y="158" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#282A36">Otros modelos experimentales</text>
+  <text x="652" y="102" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="17" fill="#282A36">Líneas celulares</text>
+  <text x="652" y="130" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="17" fill="#282A36">Organoides</text>
+  <text x="652" y="158" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="17" fill="#282A36">Otros modelos experimentales</text>
 
   <!-- Investigación traslacional (#9E7DE3) -->
   
@@ -65,6 +65,6 @@
   <rect x="136" y="242" width="608" height="128" rx="10" fill="none" stroke="#CFD3E2" stroke-width="1"/>
 
   <text x="440" y="270" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="19.5" font-weight="700" fill="#16171F">Investigación traslacional</text>
-  <text x="440" y="314" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#282A36">Conexión entre conocimiento experimental y problemas clínicos,</text>
-  <text x="440" y="340" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#282A36">mediante procedimientos de validación apropiados</text>
+  <text x="440" y="314" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="17" fill="#282A36">Conexión entre conocimiento experimental y problemas clínicos,</text>
+  <text x="440" y="340" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="17" fill="#282A36">mediante procedimientos de validación apropiados</text>
 </svg>

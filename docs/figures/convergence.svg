@@ -24,32 +24,32 @@
   <circle cx="440" cy="384" r="180" fill="#DE5C94" fill-opacity="0.10" stroke="#C6286C" stroke-width="2.2"/>
 
   <!-- Bioinformática -->
-  <text x="246" y="138" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="20.5" font-weight="700" fill="#197487">Bioinformática</text>
-  <text x="246" y="172" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#282A36">Datos ómicos</text>
-  <text x="246" y="196" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#282A36">Anotación</text>
-  <text x="246" y="220" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#282A36">Biología</text>
+  <text x="262" y="138" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="20.5" font-weight="700" fill="#197487">Bioinformática</text>
+  <text x="262" y="172" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="17" fill="#282A36">Datos ómicos</text>
+  <text x="262" y="196" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="17" fill="#282A36">Anotación</text>
+  <text x="262" y="220" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="17" fill="#282A36">Biología</text>
 
   <!-- Ingeniería de datos -->
-  <text x="634" y="138" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="700" fill="#7A4DD9">Ingeniería de datos</text>
-  <text x="634" y="172" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#282A36">Integración</text>
-  <text x="634" y="196" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#282A36">Procesamiento</text>
+  <text x="608" y="138" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="700" fill="#7A4DD9">Ingeniería de datos</text>
+  <text x="608" y="172" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="17" fill="#282A36">Integración</text>
+  <text x="608" y="196" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="17" fill="#282A36">Procesamiento</text>
 
   <!-- Ciencia de datos -->
   <text x="440" y="456" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="20.5" font-weight="700" fill="#C6286C">Ciencia de datos</text>
-  <text x="440" y="488" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#282A36">Estadística · ML · Visualización</text>
-  <text x="440" y="512" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#282A36">Modelización y validación</text>
+  <text x="440" y="488" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="17" fill="#282A36">Estadística · ML · Visualización</text>
+  <text x="440" y="512" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="17" fill="#282A36">Modelización y validación</text>
 
   <!-- Pairwise overlaps -->
-  <text x="440" y="158" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="13.8" font-weight="600" fill="#44475A">Datos</text>
-  <text x="440" y="176" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="13.8" font-weight="600" fill="#44475A">armonizados</text>
+  <text x="440" y="158" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="15.5" font-weight="600" fill="#44475A">Datos</text>
+  <text x="440" y="176" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="15.5" font-weight="600" fill="#44475A">armonizados</text>
 
-  <text x="314" y="349" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="13.8" font-weight="600" fill="#44475A">Interpretación</text>
-  <text x="566" y="349" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="13.8" font-weight="600" fill="#44475A">Datos analíticos</text>
+  <text x="329" y="350" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="600" fill="#44475A">Interpretación</text>
+  <text x="546" y="350" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="600" fill="#44475A">Datos analíticos</text>
 
   <!-- Triple center -->
-  <text x="440" y="271" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="800" fill="#16171F">Análisis</text>
-  <text x="440" y="292" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="800" fill="#16171F">oncológico</text>
-  <text x="440" y="313" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="800" fill="#16171F">integrado</text>
+  <text x="440" y="271" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="17.5" font-weight="800" fill="#16171F">Análisis</text>
+  <text x="440" y="292" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="17.5" font-weight="800" fill="#16171F">oncológico</text>
+  <text x="440" y="313" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="17.5" font-weight="800" fill="#16171F">integrado</text>
 
   <!-- Base foundation card (#282A36) -->
   
@@ -63,6 +63,6 @@
   <line x1="28" y1="626" x2="852" y2="626" stroke="#16171F" stroke-opacity="0.16" stroke-width="1" clip-path="url(#f14-base)"/>
   <rect x="28" y="592" width="824" height="74" rx="10" fill="none" stroke="#CFD3E2" stroke-width="1"/>
 
-  <text x="440" y="615" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="700" fill="#F8F8F2">Ingeniería del software</text>
-  <text x="440" y="651" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="500" fill="#282A36">Arquitectura · Automatización · Pruebas · Mantenimiento · Documentación</text>
+  <text x="440" y="615" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="18.5" font-weight="700" fill="#F8F8F2">Ingeniería del software</text>
+  <text x="440" y="651" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="500" fill="#282A36">Arquitectura · Automatización · Pruebas · Mantenimiento · Documentación</text>
 </svg>

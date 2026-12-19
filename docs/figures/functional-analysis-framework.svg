@@ -24,7 +24,7 @@
   <rect x="26" y="22" width="828" height="32" fill="#9E7DE3" clip-path="url(#f18-c0)"/>
   <line x1="26" y1="54" x2="854" y2="54" stroke="#16171F" stroke-opacity="0.16" stroke-width="1" clip-path="url(#f18-c0)"/>
   <rect x="26" y="22" width="828" height="70" rx="9" fill="none" stroke="#CFD3E2" stroke-width="1"/>
-<text x="48" y="43.5" font-family="Inter, system-ui, sans-serif" font-size="15.5" font-weight="700" fill="#16171F">Adquisición y gestión</text><text x="48" y="78" font-family="Inter, system-ui, sans-serif" font-size="13.8" fill="#282A36">Ingestión · almacenamiento · metadatos · trazabilidad</text>
+<text x="48" y="43.5" font-family="Inter, system-ui, sans-serif" font-size="18.5" font-weight="700" fill="#16171F">Adquisición y gestión</text><text x="48" y="78" font-family="Inter, system-ui, sans-serif" font-size="17" fill="#282A36">Ingestión · almacenamiento · metadatos · trazabilidad</text>
   <g filter="url(#f18-card-shadow)">
     <rect x="26" y="104" width="828" height="70" rx="9" fill="#FFFFFF" stroke="#CFD3E2" stroke-width="1.3"/>
   </g>
@@ -34,7 +34,7 @@
   <rect x="26" y="104" width="828" height="32" fill="#4CC4DE" clip-path="url(#f18-c1)"/>
   <line x1="26" y1="136" x2="854" y2="136" stroke="#16171F" stroke-opacity="0.16" stroke-width="1" clip-path="url(#f18-c1)"/>
   <rect x="26" y="104" width="828" height="70" rx="9" fill="none" stroke="#CFD3E2" stroke-width="1"/>
-<text x="48" y="125.5" font-family="Inter, system-ui, sans-serif" font-size="15.5" font-weight="700" fill="#16171F">Armonización y calidad</text><text x="48" y="160" font-family="Inter, system-ui, sans-serif" font-size="13.8" fill="#282A36">Armonización computacional, estructural y semántica · control de calidad</text>
+<text x="48" y="125.5" font-family="Inter, system-ui, sans-serif" font-size="18.5" font-weight="700" fill="#16171F">Armonización y calidad</text><text x="48" y="160" font-family="Inter, system-ui, sans-serif" font-size="17" fill="#282A36">Armonización computacional, estructural y semántica · control de calidad</text>
   <g filter="url(#f18-card-shadow)">
     <rect x="26" y="186" width="828" height="70" rx="9" fill="#FFFFFF" stroke="#CFD3E2" stroke-width="1.3"/>
   </g>
@@ -44,7 +44,7 @@
   <rect x="26" y="186" width="828" height="32" fill="#42D186" clip-path="url(#f18-c2)"/>
   <line x1="26" y1="218" x2="854" y2="218" stroke="#16171F" stroke-opacity="0.16" stroke-width="1" clip-path="url(#f18-c2)"/>
   <rect x="26" y="186" width="828" height="70" rx="9" fill="none" stroke="#CFD3E2" stroke-width="1"/>
-<text x="48" y="207.5" font-family="Inter, system-ui, sans-serif" font-size="15.5" font-weight="700" fill="#16171F">Integración e interoperabilidad</text><text x="48" y="242" font-family="Inter, system-ui, sans-serif" font-size="13.8" fill="#282A36">Agregación · resolución de entidades · integración multimodal · federación</text>
+<text x="48" y="207.5" font-family="Inter, system-ui, sans-serif" font-size="18.5" font-weight="700" fill="#16171F">Integración e interoperabilidad</text><text x="48" y="242" font-family="Inter, system-ui, sans-serif" font-size="17" fill="#282A36">Agregación · resolución de entidades · integración multimodal · federación</text>
   <g filter="url(#f18-card-shadow)">
     <rect x="26" y="268" width="828" height="70" rx="9" fill="#FFFFFF" stroke="#CFD3E2" stroke-width="1.3"/>
   </g>
@@ -54,7 +54,7 @@
   <rect x="26" y="268" width="828" height="32" fill="#ED9B49" clip-path="url(#f18-c3)"/>
   <line x1="26" y1="300" x2="854" y2="300" stroke="#16171F" stroke-opacity="0.16" stroke-width="1" clip-path="url(#f18-c3)"/>
   <rect x="26" y="268" width="828" height="70" rx="9" fill="none" stroke="#CFD3E2" stroke-width="1"/>
-<text x="48" y="289.5" font-family="Inter, system-ui, sans-serif" font-size="15.5" font-weight="700" fill="#16171F">Gestión del conocimiento</text><text x="48" y="324" font-family="Inter, system-ui, sans-serif" font-size="13.8" fill="#282A36">Curación de evidencia · anotación y enriquecimiento</text>
+<text x="48" y="289.5" font-family="Inter, system-ui, sans-serif" font-size="18.5" font-weight="700" fill="#16171F">Gestión del conocimiento</text><text x="48" y="324" font-family="Inter, system-ui, sans-serif" font-size="17" fill="#282A36">Curación de evidencia · anotación y enriquecimiento</text>
   <g filter="url(#f18-card-shadow)">
     <rect x="26" y="350" width="828" height="70" rx="9" fill="#FFFFFF" stroke="#CFD3E2" stroke-width="1.3"/>
   </g>
@@ -64,7 +64,7 @@
   <rect x="26" y="350" width="828" height="32" fill="#44475A" clip-path="url(#f18-c4)"/>
   <line x1="26" y1="382" x2="854" y2="382" stroke="#16171F" stroke-opacity="0.16" stroke-width="1" clip-path="url(#f18-c4)"/>
   <rect x="26" y="350" width="828" height="70" rx="9" fill="none" stroke="#CFD3E2" stroke-width="1"/>
-<text x="48" y="371.5" font-family="Inter, system-ui, sans-serif" font-size="15.5" font-weight="700" fill="#F8F8F2">Descubrimiento y acceso</text><text x="48" y="406" font-family="Inter, system-ui, sans-serif" font-size="13.8" fill="#282A36">Búsqueda y selección · API · distribución de datos</text>
+<text x="48" y="371.5" font-family="Inter, system-ui, sans-serif" font-size="18.5" font-weight="700" fill="#F8F8F2">Descubrimiento y acceso</text><text x="48" y="406" font-family="Inter, system-ui, sans-serif" font-size="17" fill="#282A36">Búsqueda y selección · API · distribución de datos</text>
   <g filter="url(#f18-card-shadow)">
     <rect x="26" y="432" width="828" height="70" rx="9" fill="#FFFFFF" stroke="#CFD3E2" stroke-width="1.3"/>
   </g>
@@ -74,7 +74,7 @@
   <rect x="26" y="432" width="828" height="32" fill="#DE5C94" clip-path="url(#f18-c5)"/>
   <line x1="26" y1="464" x2="854" y2="464" stroke="#16171F" stroke-opacity="0.16" stroke-width="1" clip-path="url(#f18-c5)"/>
   <rect x="26" y="432" width="828" height="70" rx="9" fill="none" stroke="#CFD3E2" stroke-width="1"/>
-<text x="48" y="453.5" font-family="Inter, system-ui, sans-serif" font-size="15.5" font-weight="700" fill="#16171F">Explotación científica</text><text x="48" y="488" font-family="Inter, system-ui, sans-serif" font-size="13.8" fill="#282A36">Análisis · visualización</text>
+<text x="48" y="453.5" font-family="Inter, system-ui, sans-serif" font-size="18.5" font-weight="700" fill="#16171F">Explotación científica</text><text x="48" y="488" font-family="Inter, system-ui, sans-serif" font-size="17" fill="#282A36">Análisis · visualización</text>
   <g filter="url(#f18-card-shadow)">
     <rect x="26" y="514" width="828" height="70" rx="9" fill="#FFFFFF" stroke="#CFD3E2" stroke-width="1.3"/>
   </g>
@@ -84,5 +84,5 @@
   <rect x="26" y="514" width="828" height="32" fill="#282A36" clip-path="url(#f18-c6)"/>
   <line x1="26" y1="546" x2="854" y2="546" stroke="#16171F" stroke-opacity="0.16" stroke-width="1" clip-path="url(#f18-c6)"/>
   <rect x="26" y="514" width="828" height="70" rx="9" fill="none" stroke="#CFD3E2" stroke-width="1"/>
-<text x="48" y="535.5" font-family="Inter, system-ui, sans-serif" font-size="15.5" font-weight="700" fill="#F8F8F2">Computación</text><text x="48" y="570" font-family="Inter, system-ui, sans-serif" font-size="13.8" fill="#282A36">Ejecución de procesos y workflows</text>
+<text x="48" y="535.5" font-family="Inter, system-ui, sans-serif" font-size="18.5" font-weight="700" fill="#F8F8F2">Computación</text><text x="48" y="570" font-family="Inter, system-ui, sans-serif" font-size="17" fill="#282A36">Ejecución de procesos y workflows</text>
 </svg>

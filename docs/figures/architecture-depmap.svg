@@ -1,1 +1,111 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="927" viewBox="0 0 880 927" role="img" aria-labelledby="title description"><title id="title">DepMap</title><desc id="description">Jerarquía de entidades de modelos y condiciones; perfiles y cribados se procesan y distribuyen en releases.</desc><defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#80929A"/></marker></defs><rect width="880" height="927" fill="#ffffff"/><g font-family="system-ui, -apple-system, Segoe UI, sans-serif"><text x="440.0" y="31.0" text-anchor="middle" font-size="22" font-weight="650" fill="#253F4C">DepMap</text><path d="M440.0,132.0 L440.0,164.0" stroke="#80929A" stroke-width="2" fill="none" marker-end="url(#arrow)"/><path d="M440.0,243.0 L440.0,275.0" stroke="#80929A" stroke-width="2" fill="none" marker-end="url(#arrow)"/><path d="M440.0,370.0 L652.0,370.0" stroke="#80929A" stroke-width="2" fill="none"/><path d="M652.0,370.0 L652.0,386.0" stroke="#80929A" stroke-width="2" fill="none" marker-end="url(#arrow)"/><path d="M440.0,354.0 L440.0,370.0" stroke="#80929A" stroke-width="2" fill="none"/><path d="M228.0,370.0 L440.0,370.0" stroke="#80929A" stroke-width="2" fill="none"/><path d="M228.0,370.0 L228.0,386.0" stroke="#80929A" stroke-width="2" fill="none" marker-end="url(#arrow)"/><path d="M652.0,465.0 L652.0,481.0" stroke="#80929A" stroke-width="2" fill="none"/><path d="M228.0,465.0 L228.0,481.0" stroke="#80929A" stroke-width="2" fill="none"/><path d="M228.0,481.0 L440.0,481.0" stroke="#80929A" stroke-width="2" fill="none"/><path d="M440.0,481.0 L440.0,497.0" stroke="#80929A" stroke-width="2" fill="none" marker-end="url(#arrow)"/><path d="M440.0,481.0 L652.0,481.0" stroke="#80929A" stroke-width="2" fill="none"/><path d="M440.0,576.0 L440.0,608.0" stroke="#80929A" stroke-width="2" fill="none" marker-end="url(#arrow)"/><path d="M440.0,687.0 L440.0,719.0" stroke="#80929A" stroke-width="2" fill="none" marker-end="url(#arrow)"/><path d="M440.0,798.0 L440.0,830.0" stroke="#80929A" stroke-width="2" fill="none" marker-end="url(#arrow)"/><rect x="60.0" y="53.0" width="760.0" height="79.0" rx="10" fill="#DAE8F7" stroke="#315984" stroke-opacity=".23"/><text x="440.0" y="87.5" text-anchor="middle" font-size="18" font-weight="650" fill="#315984">Paciente de origen</text><text x="440.0" y="110.5" text-anchor="middle" font-size="16" font-weight="400" fill="#253447">Información de procedencia del modelo</text><rect x="60.0" y="164.0" width="760.0" height="79.0" rx="10" fill="#DAE8F7" stroke="#315984" stroke-opacity=".23"/><text x="440.0" y="198.5" text-anchor="middle" font-size="18" font-weight="650" fill="#315984">Modelo celular</text><text x="440.0" y="221.5" text-anchor="middle" font-size="16" font-weight="400" fill="#253447">Identificador DepMap (ACH)</text><rect x="60.0" y="275.0" width="760.0" height="79.0" rx="10" fill="#CDE9E2" stroke="#19695F" stroke-opacity=".23"/><text x="440.0" y="309.5" text-anchor="middle" font-size="18" font-weight="650" fill="#19695F">Condición del modelo</text><text x="440.0" y="332.5" text-anchor="middle" font-size="16" font-weight="400" fill="#253447">Identificador de condición (MC) · contexto experimental</text><rect x="25.0" y="386.0" width="406.0" height="79.0" rx="10" fill="#DAE8F7" stroke="#315984" stroke-opacity=".23"/><text x="228.0" y="420.5" text-anchor="middle" font-size="18" font-weight="650" fill="#315984">Perfiles moleculares</text><text x="228.0" y="443.5" text-anchor="middle" font-size="16" font-weight="400" fill="#253447">Perfil ómico · DNA/RNA y otros datos</text><rect x="449.0" y="386.0" width="406.0" height="79.0" rx="10" fill="#DAE8F7" stroke="#315984" stroke-opacity=".23"/><text x="652.0" y="420.5" text-anchor="middle" font-size="18" font-weight="650" fill="#315984">Cribados experimentales</text><text x="652.0" y="443.5" text-anchor="middle" font-size="16" font-weight="400" fill="#253447">Screen ID · perturbaciones CRISPR</text><rect x="60.0" y="497.0" width="760.0" height="79.0" rx="10" fill="#CDE9E2" stroke="#19695F" stroke-opacity=".23"/><text x="440.0" y="531.5" text-anchor="middle" font-size="18" font-weight="650" fill="#19695F">Procesamiento y control de calidad</text><text x="440.0" y="554.5" text-anchor="middle" font-size="16" font-weight="400" fill="#253447">Flujos diferenciados por tipo de dato · Python/R · WDL</text><rect x="60.0" y="608.0" width="760.0" height="79.0" rx="10" fill="#E1E7EC" stroke="#435666" stroke-opacity=".23"/><text x="440.0" y="642.5" text-anchor="middle" font-size="18" font-weight="650" fill="#435666">Releases de datos</text><text x="440.0" y="665.5" text-anchor="middle" font-size="16" font-weight="400" fill="#253447">Perfiles, dependencias, correspondencias y otros conjuntos, incluidos farmacológicos</text><rect x="60.0" y="719.0" width="760.0" height="79.0" rx="10" fill="#F7E9CD" stroke="#8C611F" stroke-opacity=".23"/><text x="440.0" y="753.5" text-anchor="middle" font-size="18" font-weight="650" fill="#8C611F">Breadbox</text><text x="440.0" y="776.5" text-anchor="middle" font-size="16" font-weight="400" fill="#253447">Servicios de consulta · API de lectura</text><rect x="60.0" y="830.0" width="760.0" height="79.0" rx="10" fill="#E7DFF3" stroke="#69488C" stroke-opacity=".23"/><text x="440.0" y="864.5" text-anchor="middle" font-size="18" font-weight="650" fill="#69488C">Portal DepMap</text><text x="440.0" y="887.5" text-anchor="middle" font-size="16" font-weight="400" fill="#253447">Data Explorer · Context Explorer · Celligner · descargas</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 952" width="100%" role="img" aria-labelledby="title description">
+  <title id="title">DepMap</title>
+  <desc id="description">Jerarquía de entidades de modelos y condiciones; perfiles y cribados se procesan y distribuyen en releases.</desc>
+  <defs>
+    <filter id="card-shadow" x="-6%" y="-6%" width="112%" height="118%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3.5" flood-color="#282A36" flood-opacity=".08"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.3 L 9 5 L 0 8.7 z" fill="#44475A"/>
+    </marker>
+    <clipPath id="card-0">
+      <rect x="60" y="61" width="760" height="79" rx="9"/>
+    </clipPath>
+    <clipPath id="card-1">
+      <rect x="60" y="172" width="760" height="79" rx="9"/>
+    </clipPath>
+    <clipPath id="card-2">
+      <rect x="60" y="283" width="760" height="79" rx="9"/>
+    </clipPath>
+    <clipPath id="card-3">
+      <rect x="25" y="394" width="406" height="79" rx="9"/>
+    </clipPath>
+    <clipPath id="card-4">
+      <rect x="449" y="394" width="406" height="79" rx="9"/>
+    </clipPath>
+    <clipPath id="card-5">
+      <rect x="60" y="505" width="760" height="79" rx="9"/>
+    </clipPath>
+    <clipPath id="card-6">
+      <rect x="60" y="616" width="760" height="96" rx="9"/>
+    </clipPath>
+    <clipPath id="card-7">
+      <rect x="60" y="744" width="760" height="79" rx="9"/>
+    </clipPath>
+    <clipPath id="card-8">
+      <rect x="60" y="855" width="760" height="79" rx="9"/>
+    </clipPath>
+  </defs>
+  <rect x="0" y="0" width="880" height="952" fill="#FAF9F6"/>
+  <text x="440" y="33" text-anchor="middle" font-size="24" font-weight="800" fill="#282A36" font-family="Inter, system-ui, sans-serif">DepMap</text>
+  <path d="M440 140 L440 172" stroke="#44475A" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M440 251 L440 283" stroke="#44475A" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M440 378 L652 378" stroke="#44475A" stroke-width="2" fill="none"/>
+  <path d="M652 378 L652 394" stroke="#44475A" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M440 362 L440 378" stroke="#44475A" stroke-width="2" fill="none"/>
+  <path d="M228 378 L440 378" stroke="#44475A" stroke-width="2" fill="none"/>
+  <path d="M228 378 L228 394" stroke="#44475A" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M652 473 L652 489" stroke="#44475A" stroke-width="2" fill="none"/>
+  <path d="M228 473 L228 489" stroke="#44475A" stroke-width="2" fill="none"/>
+  <path d="M228 489 L440 489" stroke="#44475A" stroke-width="2" fill="none"/>
+  <path d="M440 489 L440 505" stroke="#44475A" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M440 489 L652 489" stroke="#44475A" stroke-width="2" fill="none"/>
+  <path d="M440 584 L440 616" stroke="#44475A" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M440 712 L440 744" stroke="#44475A" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M440 823 L440 855" stroke="#44475A" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <rect x="60" y="61" width="760" height="79" rx="9" fill="#FFFFFF" stroke="#CFD3E2" stroke-width="1.3" filter="url(#card-shadow)"/>
+  <rect x="60" y="61" width="760" height="36" fill="#9E7DE3" clip-path="url(#card-0)"/>
+  <line x1="60" y1="97" x2="820" y2="97" stroke="#16171F" stroke-opacity=".16" clip-path="url(#card-0)"/>
+  <rect x="60" y="61" width="760" height="79" rx="9" fill="none" stroke="#CFD3E2" stroke-width="1"/>
+  <text x="440" y="86" text-anchor="middle" font-size="21" font-weight="700" fill="#16171F" font-family="Inter, system-ui, sans-serif">Paciente de origen</text>
+  <text x="440" y="125" text-anchor="middle" font-size="18.5" font-weight="400" fill="#282A36" font-family="Inter, system-ui, sans-serif">Información de procedencia del modelo</text>
+  <rect x="60" y="172" width="760" height="79" rx="9" fill="#FFFFFF" stroke="#CFD3E2" stroke-width="1.3" filter="url(#card-shadow)"/>
+  <rect x="60" y="172" width="760" height="36" fill="#9E7DE3" clip-path="url(#card-1)"/>
+  <line x1="60" y1="208" x2="820" y2="208" stroke="#16171F" stroke-opacity=".16" clip-path="url(#card-1)"/>
+  <rect x="60" y="172" width="760" height="79" rx="9" fill="none" stroke="#CFD3E2" stroke-width="1"/>
+  <text x="440" y="197" text-anchor="middle" font-size="21" font-weight="700" fill="#16171F" font-family="Inter, system-ui, sans-serif">Modelo celular</text>
+  <text x="440" y="236" text-anchor="middle" font-size="18.5" font-weight="400" fill="#282A36" font-family="Inter, system-ui, sans-serif">Identificador DepMap (ACH)</text>
+  <rect x="60" y="283" width="760" height="79" rx="9" fill="#FFFFFF" stroke="#CFD3E2" stroke-width="1.3" filter="url(#card-shadow)"/>
+  <rect x="60" y="283" width="760" height="36" fill="#42D186" clip-path="url(#card-2)"/>
+  <line x1="60" y1="319" x2="820" y2="319" stroke="#16171F" stroke-opacity=".16" clip-path="url(#card-2)"/>
+  <rect x="60" y="283" width="760" height="79" rx="9" fill="none" stroke="#CFD3E2" stroke-width="1"/>
+  <text x="440" y="308" text-anchor="middle" font-size="21" font-weight="700" fill="#16171F" font-family="Inter, system-ui, sans-serif">Condición del modelo</text>
+  <text x="440" y="347" text-anchor="middle" font-size="18.5" font-weight="400" fill="#282A36" font-family="Inter, system-ui, sans-serif">Identificador de condición (MC) · contexto experimental</text>
+  <rect x="25" y="394" width="406" height="79" rx="9" fill="#FFFFFF" stroke="#CFD3E2" stroke-width="1.3" filter="url(#card-shadow)"/>
+  <rect x="25" y="394" width="406" height="36" fill="#9E7DE3" clip-path="url(#card-3)"/>
+  <line x1="25" y1="430" x2="431" y2="430" stroke="#16171F" stroke-opacity=".16" clip-path="url(#card-3)"/>
+  <rect x="25" y="394" width="406" height="79" rx="9" fill="none" stroke="#CFD3E2" stroke-width="1"/>
+  <text x="228" y="419" text-anchor="middle" font-size="21" font-weight="700" fill="#16171F" font-family="Inter, system-ui, sans-serif">Perfiles moleculares</text>
+  <text x="228" y="458" text-anchor="middle" font-size="18.5" font-weight="400" fill="#282A36" font-family="Inter, system-ui, sans-serif">Perfil ómico · DNA/RNA y otros datos</text>
+  <rect x="449" y="394" width="406" height="79" rx="9" fill="#FFFFFF" stroke="#CFD3E2" stroke-width="1.3" filter="url(#card-shadow)"/>
+  <rect x="449" y="394" width="406" height="36" fill="#9E7DE3" clip-path="url(#card-4)"/>
+  <line x1="449" y1="430" x2="855" y2="430" stroke="#16171F" stroke-opacity=".16" clip-path="url(#card-4)"/>
+  <rect x="449" y="394" width="406" height="79" rx="9" fill="none" stroke="#CFD3E2" stroke-width="1"/>
+  <text x="652" y="419" text-anchor="middle" font-size="21" font-weight="700" fill="#16171F" font-family="Inter, system-ui, sans-serif">Cribados experimentales</text>
+  <text x="652" y="458" text-anchor="middle" font-size="18.5" font-weight="400" fill="#282A36" font-family="Inter, system-ui, sans-serif">Screen ID · perturbaciones CRISPR</text>
+  <rect x="60" y="505" width="760" height="79" rx="9" fill="#FFFFFF" stroke="#CFD3E2" stroke-width="1.3" filter="url(#card-shadow)"/>
+  <rect x="60" y="505" width="760" height="36" fill="#42D186" clip-path="url(#card-5)"/>
+  <line x1="60" y1="541" x2="820" y2="541" stroke="#16171F" stroke-opacity=".16" clip-path="url(#card-5)"/>
+  <rect x="60" y="505" width="760" height="79" rx="9" fill="none" stroke="#CFD3E2" stroke-width="1"/>
+  <text x="440" y="530" text-anchor="middle" font-size="21" font-weight="700" fill="#16171F" font-family="Inter, system-ui, sans-serif">Procesamiento y control de calidad</text>
+  <text x="440" y="569" text-anchor="middle" font-size="18.5" font-weight="400" fill="#282A36" font-family="Inter, system-ui, sans-serif">Flujos diferenciados por tipo de dato · Python/R · WDL</text>
+  <rect x="60" y="616" width="760" height="96" rx="9" fill="#FFFFFF" stroke="#CFD3E2" stroke-width="1.3" filter="url(#card-shadow)"/>
+  <rect x="60" y="616" width="760" height="36" fill="#4CC4DE" clip-path="url(#card-6)"/>
+  <line x1="60" y1="652" x2="820" y2="652" stroke="#16171F" stroke-opacity=".16" clip-path="url(#card-6)"/>
+  <rect x="60" y="616" width="760" height="96" rx="9" fill="none" stroke="#CFD3E2" stroke-width="1"/>
+  <text x="440" y="641" text-anchor="middle" font-size="21" font-weight="700" fill="#16171F" font-family="Inter, system-ui, sans-serif">Releases de datos</text>
+  <text x="440" y="677" text-anchor="middle" font-size="18.5" font-weight="400" fill="#282A36" font-family="Inter, system-ui, sans-serif">Perfiles, dependencias, correspondencias y otros conjuntos, incluidos</text>
+  <text x="440" y="700" text-anchor="middle" font-size="18.5" font-weight="400" fill="#282A36" font-family="Inter, system-ui, sans-serif">farmacológicos</text>
+  <rect x="60" y="744" width="760" height="79" rx="9" fill="#FFFFFF" stroke="#CFD3E2" stroke-width="1.3" filter="url(#card-shadow)"/>
+  <rect x="60" y="744" width="760" height="36" fill="#ED9B49" clip-path="url(#card-7)"/>
+  <line x1="60" y1="780" x2="820" y2="780" stroke="#16171F" stroke-opacity=".16" clip-path="url(#card-7)"/>
+  <rect x="60" y="744" width="760" height="79" rx="9" fill="none" stroke="#CFD3E2" stroke-width="1"/>
+  <text x="440" y="769" text-anchor="middle" font-size="21" font-weight="700" fill="#16171F" font-family="Inter, system-ui, sans-serif">Breadbox</text>
+  <text x="440" y="808" text-anchor="middle" font-size="18.5" font-weight="400" fill="#282A36" font-family="Inter, system-ui, sans-serif">Servicios de consulta · API de lectura</text>
+  <rect x="60" y="855" width="760" height="79" rx="9" fill="#FFFFFF" stroke="#CFD3E2" stroke-width="1.3" filter="url(#card-shadow)"/>
+  <rect x="60" y="855" width="760" height="36" fill="#DE5C94" clip-path="url(#card-8)"/>
+  <line x1="60" y1="891" x2="820" y2="891" stroke="#16171F" stroke-opacity=".16" clip-path="url(#card-8)"/>
+  <rect x="60" y="855" width="760" height="79" rx="9" fill="none" stroke="#CFD3E2" stroke-width="1"/>
+  <text x="440" y="880" text-anchor="middle" font-size="21" font-weight="700" fill="#16171F" font-family="Inter, system-ui, sans-serif">Portal DepMap</text>
+  <text x="440" y="919" text-anchor="middle" font-size="18.5" font-weight="400" fill="#282A36" font-family="Inter, system-ui, sans-serif">Data Explorer · Context Explorer · Celligner · descargas</text>
+</svg>

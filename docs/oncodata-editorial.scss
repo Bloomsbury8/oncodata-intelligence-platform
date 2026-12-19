@@ -150,9 +150,9 @@ main#quarto-document-content .quarto-float-fig > div:has(> img.figure-img),
 main#quarto-document-content .quarto-float-fig > p:has(> img.figure-img) {
   background: var(--bg-canvas); border: 1px solid var(--border-card); border-top: 3px solid var(--figure-accent, var(--item-accent, var(--d-dark))); border-radius: var(--radius-card); box-shadow: var(--shadow-card); overflow: hidden; text-align: center;
 }
-main#quarto-document-content .quarto-float-fig img.figure-img { display: block; margin: 0 auto; max-width: 100%; height: auto; }
-main#quarto-document-content figcaption.quarto-float-caption-bottom { margin: 10px 0 0; padding: 0 10px; font-size: .855rem; line-height: 1.5; color: var(--ink-muted); text-align: center; }
-main#quarto-document-content figcaption.quarto-float-caption-top { margin: 0 0 9px; font-size: .895rem; font-weight: 600; color: var(--d-dark); line-height: 1.5; text-align: left; }
+main#quarto-document-content .quarto-float-fig img.figure-img { display: block; margin: 0 auto; width: 100% !important; max-width: 100%; height: auto; }
+main#quarto-document-content figcaption.quarto-float-caption-bottom { margin: 10px 0 0; padding: 0 10px; font-size: .95rem; line-height: 1.5; color: var(--ink-muted); text-align: center; }
+main#quarto-document-content figcaption.quarto-float-caption-top { margin: 0 0 9px; font-size: .98rem; font-weight: 600; color: var(--d-dark); line-height: 1.5; text-align: left; }
 #fig-precision-oncology { --figure-accent: var(--d-cyan); }
 #fig-research-contexts { --figure-accent: var(--d-pink); }
 #fig-integration-levels { --figure-accent: var(--d-orange); }
@@ -164,14 +164,20 @@ main#quarto-document-content figure.quarto-float-tbl > div:has(> table),
 main#quarto-document-content figure.quarto-float-tbl > .table-responsive {
   background: var(--bg-card); border: 1px solid var(--border-card); border-radius: 9px; overflow-x: auto; box-shadow: var(--shadow-card); max-width: 100%;
 }
-main#quarto-document-content table { width: 100%; border-collapse: collapse; margin: 0; font-size: .885rem; line-height: 1.5; font-variant-numeric: tabular-nums; background: var(--bg-card); color: var(--ink-body); }
-main#quarto-document-content table thead th { background: var(--table-accent, var(--item-accent, var(--d-dark))); color: var(--ink-deep); font-weight: 700; font-size: .82rem; letter-spacing: .02em; padding: 11px 14px; text-align: left; border: 0; border-bottom: 1px solid rgba(40,42,54,.16); overflow-wrap: normal; hyphens: auto; }
+main#quarto-document-content table { width: 100%; border-collapse: collapse; margin: 0; font-size: 1rem; line-height: 1.55; font-variant-numeric: tabular-nums; background: var(--bg-card); color: var(--ink-body); }
+main#quarto-document-content table thead th { background: var(--table-accent, var(--item-accent, var(--d-dark))); color: var(--ink-deep); font-weight: 700; font-size: .94rem; letter-spacing: .005em; padding: 12px 14px; text-align: left; border: 0; border-bottom: 1px solid rgba(40,42,54,.16); overflow-wrap: anywhere; hyphens: none; }
 main#quarto-document-content table tbody td { padding: 10px 14px; border-bottom: 1px solid var(--border-light); color: var(--ink-body); text-align: left; vertical-align: top; overflow-wrap: anywhere; hyphens: auto; }
 main#quarto-document-content table tbody tr:nth-child(even) td { background: var(--bg-canvas); }
 main#quarto-document-content table tbody tr:hover td { background: #F1F2F8; }
 main#quarto-document-content table tbody tr:last-child td { border-bottom: none; }
-main#quarto-document-content table tbody td p { margin: 0; text-align: left; }
-main#quarto-document-content table tbody td:first-child { font-weight: 600; }
+main#quarto-document-content table tbody td p { margin: 0; text-align: left; font-size: inherit; }
+main#quarto-document-content table tbody td:first-child { font-weight: 650; color: var(--table-ink, var(--item-ink)); }
+main#quarto-document-content table tbody td:first-child strong { color: inherit; }
+/* Technical two-column tables use room for the implementation, not a 50/50 split. */
+main#quarto-document-content .quarto-float[id^="tbl-architecture-"] col:first-child { width: 31% !important; }
+main#quarto-document-content .quarto-float[id^="tbl-architecture-"] col:nth-child(2) { width: 69% !important; }
+main#quarto-document-content .quarto-float[id^="tbl-architecture-"] td { text-align: left !important; }
+#tbl-platform-technology-convergence tbody td:first-child { color: var(--table-ink, var(--item-ink)); }
 #tbl-data-modalities { --table-accent: var(--d-cyan); --table-ink: var(--d-cyan-ink); }
 #tbl-data-challenges { --table-accent: var(--d-orange); --table-ink: var(--d-orange-ink); }
 #tbl-representative-platforms { --table-accent: var(--d-purple); --table-ink: var(--d-purple-ink); }
@@ -179,25 +185,27 @@ main#quarto-document-content table tbody td:first-child { font-weight: 600; }
 #tbl-functional-matrix-sources { --table-accent: var(--d-pink); --table-ink: var(--d-pink-ink); }
 #tbl-data-modalities tbody td:first-child, #tbl-functional-matrix-sources tbody td:first-child { color: var(--table-ink); font-weight: 700; }
 #tbl-data-challenges tbody td:first-child strong, #tbl-representative-platforms tbody td:first-child a { color: var(--table-ink); font-weight: 700; }
-#tbl-platform-technology-convergence col:nth-child(1) { width: 18% !important; }
-#tbl-platform-technology-convergence col:nth-child(2) { width: 26% !important; }
+#tbl-platform-technology-convergence col:nth-child(1) { width: 20% !important; }
+#tbl-platform-technology-convergence col:nth-child(2) { width: 24% !important; }
 #tbl-platform-technology-convergence col:nth-child(3) { width: 36% !important; }
 #tbl-platform-technology-convergence col:nth-child(4) { width: 20% !important; }
+#tbl-platform-technology-convergence th, #tbl-platform-technology-convergence td { padding-left: 11px; padding-right: 11px; }
+#tbl-platform-technology-convergence td:first-child { hyphens: none; }
 
 /* Matrix: use the existing .matrix-section / .matrix-* spans and the real rows.
    The filtered nth-child selector counts only matrix group rows. */
 main#quarto-document-content .functional-matrix table { min-width: 640px; table-layout: fixed; }
 main#quarto-document-content .functional-matrix table col:first-child { width: 30% !important; }
 main#quarto-document-content .functional-matrix table col:not(:first-child) { width: 10% !important; }
-main#quarto-document-content .functional-matrix table thead th { font-family: var(--font-mono); font-size: .78rem; letter-spacing: .03em; }
+main#quarto-document-content .functional-matrix table thead th { font-family: var(--font-mono); font-size: .88rem; letter-spacing: .015em; }
 main#quarto-document-content .functional-matrix table th:not(:first-child),
 main#quarto-document-content .functional-matrix table td:not(:first-child) { text-align: center; padding: 9px 5px; vertical-align: middle; }
 main#quarto-document-content .functional-matrix table th:first-child,
 main#quarto-document-content .functional-matrix table td:first-child { padding-left: 12px; text-align: left !important; width: 30%; }
-main#quarto-document-content .functional-matrix table tbody td:first-child { font-weight: 400; }
+main#quarto-document-content .functional-matrix table tbody td:first-child { font-weight: 400; color: var(--ink-body); }
 main#quarto-document-content .functional-matrix tr:has(.matrix-section) td { background: var(--bg-sidebar) !important; padding: 8px 5px !important; border-top: 1px solid var(--border-strong); border-bottom: 1px solid var(--border-light); }
 main#quarto-document-content .functional-matrix tr:has(.matrix-section) td:first-child { padding-left: 12px !important; }
-.matrix-section { display: inline-block; font-weight: 700; font-size: .84rem; letter-spacing: .015em; color: var(--matrix-ink, var(--d-dark)); }
+.matrix-section { display: inline-block; font-weight: 700; font-size: .95rem; letter-spacing: .005em; color: var(--matrix-ink, var(--d-dark)); }
 .matrix-section::before { content: ''; display: inline-block; width: 10px; height: 10px; margin-right: 8px; border-radius: 2px; background: var(--matrix-accent, var(--d-dark)); border: 1px solid rgba(40,42,54,.16); }
 $matrix-accents: (purple, cyan, green, orange, slate, pink, dark);
 @for $i from 1 through length($matrix-accents) {
@@ -208,14 +216,14 @@ $matrix-accents: (purple, cyan, green, orange, slate, pink, dark);
     @else { --matrix-accent: var(--d-#{$accent}); --matrix-ink: var(--d-#{$accent}-ink); }
   }
 }
-.matrix-p, .matrix-s, .matrix-e, .matrix-nd { display: inline-flex; align-items: center; justify-content: center; min-width: 34px; padding: 2px 8px; border-radius: 4px; font: 700 .76rem var(--font-mono); letter-spacing: .02em; line-height: 1.5; white-space: nowrap; }
+.matrix-p, .matrix-s, .matrix-e, .matrix-nd { display: inline-flex; align-items: center; justify-content: center; min-width: 36px; padding: 3px 8px; border-radius: 4px; font: 700 .88rem var(--font-mono); letter-spacing: .02em; line-height: 1.5; white-space: nowrap; }
 .matrix-p { color: var(--ink-deep); background: var(--d-green); border: 1px solid rgba(30,121,73,.38); }
 .matrix-s { color: var(--d-cyan-ink); background: var(--d-cyan-tint); border: 1px solid var(--d-cyan-ink); }
 .matrix-e { color: var(--d-orange-ink); background: var(--d-orange-tint); border: 1px solid var(--d-orange-ink); }
 .matrix-nd { color: var(--d-slate-ink); background: #F1F2F7; border: 1px solid var(--border-card); font-weight: 500; }
-.matrix-legend { background: var(--bg-card); border: 1px solid var(--border-card); border-radius: 7px; padding: 11px 15px; margin: 12px 0 8px; font-size: .835rem; color: var(--ink-muted); box-shadow: 0 1px 3px rgba(40,42,54,.04); }
+.matrix-legend { background: var(--bg-card); border: 1px solid var(--border-card); border-radius: 7px; padding: 11px 15px; margin: 12px 0 8px; font-size: .95rem; color: var(--ink-muted); box-shadow: 0 1px 3px rgba(40,42,54,.04); }
 main#quarto-document-content .matrix-legend p { margin: 0; text-align: left; color: var(--ink-muted); line-height: 2; }
-main#quarto-document-content .matrix-legend + p { font-size: .815rem; color: var(--ink-dim); text-align: left; }
+main#quarto-document-content .matrix-legend + p { font-size: .90rem; color: var(--ink-dim); text-align: left; }
 
 /* Standard Quarto callouts; semantics and collapse behavior remain native.
    Presentation-only selectors also reproduce the two highlighted passages from the supplied reference,
@@ -276,7 +284,10 @@ nav.page-navigation .pagination-link:hover { border-color: var(--d-purple-ink); 
   main#quarto-document-content h2 { margin-top: 34px; }
   main#quarto-document-content figure.quarto-float-tbl > div:has(> table) { max-width: 100%; }
   main#quarto-document-content table:has(> thead th:nth-child(3)):not(.functional-matrix table) { min-width: 480px; }
-  main#quarto-document-content table:has(> thead th:nth-child(4)):not(.functional-matrix table) { min-width: 600px; }
+  main#quarto-document-content table:has(> thead th:nth-child(4)):not(.functional-matrix table) { min-width: 760px; }
+  main#quarto-document-content .quarto-float-fig > div:has(> img.figure-img[src$=".svg"]),
+  main#quarto-document-content .quarto-float-fig > p:has(> img.figure-img[src$=".svg"]) { overflow-x: auto; }
+  main#quarto-document-content .quarto-float-fig img.figure-img[src$=".svg"] { min-width: 650px; max-width: none; }
   nav.page-navigation { flex-direction: column; }
 }
 
@@ -288,16 +299,22 @@ nav.page-navigation .pagination-link:hover { border-color: var(--d-purple-ink); 
   #quarto-content, #quarto-document-content { display: block !important; width: 100% !important; min-width: 0 !important; max-width: none !important; margin: 0 !important; padding: 0 !important; }
   #title-block-header, main#quarto-document-content .callout, .matrix-legend, main#quarto-document-content .quarto-float-fig { break-inside: avoid; box-shadow: none !important; }
   main#quarto-document-content h2, main#quarto-document-content h3, main#quarto-document-content h4, figcaption { break-after: avoid; }
-  main#quarto-document-content .quarto-float-fig img.figure-img { max-height: 215mm; width: auto !important; max-width: 100%; object-fit: contain; }
+  figcaption { break-inside: avoid; page-break-inside: avoid; }
+  #tbl-platform-technology-convergence { break-before: page; }
+  main#quarto-document-content .quarto-float-fig img.figure-img { max-height: 225mm; width: auto !important; min-width: 0 !important; max-width: 100%; object-fit: contain; }
   main#quarto-document-content .quarto-float-fig > div, main#quarto-document-content .quarto-float-tbl > div { box-shadow: none !important; overflow: visible !important; }
   main#quarto-document-content .quarto-float:has(> figure.quarto-float-tbl), main#quarto-document-content figure.quarto-float-tbl { break-inside: auto; }
   main#quarto-document-content .quarto-float:has(> figure.quarto-float-tbl table:not(:has(> thead th:nth-child(3)))) { break-inside: avoid; }
   main#quarto-document-content table, main#quarto-document-content .functional-matrix table { min-width: 0 !important; width: 100% !important; }
   main#quarto-document-content table thead { display: table-header-group; }
   main#quarto-document-content table tr { break-inside: avoid; page-break-inside: avoid; }
-  main#quarto-document-content table th, main#quarto-document-content table td { padding: 6px 7px; font-size: .76rem; }
+  main#quarto-document-content table th, main#quarto-document-content table td { padding: 6px 7px; font-size: 10pt; }
   main#quarto-document-content .functional-matrix table td:not(:first-child), main#quarto-document-content .functional-matrix table th:not(:first-child) { padding: 5px 3px; }
-  .matrix-p, .matrix-s, .matrix-e, .matrix-nd { min-width: 0; padding: 1px 4px; font-size: .70rem; }
+  main#quarto-document-content .functional-matrix table thead th { font-size: 9pt; }
+  .matrix-section { font-size: 9.5pt; }
+  .matrix-p, .matrix-s, .matrix-e, .matrix-nd { min-width: 0; padding: 1px 4px; font-size: 9pt; }
+  main#quarto-document-content #tbl-platform-technology-convergence td,
+  main#quarto-document-content #tbl-platform-technology-convergence th { font-size: 9.5pt; padding-left: 7px; padding-right: 7px; }
   main#quarto-document-content .sourceCode, main#quarto-document-content pre, main#quarto-document-content pre code { white-space: pre-wrap !important; overflow-wrap: anywhere; box-shadow: none !important; overflow: visible !important; }
   main#quarto-document-content #refs { box-shadow: none; }
   main#quarto-document-content #refs .csl-entry { break-inside: avoid; }
