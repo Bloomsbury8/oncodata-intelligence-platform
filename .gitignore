@@ -1,0 +1,12 @@
+# Quarto: rendered output and local cache
+/_book/
+/.quarto/
+/_freeze/
+*_files/
+# RStudio and R session state
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+# macOS
+.DS_Store

@@ -1,0 +1,22 @@
+/*-- scss:defaults --*/
+$primary: #087c78;
+$link-color: #087c78;
+$body-color: #253447;
+$body-bg: #ffffff;
+$font-family-sans-serif: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+$headings-font-weight: 650;
+$headings-color: #183443;
+$font-size-base: 1rem;
+
+/*-- scss:rules --*/
+main.content { line-height: 1.75; }
+h1, h2, h3 { letter-spacing: -0.02em; }
+h2 { margin-top: 2.2rem; }
+h3 { margin-top: 1.8rem; }
+.quarto-figure { margin: 2rem auto; }
+.quarto-figure img { max-width: 100%; height: auto; }
+figcaption, .figure-caption, .table-caption { font-size: .88rem; color: #536477; }
+table { font-size: .93rem; }
+table thead th { background: #e9f4f3; color: #155e63; border-bottom: 2px solid #9cc9c6; }
+table td { vertical-align: top; }
+.sidebar-title { color: #155e63; font-weight: 650; }

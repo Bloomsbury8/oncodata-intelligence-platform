@@ -1,0 +1,21 @@
+project:
+  type: book
+  output-dir: _book
+
+book:
+  title: "OncoData Intelligence Platform"
+  chapters:
+    - index.qmd
+    - docs/context-and-motivation.qmd
+    - references.qmd
+
+lang: es
+bibliography: references.bib
+number-depth: 2
+
+format:
+  html:
+    theme: [cosmo, styles.scss]
+    toc: true
+    toc-depth: 3
+    link-external-newwindow: true

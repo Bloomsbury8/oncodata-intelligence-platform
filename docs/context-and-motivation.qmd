@@ -1,0 +1,100 @@
+# Contexto y motivación {#sec-contexto}
+
+OncoData Intelligence Platform surge como un proyecto que integra la ingeniería de datos, la ciencia de datos y la bioinformática con el propósito de contribuir al desarrollo de soluciones que respondan a la complejidad científica, informacional y tecnológica de la oncología de precisión.
+
+## Oncología de precisión: contexto científico y retos en la gestión de datos {#sec-oncologia}
+
+### La oncología de precisión como disciplina intensiva en datos
+
+La oncología de precisión constituye un enfoque científico y clínico orientado a comprender las características particulares de los tumores y su relación con la evolución de la enfermedad y la respuesta a los tratamientos. Frente a una caracterización basada exclusivamente en criterios anatómicos e histopatológicos, incorpora información molecular, celular, clínica y ambiental que permite estudiar el cáncer atendiendo a su diversidad biológica y a las particularidades de cada paciente [@nci-precision].
+
+Esta perspectiva responde a una propiedad fundamental del cáncer: su heterogeneidad. Tumores pertenecientes a una misma categoría diagnóstica pueden presentar perfiles moleculares, mecanismos de progresión y respuestas terapéuticas diferentes. Asimismo, dentro de un mismo tumor pueden coexistir distintas poblaciones celulares, estados funcionales y alteraciones moleculares que evolucionan a lo largo del tiempo.
+
+El desarrollo de las tecnologías de secuenciación, los estudios multiómicos, el análisis de célula única, las técnicas de caracterización espacial y los métodos computacionales ha ampliado considerablemente las posibilidades de estudiar esta complejidad.
+
+La revisión de @liu2026 destaca la importancia de integrar información procedente de diferentes niveles moleculares con otras modalidades de datos, como la información clínica y las imágenes médicas, para avanzar hacia una comprensión sistémica de los procesos tumorales.
+
+![Relación entre la complejidad biológica del cáncer, la generación de datos y su integración computacional.](../figures/precision-oncology.svg){#fig-precision-oncology width=95%}
+
+En este escenario, los datos no constituyen únicamente un producto derivado de la actividad experimental y clínica, sino uno de los recursos fundamentales sobre los que se articula la investigación oncológica contemporánea.
+
+### Diversidad de los datos en investigación oncológica
+
+El ecosistema informacional de la oncología de precisión comprende diferentes modalidades de datos, obtenidas mediante tecnologías y metodologías diversas, con distintos niveles de resolución biológica y en diferentes contextos experimentales y clínicos.
+
+| Dimensión | Tipos de datos | Información que aportan |
+|---|---|---|
+| Genómica | Variantes somáticas, alteraciones estructurales, CNV | Alteraciones del genoma tumoral |
+| Transcriptómica | RNA-seq, scRNA-seq | Expresión génica y estados celulares |
+| Epigenómica | Metilación, ATAC-seq | Regulación génica y accesibilidad cromatínica |
+| Proteómica | Abundancia y modificaciones de proteínas | Caracterización funcional |
+| Metabolómica | Perfiles de metabolitos | Estado metabólico |
+| Biología espacial | Transcriptómica espacial, imágenes multiplexadas | Organización tisular y microambiente |
+| Farmacogenómica | Ensayos de sensibilidad y resistencia a fármacos | Respuesta experimental a tratamientos |
+| Clínica | Diagnósticos, tratamientos y seguimiento | Características y evolución de la enfermedad |
+| Imagen médica | Radiología e histopatología digital | Características anatómicas y morfológicas |
+
+: Principales modalidades de datos en oncología de precisión. {#tbl-data-modalities}
+
+Conviene distinguir entre la **integración multiómica**, centrada en combinar información procedente de diferentes niveles moleculares, y la **integración multimodal**, que incorpora además otras categorías de información, como imágenes o registros clínicos.
+
+Junto a esta diversidad informacional, existe una distinción fundamental entre los datos obtenidos directamente de pacientes y aquellos generados mediante modelos experimentales, como líneas celulares, organoides o xenoinjertos.
+
+Ambos contextos son complementarios, pero presentan objetivos, unidades de observación y limitaciones diferentes.
+
+![Contextos de generación de datos en investigación oncológica.](../figures/research-contexts.svg){#fig-research-contexts width=95%}
+
+La integración de información procedente de estos ámbitos puede contribuir al estudio de mecanismos de enfermedad, la identificación de biomarcadores y el análisis de la respuesta a tratamientos. Sin embargo, los resultados obtenidos en modelos preclínicos no son directamente extrapolables a pacientes y requieren procesos específicos de validación.
+
+### La gestión de datos como problema científico y tecnológico
+
+El incremento de la disponibilidad de datos biomédicos no se traduce necesariamente en un incremento equivalente de su utilidad científica. Para que puedan ser utilizados en investigaciones posteriores, los datos deben poder localizarse, recuperarse, interpretarse, relacionarse y reutilizarse en condiciones que garanticen su integridad y fiabilidad.
+
+Esta cuestión ha sido abordada recientemente por @torrents2026, en un trabajo desarrollado en el marco de la *Lancet Oncology Commission on Cancer Genomics and Precision Oncology*. Los autores identifican la fragmentación de los recursos genómicos entre proyectos, plataformas y jurisdicciones, así como la necesidad de establecer infraestructuras de datos que permitan mantener y aprovechar adecuadamente dichos recursos.
+
+Desde la perspectiva de la ingeniería informática, el problema puede analizarse atendiendo a varias dimensiones interrelacionadas:
+
+| Dimensión | Problemática |
+|---|---|
+| **Fragmentación** | Distribución de datos entre instituciones, repositorios y servicios independientes. |
+| **Heterogeneidad sintáctica** | Diferencias en formatos, estructuras, esquemas y mecanismos de acceso. |
+| **Heterogeneidad semántica** | Diferencias en nomenclaturas, identificadores, unidades y definiciones. |
+| **Granularidad** | Coexistencia de datos a nivel de paciente, tumor, muestra, célula o ensayo. |
+| **Comparabilidad experimental** | Diferencias en protocolos, tecnologías, condiciones experimentales y procesamiento. |
+| **Calidad** | Datos incompletos, errores, inconsistencias, sesgos y problemas de representación. |
+| **Escalabilidad** | Necesidades de almacenamiento, transferencia y procesamiento. |
+| **Trazabilidad** | Identificación del origen, las versiones y las transformaciones efectuadas. |
+| **Gobernanza** | Condiciones de acceso, protección de datos, licencias y derechos de reutilización. |
+| **Mantenimiento** | Actualización de fuentes, esquemas, anotaciones y dependencias tecnológicas. |
+
+: Dimensiones de los problemas de gestión de datos oncológicos. {#tbl-data-challenges}
+
+Estas dificultades no son exclusivamente informáticas. Las decisiones adoptadas durante la integración de los datos pueden tener consecuencias directas sobre la interpretación biológica y la validez de los resultados científicos.
+
+Por ejemplo, @hoppe2026, en su trabajo sobre el modelo de datos de AACR Project GENIE, muestran cómo las diferencias en el registro y la granularidad de la información clínica y genómica pueden limitar la posibilidad de combinar cohortes procedentes de distintas instituciones.
+
+En el ámbito farmacogenómico, @chen2026 analizan cómo las diferencias en los procedimientos experimentales y en las métricas utilizadas para cuantificar la respuesta a fármacos dificultan las comparaciones entre estudios, incluso cuando sus resultados se encuentran disponibles en repositorios centralizados.
+
+Estos ejemplos ilustran una distinción fundamental: **la accesibilidad de los datos no garantiza por sí sola su interoperabilidad ni su comparabilidad científica**.
+
+![Dimensiones progresivas de la integración de datos. Modelo conceptual; no constituye un estándar formal.](../figures/integration-levels.svg){#fig-integration-levels width=95%}
+
+### Convergencia entre bioinformática, ingeniería de datos y ciencia de datos
+
+La complejidad de este ecosistema requiere abordar conjuntamente problemas que tradicionalmente han pertenecido a diferentes disciplinas computacionales.
+
+La bioinformática aporta métodos para procesar, caracterizar e interpretar los datos biológicos. La ingeniería de datos proporciona mecanismos para su adquisición, organización, transformación, almacenamiento e integración. La ciencia de datos desarrolla métodos estadísticos y computacionales para extraer conocimiento, identificar patrones y evaluar hipótesis.
+
+Estas disciplinas dependen a su vez de principios y prácticas de ingeniería del software que permitan construir sistemas mantenibles, verificables y extensibles.
+
+![Convergencia disciplinar en el desarrollo de sistemas computacionales para la investigación oncológica.](../figures/convergence.svg){#fig-convergence width=95%}
+
+En este contexto, resultan especialmente relevantes los principios FAIR —*Findability, Accessibility, Interoperability and Reusability*—, formulados por @wilkinson2016, que proporcionan un marco conceptual para orientar la gestión y reutilización de recursos científicos digitales, extensible a los métodos y flujos computacionales empleados para su procesamiento.
+
+La aplicación de estos principios no implica necesariamente que todos los datos deban ser de acceso abierto. Requiere que sus condiciones de acceso y reutilización estén adecuadamente definidas, de acuerdo con su naturaleza y las restricciones correspondientes.
+
+Por tanto, el desarrollo de infraestructuras computacionales para la oncología de precisión no consiste únicamente en incrementar la capacidad de almacenamiento o incorporar métodos analíticos cada vez más sofisticados. Implica establecer mecanismos que permitan preservar el significado de los datos, garantizar la trazabilidad de las transformaciones y proporcionar una base informacional adecuada para la obtención de resultados científicamente interpretables.
+
+A partir de esta problemática, resulta necesario estudiar las soluciones desarrolladas hasta el momento, analizar las estrategias de integración y gestión de datos que implementan y examinar sus capacidades y limitaciones.
+
+**Este análisis constituirá el punto de partida para la fundamentación científica, funcional y tecnológica de OncoData Intelligence Platform.**
