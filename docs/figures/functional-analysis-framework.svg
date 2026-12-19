@@ -59,7 +59,7 @@
   <line x1="26" y1="382" x2="854" y2="382" stroke="#16171F" stroke-opacity=".16" clip-path="url(#f18-c4)" />
   <rect x="26" y="350" width="828" height="70" rx="10.0" fill="none" stroke="#CFD3E2" stroke-width="1" />
   <text x="48" y="371.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="700" fill="#F8F8F2">Descubrimiento y acceso</text>
-  <text x="48" y="406" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="17.5" fill="#282A36">Búsqueda y selección · API · distribución de datos</text>
+  <text x="48" y="406" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="17.5" fill="#282A36">Búsqueda y selección · <tspan font-family="'JetBrains Mono', 'Courier New', monospace" font-size="94%">API</tspan> · distribución de datos</text>
   <rect x="26" y="432" width="828" height="70" rx="10.0" fill="#FFFFFF" stroke="#CFD3E2" stroke-width="1.3" filter="url(#f18-card-shadow)" />
   <clipPath id="f18-c5">
     <rect x="26" y="432" width="828" height="70" rx="10.0" />

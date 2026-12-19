@@ -328,3 +328,14 @@ main#quarto-document-content .od-diagram {
   .od-diagram-title { font-size: var(--diagram-print-title-font); }
   .od-diagram .od-row { break-inside: avoid; }
 }
+
+/* Technical names and identifiers: same voice as figure metadata.
+   Explicit class can be reused in any future chapter; no code-pill decoration. */
+.od-technical {
+  font-family: var(--font-mono);
+  font-size: calc(1em * var(--technical-font-scale));
+  font-weight: inherit;
+  letter-spacing: -.015em;
+  overflow-wrap: anywhere;
+}
+.functional-matrix table thead th .od-technical { font-size: inherit; }

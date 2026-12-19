@@ -11,7 +11,7 @@
     </marker>
   </defs>
   <rect x="0" y="0" width="880" height="1017" fill="#FAF9F6" />
-  <text x="440.0" y="33" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="24" font-weight="800" fill="#282A36">DepMap</text>
+  <text x="440.0" y="33" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="24" font-weight="800" fill="#282A36"><tspan font-family="'JetBrains Mono', 'Courier New', monospace" font-size="94%">DepMap</tspan></text>
   <path d="M 440.0 147 L 440.0 179" fill="none" stroke="#44475A" stroke-width="2" marker-end="url(#arrow)" />
   <path d="M 440.0 265 L 440.0 297" fill="none" stroke="#44475A" stroke-width="2" marker-end="url(#arrow)" />
   <path d="M 440.0 383 L 440.0 399.0" fill="none" stroke="#44475A" stroke-width="2" />
@@ -44,7 +44,7 @@
   <line x1="60.0" y1="216" x2="820.0" y2="216" stroke="#16171F" stroke-opacity=".16" clip-path="url(#card-n1)" />
   <rect x="60.0" y="179" width="760" height="86" rx="10.0" fill="none" stroke="#CFD3E2" stroke-width="1" />
   <text x="440.0" y="201.85" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="21" font-weight="700" fill="#16171F">Modelo celular</text>
-  <text x="440.0" y="247.25" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="400" fill="#282A36">Identificador DepMap (ACH)</text>
+  <text x="440.0" y="247.25" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="400" fill="#282A36">Identificador <tspan font-family="'JetBrains Mono', 'Courier New', monospace" font-size="94%">DepMap</tspan> (<tspan font-family="'JetBrains Mono', 'Courier New', monospace" font-size="94%">ACH</tspan>)</text>
   <rect x="60.0" y="297" width="760" height="86" rx="10.0" fill="#FFFFFF" stroke="#CFD3E2" stroke-width="1.3" filter="url(#card-shadow)" />
   <clipPath id="card-n2">
     <rect x="60.0" y="297" width="760" height="86" rx="10.0" />
@@ -53,7 +53,7 @@
   <line x1="60.0" y1="334" x2="820.0" y2="334" stroke="#16171F" stroke-opacity=".16" clip-path="url(#card-n2)" />
   <rect x="60.0" y="297" width="760" height="86" rx="10.0" fill="none" stroke="#CFD3E2" stroke-width="1" />
   <text x="440.0" y="319.85" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="21" font-weight="700" fill="#16171F">Condición del modelo</text>
-  <text x="440.0" y="365.25" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="400" fill="#282A36">Identificador de condición (MC) · contexto experimental</text>
+  <text x="440.0" y="365.25" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="400" fill="#282A36">Identificador de condición (<tspan font-family="'JetBrains Mono', 'Courier New', monospace" font-size="94%">MC</tspan>) · contexto experimental</text>
   <rect x="25.0" y="415" width="406.0" height="86" rx="10.0" fill="#FFFFFF" stroke="#CFD3E2" stroke-width="1.3" filter="url(#card-shadow)" />
   <clipPath id="card-n3">
     <rect x="25.0" y="415" width="406.0" height="86" rx="10.0" />
@@ -62,7 +62,7 @@
   <line x1="25.0" y1="452" x2="431.0" y2="452" stroke="#16171F" stroke-opacity=".16" clip-path="url(#card-n3)" />
   <rect x="25.0" y="415" width="406.0" height="86" rx="10.0" fill="none" stroke="#CFD3E2" stroke-width="1" />
   <text x="228.0" y="437.85" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="21" font-weight="700" fill="#16171F">Perfiles moleculares</text>
-  <text x="228.0" y="483.25" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="400" fill="#282A36">Perfil ómico · DNA/RNA y otros datos</text>
+  <text x="228.0" y="483.25" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="400" fill="#282A36">Perfil ómico · <tspan font-family="'JetBrains Mono', 'Courier New', monospace" font-size="94%">DNA</tspan>/<tspan font-family="'JetBrains Mono', 'Courier New', monospace" font-size="94%">RNA</tspan> y otros datos</text>
   <rect x="449.0" y="415" width="406.0" height="86" rx="10.0" fill="#FFFFFF" stroke="#CFD3E2" stroke-width="1.3" filter="url(#card-shadow)" />
   <clipPath id="card-n4">
     <rect x="449.0" y="415" width="406.0" height="86" rx="10.0" />
@@ -71,7 +71,7 @@
   <line x1="449.0" y1="452" x2="855.0" y2="452" stroke="#16171F" stroke-opacity=".16" clip-path="url(#card-n4)" />
   <rect x="449.0" y="415" width="406.0" height="86" rx="10.0" fill="none" stroke="#CFD3E2" stroke-width="1" />
   <text x="652.0" y="437.85" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="21" font-weight="700" fill="#16171F">Cribados experimentales</text>
-  <text x="652.0" y="483.25" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="400" fill="#282A36">Screen ID · perturbaciones CRISPR</text>
+  <text x="652.0" y="483.25" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="400" fill="#282A36"><tspan font-family="'JetBrains Mono', 'Courier New', monospace" font-size="94%">Screen ID</tspan> · perturbaciones <tspan font-family="'JetBrains Mono', 'Courier New', monospace" font-size="94%">CRISPR</tspan></text>
   <rect x="60.0" y="533" width="760" height="86" rx="10.0" fill="#FFFFFF" stroke="#CFD3E2" stroke-width="1.3" filter="url(#card-shadow)" />
   <clipPath id="card-n5">
     <rect x="60.0" y="533" width="760" height="86" rx="10.0" />
@@ -80,7 +80,7 @@
   <line x1="60.0" y1="570" x2="820.0" y2="570" stroke="#16171F" stroke-opacity=".16" clip-path="url(#card-n5)" />
   <rect x="60.0" y="533" width="760" height="86" rx="10.0" fill="none" stroke="#CFD3E2" stroke-width="1" />
   <text x="440.0" y="555.85" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="21" font-weight="700" fill="#16171F">Procesamiento y control de calidad</text>
-  <text x="440.0" y="601.25" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="400" fill="#282A36">Flujos diferenciados por tipo de dato · Python/R · WDL</text>
+  <text x="440.0" y="601.25" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="400" fill="#282A36">Flujos diferenciados por tipo de dato · <tspan font-family="'JetBrains Mono', 'Courier New', monospace" font-size="94%">Python</tspan>/R · <tspan font-family="'JetBrains Mono', 'Courier New', monospace" font-size="94%">WDL</tspan></text>
   <rect x="60.0" y="651" width="760" height="110" rx="10.0" fill="#FFFFFF" stroke="#CFD3E2" stroke-width="1.3" filter="url(#card-shadow)" />
   <clipPath id="card-n6">
     <rect x="60.0" y="651" width="760" height="110" rx="10.0" />
@@ -98,8 +98,8 @@
   <rect x="60.0" y="793" width="760" height="37" fill="#ED9B49" clip-path="url(#card-n7)" />
   <line x1="60.0" y1="830" x2="820.0" y2="830" stroke="#16171F" stroke-opacity=".16" clip-path="url(#card-n7)" />
   <rect x="60.0" y="793" width="760" height="86" rx="10.0" fill="none" stroke="#CFD3E2" stroke-width="1" />
-  <text x="440.0" y="815.85" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="21" font-weight="700" fill="#16171F">Breadbox</text>
-  <text x="440.0" y="861.25" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="400" fill="#282A36">Servicios de consulta · API de lectura</text>
+  <text x="440.0" y="815.85" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="21" font-weight="700" fill="#16171F"><tspan font-family="'JetBrains Mono', 'Courier New', monospace" font-size="94%">Breadbox</tspan></text>
+  <text x="440.0" y="861.25" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="400" fill="#282A36">Servicios de consulta · <tspan font-family="'JetBrains Mono', 'Courier New', monospace" font-size="94%">API</tspan> de lectura</text>
   <rect x="60.0" y="911" width="760" height="86" rx="10.0" fill="#FFFFFF" stroke="#CFD3E2" stroke-width="1.3" filter="url(#card-shadow)" />
   <clipPath id="card-n8">
     <rect x="60.0" y="911" width="760" height="86" rx="10.0" />
@@ -107,6 +107,6 @@
   <rect x="60.0" y="911" width="760" height="37" fill="#DE5C94" clip-path="url(#card-n8)" />
   <line x1="60.0" y1="948" x2="820.0" y2="948" stroke="#16171F" stroke-opacity=".16" clip-path="url(#card-n8)" />
   <rect x="60.0" y="911" width="760" height="86" rx="10.0" fill="none" stroke="#CFD3E2" stroke-width="1" />
-  <text x="440.0" y="933.85" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="21" font-weight="700" fill="#16171F">Portal DepMap</text>
-  <text x="440.0" y="979.25" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="400" fill="#282A36">Data Explorer · Context Explorer · Celligner · descargas</text>
+  <text x="440.0" y="933.85" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="21" font-weight="700" fill="#16171F">Portal <tspan font-family="'JetBrains Mono', 'Courier New', monospace" font-size="94%">DepMap</tspan></text>
+  <text x="440.0" y="979.25" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="400" fill="#282A36"><tspan font-family="'JetBrains Mono', 'Courier New', monospace" font-size="94%">Data Explorer</tspan> · <tspan font-family="'JetBrains Mono', 'Courier New', monospace" font-size="94%">Context Explorer</tspan> · <tspan font-family="'JetBrains Mono', 'Courier New', monospace" font-size="94%">Celligner</tspan> · descargas</text>
 </svg>

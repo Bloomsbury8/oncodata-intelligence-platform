@@ -20,8 +20,8 @@
   <line x1="60.0" y1="98" x2="820.0" y2="98" stroke="#16171F" stroke-opacity=".16" clip-path="url(#card-n0)" />
   <rect x="60.0" y="61" width="760" height="110" rx="10.0" fill="none" stroke="#CFD3E2" stroke-width="1" />
   <text x="440.0" y="83.85" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="21" font-weight="700" fill="#16171F">Organización y acceso a las fuentes</text>
-  <text x="440.0" y="128.99" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="400" fill="#282A36">Agregación de información distribuida (CDA) · federación de hubs (UCSC</text>
-  <text x="440.0" y="153.5" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="400" fill="#282A36">Xena)</text>
+  <text x="440.0" y="128.99" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="400" fill="#282A36">Agregación de información distribuida (<tspan font-family="'JetBrains Mono', 'Courier New', monospace" font-size="94%">CDA</tspan>) · federación de hubs (UCSC</text>
+  <text x="440.0" y="153.5" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="400" fill="#282A36"><tspan font-family="'JetBrains Mono', 'Courier New', monospace" font-size="94%">Xena</tspan>)</text>
   <rect x="60.0" y="188" width="760" height="110" rx="10.0" fill="#FFFFFF" stroke="#CFD3E2" stroke-width="1.3" filter="url(#card-shadow)" />
   <clipPath id="card-n1">
     <rect x="60.0" y="188" width="760" height="110" rx="10.0" />
@@ -30,8 +30,8 @@
   <line x1="60.0" y1="225" x2="820.0" y2="225" stroke="#16171F" stroke-opacity=".16" clip-path="url(#card-n1)" />
   <rect x="60.0" y="188" width="760" height="110" rx="10.0" fill="none" stroke="#CFD3E2" stroke-width="1" />
   <text x="440.0" y="210.85" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="21" font-weight="700" fill="#16171F">Integración estructural y semántica</text>
-  <text x="440.0" y="255.99" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="400" fill="#282A36">Modelos y metadatos (GDC, CDA, DepMap) · resolución de entidades (Cell</text>
-  <text x="440.0" y="280.5" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="400" fill="#282A36">Model Passports, PharmacoDB)</text>
+  <text x="440.0" y="255.99" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="400" fill="#282A36">Modelos y metadatos (<tspan font-family="'JetBrains Mono', 'Courier New', monospace" font-size="94%">GDC</tspan>, <tspan font-family="'JetBrains Mono', 'Courier New', monospace" font-size="94%">CDA</tspan>, <tspan font-family="'JetBrains Mono', 'Courier New', monospace" font-size="94%">DepMap</tspan>) · resolución de entidades (Cell</text>
+  <text x="440.0" y="280.5" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="400" fill="#282A36">Model Passports, <tspan font-family="'JetBrains Mono', 'Courier New', monospace" font-size="94%">PharmacoDB</tspan>)</text>
   <rect x="60.0" y="315" width="760" height="110" rx="10.0" fill="#FFFFFF" stroke="#CFD3E2" stroke-width="1.3" filter="url(#card-shadow)" />
   <clipPath id="card-n2">
     <rect x="60.0" y="315" width="760" height="110" rx="10.0" />
@@ -40,6 +40,6 @@
   <line x1="60.0" y1="352" x2="820.0" y2="352" stroke="#16171F" stroke-opacity=".16" clip-path="url(#card-n2)" />
   <rect x="60.0" y="315" width="760" height="110" rx="10.0" fill="none" stroke="#CFD3E2" stroke-width="1" />
   <text x="440.0" y="337.85" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="21" font-weight="700" fill="#16171F">Preparación y explotación científica</text>
-  <text x="440.0" y="382.99" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="400" fill="#282A36">Armonización y procesamiento (GDC, DepMap, PharmacoDB) · análisis</text>
-  <text x="440.0" y="407.5" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="400" fill="#282A36">integrado (cBioPortal, UCSC Xena, DepMap, PharmacoDB)</text>
+  <text x="440.0" y="382.99" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="400" fill="#282A36">Armonización y procesamiento (<tspan font-family="'JetBrains Mono', 'Courier New', monospace" font-size="94%">GDC</tspan>, <tspan font-family="'JetBrains Mono', 'Courier New', monospace" font-size="94%">DepMap</tspan>, <tspan font-family="'JetBrains Mono', 'Courier New', monospace" font-size="94%">PharmacoDB</tspan>) · análisis</text>
+  <text x="440.0" y="407.5" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="400" fill="#282A36">integrado (<tspan font-family="'JetBrains Mono', 'Courier New', monospace" font-size="94%">cBioPortal</tspan>, <tspan font-family="'JetBrains Mono', 'Courier New', monospace" font-size="94%">UCSC Xena</tspan>, <tspan font-family="'JetBrains Mono', 'Courier New', monospace" font-size="94%">DepMap</tspan>, <tspan font-family="'JetBrains Mono', 'Courier New', monospace" font-size="94%">PharmacoDB</tspan>)</text>
 </svg>

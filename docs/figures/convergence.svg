@@ -27,7 +27,7 @@
   <text x="608" y="172" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="17.5" fill="#282A36">Integración</text>
   <text x="608" y="196" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="17.5" fill="#282A36">Procesamiento</text>
   <text x="440" y="456" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="20.5" font-weight="700" fill="#C6286C">Ciencia de datos</text>
-  <text x="440" y="488" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="17.5" fill="#282A36">Estadística · ML · Visualización</text>
+  <text x="440" y="488" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="17.5" fill="#282A36">Estadística · <tspan font-family="'JetBrains Mono', 'Courier New', monospace" font-size="94%">ML</tspan> · Visualización</text>
   <text x="440" y="512" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="17.5" fill="#282A36">Modelización y validación</text>
   <text x="440" y="158" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16.5" font-weight="600" fill="#44475A">Datos</text>
   <text x="440" y="176" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16.5" font-weight="600" fill="#44475A">armonizados</text>

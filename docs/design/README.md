@@ -95,6 +95,27 @@ referencias SVG inválidas, desincronización y errores de disposición básicos
 La comprobación visual en navegador y la vista de impresión son parte de la
 revisión de cambios de diseño.
 
+## Tipografía de términos técnicos
+
+JetBrains Mono distingue nombres de plataformas, lenguajes, herramientas,
+protocolos, formatos e identificadores; Inter se mantiene para la exposición
+científica y las descripciones. La escala `technical-font-scale` se define en
+los tokens y se aplica sin fondos ni insignias adicionales.
+
+`technical-terms.json` contiene el vocabulario revisado y sensible a mayúsculas.
+Los renderizadores de diagramas y el filtro de tablas de Quarto lo comparten.
+Para ampliar la cobertura de un término nuevo, añadirlo al vocabulario y
+regenerar los artefactos. No se convierte indiscriminadamente cualquier sigla
+o palabra en una etiqueta técnica; por ejemplo, la letra R aislada puede
+representar tanto el lenguaje como el indicador de evidencia del documento.
+En un capítulo nuevo puede marcarse un caso explícito con
+`[R]{.od-technical}`, sin confundirlo con una referencia o código ejecutable.
+
+El filtro de tablas aplica únicamente los tramos de texto de las celdas y no
+modifica las citas, enlaces ni leyendas. Las etiquetas de los diagramas HTML
+siguen siendo texto en el DOM, disponible para la traducción del navegador;
+los SVG autónomos conservan los mismos términos como texto vectorial.
+
 ## Alcance
 
 Sistema de presentación de la **documentación científica y técnica**. No

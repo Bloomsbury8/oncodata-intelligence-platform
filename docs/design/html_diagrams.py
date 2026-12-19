@@ -6,10 +6,16 @@ Only complex scenes retain vector geometry (with all visible text removed).
 import html
 import json
 from xml.etree import ElementTree as ET
+from technical_type import runs
 
 
 def esc(value):
     return html.escape(str(value), quote=True)
+
+
+def technical(value):
+    return "".join(f'<span class="od-technical">{esc(t)}</span>' if mono else esc(t)
+                   for t, mono in runs(str(value)))
 
 
 def markers(prefix):
@@ -26,10 +32,10 @@ def card(node, ident, style=""):
     attrs=f'class="od-card role-{role}" data-node="{esc(ident)}"'
     if style: attrs+=f' style="{esc(style)}"'
     if node.get("align")=="left":attrs=attrs.replace('od-card ', 'od-card od-left ')
-    title=f'<div class="od-card-title">{esc(node["title"])}</div>'
+    title=f'<div class="od-card-title">{technical(node["title"])}</div>'
     body=node.get("body", "")
     paragraphs=body if isinstance(body,list) else [body]
-    content=''.join(f'<div class="od-card-line">{esc(t)}</div>' for t in paragraphs if t)
+    content=''.join(f'<div class="od-card-line">{technical(t)}</div>' for t in paragraphs if t)
     if node.get("meta"):content+=f'<div class="od-card-meta">{esc(node["meta"])}</div>'
     if node.get("step"):
         attrs=attrs.replace('od-card ', 'od-card od-step ')
@@ -49,14 +55,14 @@ def html_flow(spec, stem):
     identity=spec.get("edgeStyle")=="identity"
     out=[f'<div class="od-diagram" role="group" translate="yes" data-diagram="{esc(stem)}" tabindex="0">',
          f'<div class="od-flow" data-edges="{data}" data-arrow="{esc(stem)}-arrow" data-identity="{str(identity).lower()}" data-max-cols="{max(map(len,rows))}">']
-    if spec.get("title"):out.append(f'<div class="od-diagram-title">{esc(spec["title"])}</div>')
+    if spec.get("title"):out.append(f'<div class="od-diagram-title">{technical(spec["title"])}</div>')
     if edges:out.append(markers(stem))
     for row in rows:
         mode="od-connected" if edges else "od-unconnected"
         out.append(f'<div class="od-row {mode}" style="--od-cols:{len(row)}">')
         for n in row:out.append(card(nodes[n],n))
         out.append('</div>')
-    if spec.get("footer"):out.append(f'<div class="od-diagram-footer">{esc(spec["footer"])}</div>')
+    if spec.get("footer"):out.append(f'<div class="od-diagram-footer">{technical(spec["footer"])}</div>')
     out.append('</div></div>')
     return '\n'.join(out)
 
@@ -131,8 +137,10 @@ def html_map(spec,stem,frames,loose,svg_root,scene_element):
         style+=f';color:var(--{color});font-weight:{weight};text-align:{align}'
         # Labels that are a sentence split over several SVG lines are reunited.
         if slot.get("lineBreaks"):
-            content='<br>'.join(esc(e["text"]) for e in ls)
-        else:content=esc(" ".join(e["text"] for e in ls))
+            content='<br>'.join(technical(e["text"]) if "@mono" != attrs.get("font-family") else esc(e["text"]) for e in ls)
+        else:
+            label=" ".join(e["text"] for e in ls)
+            content=esc(label) if attrs.get("font-family")=="@mono" else technical(label)
         out.append(f'<div class="od-map-label {role}" style="{esc(style)}"><span>{content}</span></div>')
     if sorted(used)!=list(range(len(loose))):raise ValueError(f"{stem}: incomplete label slot coverage {used}")
     out.append('</div></div>')

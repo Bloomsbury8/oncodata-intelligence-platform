@@ -48,7 +48,7 @@ class DesignTests(unittest.TestCase):
                         if v.startswith("url(#"):self.assertIn(v[5:-1],ids)
                 for e in root.findall(".//s:text",NS):
                     self.assertGreaterEqual(float(e.get("font-size")), min(g.S["fontSizes"].values()))
-                    self.assertTrue(e.text)
+                    self.assertTrue("".join(e.itertext()))
 
     def test_html_labels_match_svg_without_svg_text(self):
         class TextParser(HTMLParser):
@@ -60,17 +60,26 @@ class DesignTests(unittest.TestCase):
                 self.parts.append(data)
             def handle_starttag(self,tag,attrs):
                 self.tags.append(tag)
+                if tag in {"div","br"}: self.parts.append(" ")
         fragments=json.loads((g.HERE/"diagram-fragments.json").read_text())
         self.assertEqual(set(fragments),{p.stem for p in (g.DOCS/"figures").glob("*.svg")})
         for name,fragment in fragments.items():
             with self.subTest(diagram=name):
                 root=ET.parse(g.DOCS/"figures"/(name+".svg"))
-                original=" ".join(e.text for e in root.findall(".//s:text",NS))
+                original=" ".join("".join(e.itertext()) for e in root.findall(".//s:text",NS))
                 parser=TextParser()
                 parser.feed(fragment)
-                self.assertEqual(Counter(original.split()),Counter(" ".join(parser.parts).split()))
+                self.assertEqual(Counter(original.split()),Counter("".join(parser.parts).split()))
                 self.assertNotIn("text",parser.tags)
                 self.assertIn('translate="yes"',fragment)
+
+    def test_technical_typography_preserves_text_and_boundaries(self):
+        from technical_type import runs
+        text = "MySQL, Cell Model Passports y API; no rapid ni APIextra."
+        parts = list(runs(text))
+        self.assertEqual("".join(t for t, _ in parts), text)
+        self.assertEqual([t for t, mono in parts if mono],
+                         ["MySQL", "Cell Model Passports", "API"])
 
     def test_specs_use_palette_references(self):
         def walk(data):
