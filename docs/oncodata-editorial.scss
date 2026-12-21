@@ -423,3 +423,111 @@ main#quarto-document-content .od-evidence-note {
   main#quarto-document-content .od-technology-matrix table { min-width: 0 !important; }
   main#quarto-document-content .od-technology-matrix .table-responsive { overflow: visible !important; }
 }
+
+/* Cover introduction and reusable navigation cards. Keep the chapter heading
+   available to assistive technology and Quarto's book navigation. */
+main#quarto-document-content section.od-cover-heading > h1,
+main#quarto-document-content h1.od-cover-heading {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+#title-block-header.od-project-cover .subtitle {
+  margin: 16px 0 0;
+  text-align: left;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.55;
+  color: var(--d-fg);
+}
+main#quarto-document-content .od-cover-intro {
+  margin: 0 0 28px;
+}
+main#quarto-document-content .od-cover-intro p {
+  margin: 0;
+  font-size: 1.08rem;
+  line-height: 1.72;
+  text-align: left;
+  hyphens: none;
+}
+main#quarto-document-content .od-nav-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+  gap: 1rem;
+  align-items: stretch;
+  margin: 24px 0 32px;
+}
+main#quarto-document-content .od-nav-grid > p {
+  display: flex;
+  min-width: 0;
+  margin: 0;
+  text-align: left;
+  hyphens: none;
+}
+main#quarto-document-content a.od-nav-card {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: .75rem;
+  min-width: 0;
+  padding: 1.1rem;
+  background: var(--bg-card);
+  color: var(--ink-primary);
+  border: 1px solid var(--border-card);
+  border-top: 5px solid var(--explicit-accent, var(--section-accent));
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+  text-align: left;
+  text-decoration: none;
+  line-height: 1.45;
+  transition: background-color .15s, border-color .15s, box-shadow .15s;
+}
+main#quarto-document-content a.od-nav-card:hover {
+  background: var(--bg-hover);
+  color: var(--ink-primary);
+  border-color: var(--explicit-accent, var(--section-accent));
+  box-shadow: var(--shadow-pop);
+}
+main#quarto-document-content .od-nav-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: var(--explicit-ink, var(--section-ink));
+}
+.od-nav-meta .bi { font-size: 1.5rem; line-height: 1; }
+.od-nav-meta span { font: 600 .85rem/1.2 var(--font-mono); }
+.od-nav-title { font-size: var(--topic-title-font); font-weight: 750; line-height: 1.35; }
+.od-nav-description { color: var(--ink-muted); font-size: .92rem; line-height: 1.5; }
+.od-nav-arrow {
+  margin-top: auto;
+  align-self: flex-end;
+  color: var(--explicit-ink, var(--section-ink));
+  font-size: 1.15rem;
+}
+@media (prefers-reduced-motion: reduce) {
+  main#quarto-document-content a.od-nav-card { transition: none; }
+}
+@media screen and (max-width: 767.98px) {
+  main#quarto-document-content .od-cover-intro { padding-top: .8rem; }
+}
+@media print {
+  main#quarto-document-content .od-cover-intro { padding-top: 10pt; }
+  main#quarto-document-content .od-nav-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8pt;
+    break-inside: avoid;
+  }
+  main#quarto-document-content a.od-nav-card {
+    padding: 9pt;
+    box-shadow: none;
+    break-inside: avoid;
+  }
+  .od-nav-title { font-size: 11pt; }
+  .od-nav-description { font-size: 9.5pt; }
+}

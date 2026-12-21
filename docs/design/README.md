@@ -162,3 +162,25 @@ no dependen de la escala de la imagen. Para las escenas futuras, declarar
 `htmlLayout.mode` como `flow` (filas y relaciones entre marcos) o `map`
 (cajas de rótulos externos y composición específica). El filtro gestiona la
 dependencia JavaScript a través de Quarto y solo la carga cuando hay diagramas.
+
+## Tarjetas de navegación
+
+El componente `.od-nav-card` es un enlace Markdown que Quarto resuelve a su
+destino HTML. Se agrupa dentro de `.od-nav-grid`, una cuadrícula adaptable
+que aprovecha los tokens de color, tipografía, radio y sombra del tema.
+Las clases `.acc-purple`, `.acc-cyan`, `.acc-green` y los demás acentos
+existentes controlan el color sin duplicar reglas. El título y la descripción
+son texto HTML traducible, y toda la tarjeta es un enlace accesible por teclado.
+Los iconos proceden de Bootstrap Icons, disponibles en la salida de Quarto.
+
+Ejemplo de uso en un QMD (el destino debe corresponder a un documento existente):
+
+```markdown
+::: {.od-nav-grid}
+[[<i class="bi bi-folder2-open" aria-hidden="true"></i>]{.od-nav-meta} [Título del proyecto]{.od-nav-title} [Descripción del proyecto.]{.od-nav-description} <i class="bi bi-arrow-right od-nav-arrow" aria-hidden="true"></i>](projects.qmd){.od-nav-card .acc-green}
+:::
+```
+
+La numeración es opcional; en la portada identifica los capítulos del libro.
+Las tarjetas admiten contenido de distinta longitud, se ajustan al ancho
+disponible y mantienen una distribución de tres columnas en la impresión.

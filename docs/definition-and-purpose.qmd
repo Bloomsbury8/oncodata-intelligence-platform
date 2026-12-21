@@ -1,7 +1,5 @@
 # Definición y propósito {#sec-definicion-proposito}
 
-OncoData Intelligence Platform surge como un proyecto que integra la ingeniería de datos, la ciencia de datos y la bioinformática con el propósito de contribuir al desarrollo de soluciones que respondan a la complejidad científica, informacional y tecnológica de la oncología de precisión.
-
 ## Delimitación del problema
 
 La disponibilidad de recursos biomédicos constituye una condición necesaria, pero no suficiente, para su aprovechamiento científico. La explotación de estos recursos requiere articular procesos de adquisición, procesamiento, integración, validación y análisis que permitan preservar el significado biológico de los datos y garantizar la trazabilidad de las transformaciones efectuadas.

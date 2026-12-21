@@ -1,9 +1,18 @@
-# Presentación {.unnumbered}
+---
+subtitle: "Ingeniería de datos · Ciencia de datos · Bioinformática"
+toc: false
+---
 
-**Ingeniería de datos · Ciencia de datos · Bioinformática**
+# Presentación {.unnumbered .od-cover-heading}
 
-Documentación general y desarrollos de una plataforma de investigación computacional en oncología de precisión.
+::: {.od-cover-intro}
+OncoData Intelligence Platform surge como un proyecto que integra la ingeniería de datos, la ciencia de datos y la bioinformática con el propósito de contribuir al desarrollo de soluciones que respondan a la complejidad científica, informacional y tecnológica de la oncología de precisión.
+:::
 
-- [Definición y propósito](definition-and-purpose.qmd): problema, ámbito de intervención y enfoque de desarrollo.
-- [Contexto y motivación](context-and-motivation.qmd): contexto científico, ecosistema de soluciones y tendencias tecnológicas.
-- [Catálogo de proyectos](projects.qmd): iniciativas y acceso a sus desarrollos técnicos.
+::: {.od-nav-grid}
+[[<i class="bi bi-bullseye" aria-hidden="true"></i> <span aria-hidden="true">01</span>]{.od-nav-meta} [Definición y propósito]{.od-nav-title} [Delimitación del problema, ámbito de intervención y enfoque de desarrollo.]{.od-nav-description} <i class="bi bi-arrow-right od-nav-arrow" aria-hidden="true"></i>](definition-and-purpose.qmd){.od-nav-card .acc-purple}
+
+[[<i class="bi bi-diagram-3" aria-hidden="true"></i> <span aria-hidden="true">02</span>]{.od-nav-meta} [Contexto y motivación]{.od-nav-title} [Fundamentación científica, ecosistema de soluciones y tendencias tecnológicas.]{.od-nav-description} <i class="bi bi-arrow-right od-nav-arrow" aria-hidden="true"></i>](context-and-motivation.qmd){.od-nav-card .acc-cyan}
+
+[[<i class="bi bi-folder2-open" aria-hidden="true"></i> <span aria-hidden="true">03</span>]{.od-nav-meta} [Catálogo de proyectos]{.od-nav-title} [Desarrollos computacionales, código fuente, documentación técnica e informes.]{.od-nav-description} <i class="bi bi-arrow-right od-nav-arrow" aria-hidden="true"></i>](projects.qmd){.od-nav-card .acc-green}
+:::
