@@ -360,3 +360,66 @@ main#quarto-document-content .od-diagram {
   overflow-wrap: anywhere;
 }
 .functional-matrix table thead th .od-technical { font-size: inherit; }
+
+
+/* Three-column technology taxonomy and illustrated evidence cards.
+   Reusable with semantic classes, existing accent tokens and native HTML. */
+main#quarto-document-content .od-technology-matrix table col:nth-child(1),
+main#quarto-document-content .od-technology-matrix table th:nth-child(1) { width: 23% !important; }
+main#quarto-document-content .od-technology-matrix table col:nth-child(2),
+main#quarto-document-content .od-technology-matrix table th:nth-child(2) { width: 40% !important; }
+main#quarto-document-content .od-technology-matrix table col:nth-child(3),
+main#quarto-document-content .od-technology-matrix table th:nth-child(3) { width: 37% !important; }
+main#quarto-document-content .od-technology-matrix .od-technical { hyphens: none; }
+main#quarto-document-content .od-evidence-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2.25fr);
+  gap: 1.1rem;
+  align-items: start;
+  background: var(--bg-card);
+  border: 1px solid var(--border-card);
+  border-top: 3px solid var(--item-accent);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+  padding: 1rem;
+  margin: 1.2rem 0;
+}
+main#quarto-document-content .od-evidence-visual {
+  min-width: 0;
+  align-self: center;
+}
+main#quarto-document-content .od-evidence-visual p { margin: 0; }
+main#quarto-document-content .od-evidence-visual img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border-radius: var(--radius-small);
+}
+main#quarto-document-content .od-evidence-content { min-width: 0; }
+main#quarto-document-content .od-evidence-content p {
+  margin: 0 0 .65rem;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+main#quarto-document-content .od-evidence-content p:first-child {
+  color: var(--item-ink);
+  font-size: var(--topic-title-font);
+  line-height: 1.35;
+}
+main#quarto-document-content .od-evidence-content p:last-child { margin-bottom: 0; }
+main#quarto-document-content .od-evidence-note {
+  color: var(--ink-muted);
+  font-size: var(--caption-figure-font);
+}
+@media screen and (max-width: 600px) {
+  main#quarto-document-content .od-evidence-card { grid-template-columns: minmax(0, 1fr); }
+  main#quarto-document-content .od-evidence-visual { width: min(100%, 16rem); margin-inline: auto; }
+}
+@media print {
+  main#quarto-document-content .od-evidence-card { break-inside: avoid; box-shadow: none; padding: 7pt; gap: 9pt; margin: 6pt 0; grid-template-columns: minmax(0, 1fr) minmax(0, 3.1fr); }
+  main#quarto-document-content .od-evidence-content p { font-size: 10.5pt; line-height: 1.35; margin-bottom: 4pt; }
+  main#quarto-document-content .od-evidence-content p:first-child { font-size: 11pt; }
+  main#quarto-document-content .od-technology-matrix table { min-width: 0 !important; }
+  main#quarto-document-content .od-technology-matrix .table-responsive { overflow: visible !important; }
+}

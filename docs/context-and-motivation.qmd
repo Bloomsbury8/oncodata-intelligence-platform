@@ -450,3 +450,106 @@ La tabla sintetiza las tecnologías y mecanismos documentados en las siete plata
 : Síntesis de tecnologías y mecanismos computacionales documentados en las plataformas de referencia. H: implementación histórica publicada; R: componente identificado en el repositorio de código. CMP: Cell Model Passports. {#tbl-platform-technology-convergence}
 
 La convergencia tecnológica observada pone de manifiesto la estrecha relación entre el procesamiento bioinformático, la ingeniería de datos, el desarrollo de servicios computacionales y la explotación científica de información. La selección de tecnologías para una nueva solución debe atender a los problemas que pretende resolver, a las características de sus datos y a las exigencias de calidad, interoperabilidad y evolución del sistema, evitando identificar la complejidad tecnológica con el valor científico de la solución.
+
+### 1.2.3 Tendencias tecnológicas en oncología de precisión {#sec-tendencias-tecnologicas}
+
+El desarrollo de plataformas computacionales orientadas a la oncología de precisión se inscribe en un ecosistema tecnológico caracterizado por la convergencia entre la ingeniería de datos, la ciencia de datos, la bioinformática y la ingeniería de software científico.
+
+Junto al análisis de las plataformas existentes, resulta pertinente examinar las tecnologías, metodologías y mecanismos empleados en los entornos contemporáneos de investigación biomédica, diagnóstico molecular e industria farmacéutica, así como aquellos procedentes de ámbitos tecnológicos transversales.
+
+Este análisis permite identificar capacidades consolidadas y emergentes, comprender las relaciones entre diferentes ámbitos de especialización y fundamentar las decisiones tecnológicas atendiendo a su funcionalidad, madurez, aplicabilidad y potencial de evolución.
+
+La siguiente matriz sintetiza las principales capacidades identificadas mediante el análisis de fuentes científicas, institucionales, tecnológicas y profesionales. Las tecnologías se organizan atendiendo a su función dentro de los sistemas de información y análisis biomédico, independientemente de su procedencia disciplinar.
+
+#### Matriz de tecnologías y mecanismos
+
+::: {.od-technology-matrix .acc-purple}
+| Ámbito tecnológico | Tecnologías y mecanismos | Finalidad |
+|---|---|---|
+| Lenguajes y programación | [Python · R · Bash]{.od-technical}; [Java · Scala · C++]{.od-technical} | Desarrollo de software, procesamiento de datos, automatización y computación científica. |
+| Generación de datos moleculares e instrumentación | [NGS · WGS · WES · RNA-seq]{.od-technical}; [Illumina · PacBio · Oxford Nanopore]{.od-technical}; [Single-cell · Spatial omics · 10x Xenium]{.od-technical}; [LIMS]{.od-technical} · Espectrometría de masas | Generación y caracterización de información molecular, gestión de muestras y adquisición de datos experimentales. |
+| Procesamiento bioinformático | [FASTA · FASTQ · SAM/BAM · VCF]{.od-technical}; [FastQC · MultiQC · BWA · SAMtools]{.od-technical}; [GATK · STAR · Salmon · VEP]{.od-technical}; [Ensembl · ClinVar · COSMIC · gnomAD]{.od-technical} | Control de calidad, alineamiento, cuantificación, identificación y anotación de alteraciones moleculares. |
+| Análisis ómico y multiómico | [Bioconductor · Biopython]{.od-technical}; [DESeq2 · edgeR]{.od-technical}; [Scanpy · Seurat · AnnData]{.od-technical}; Integración multiómica · Análisis de expresión diferencial | Caracterización molecular y celular, identificación de patrones biológicos e integración de diferentes modalidades experimentales. |
+| Workflows científicos | [Nextflow · nf-core · Snakemake · WDL]{.od-technical}; [nf-core/sarek · nf-core/rnaseq · nf-core/oncoanalyser]{.od-technical}; [Seqera Platform]{.od-technical} | Definición, automatización y gestión de pipelines bioinformáticos portables, reutilizables y reproducibles. |
+| Ingestión e integración de datos | [ETL/ELT]{.od-technical} · Procesamiento batch; Streaming · [CDC]{.od-technical}; [Apache Kafka · Debezium]{.od-technical}; Armonización y correspondencia de entidades | Adquisición, transformación e integración de datos procedentes de fuentes heterogéneas. |
+| Orquestación de datos | [Apache Airflow · Dagster · Prefect]{.od-technical}; [Azure Data Factory]{.od-technical}; Planificación y gestión de dependencias | Coordinación de procesos de datos, programación de ejecuciones, recuperación ante fallos y monitorización de tareas. |
+| Bases de datos y modelado | [SQL · PostgreSQL · MySQL · SQL Server]{.od-technical}; [NoSQL · DynamoDB]{.od-technical}; Modelado relacional y dimensional · Data Vault | Representación estructurada de entidades y relaciones, persistencia, integridad y consulta de información. |
+| Ingeniería analítica | [dbt · SQL]{.od-technical}; Data warehouse · [Snowflake · BigQuery]{.od-technical}; [Amazon Redshift · Microsoft Fabric]{.od-technical} | Transformación de datos estructurados en modelos analíticos documentados y preparados para su explotación. |
+| Sistemas distribuidos y arquitecturas de datos | [Apache Spark · PySpark · Databricks]{.od-technical}; Data lake · Lakehouse; [Apache Parquet · Delta Lake · Apache Iceberg]{.od-technical}; Arquitectura medallion | Procesamiento distribuido, almacenamiento escalable y organización de grandes volúmenes de datos heterogéneos. |
+| Infraestructuras cloud | [AWS: S3 · EC2 · Batch · Glue · Lambda · Athena · IAM]{.od-technical}; [AWS HealthOmics]{.od-technical}; [Microsoft Azure · Google Cloud Platform]{.od-technical} | Gestión de recursos computacionales, almacenamiento de objetos, ejecución de procesos y servicios gestionados. |
+| Computación de alto rendimiento | [HPC · Slurm]{.od-technical}; Computación paralela · [GPU]{.od-technical} | Ejecución de análisis computacionalmente intensivos, procesamiento de grandes cohortes y aceleración de operaciones científicas. |
+| Ingeniería de software y DevOps | [Git · GitHub · GNU/Linux]{.od-technical}; [Docker · Apptainer · Conda]{.od-technical}; [pytest · CI/CD · GitHub Actions]{.od-technical}; [Kubernetes · Terraform]{.od-technical} | Construcción de software mantenible, control de versiones, aislamiento de dependencias, automatización de pruebas y despliegue. |
+| Calidad, gobierno y trazabilidad | [FAIR]{.od-technical} · Metadatos · Linaje de datos; [Great Expectations · OpenLineage]{.od-technical}; Data contracts · [Unity Catalog]{.od-technical}; Validación · Monitorización · Control de acceso | Garantizar la integridad, procedencia, consistencia y reutilización de los datos, así como gestionar su acceso y protección. |
+| Interoperabilidad biomédica y semántica | [HL7 FHIR · OMOP CDM · CDISC]{.od-technical}; [SNOMED CT · LOINC · ICD]{.od-technical}; Ontologías · Grafos de conocimiento; Estándares GA4GH | Facilitar el intercambio, la armonización y la interpretación computacional de datos clínicos, moleculares y experimentales. |
+| Bioestadística y aprendizaje automático | [NumPy · pandas · scikit-learn]{.od-technical}; [PyTorch · TensorFlow]{.od-technical}; Regresión · Análisis de supervivencia; Aprendizaje supervisado y no supervisado · Validación estadística | Inferencia estadística, identificación de biomarcadores candidatos, clasificación, predicción y evaluación de hipótesis científicas. |
+| MLOps | [MLflow · Kubeflow]{.od-technical}; [Amazon SageMaker · Azure ML]{.od-technical}; Versionado · Registro de experimentos · Monitorización de modelos | Gestión del ciclo de vida de los modelos, reproducibilidad de experimentos y seguimiento de su comportamiento. |
+| Procesamiento del lenguaje e IA generativa | [NLP · Transformers · LLM]{.od-technical}; [RAG · LangChain]{.od-technical}; [MCP]{.od-technical} · Agentes computacionales | Extracción de información no estructurada, recuperación de conocimiento científico y desarrollo de asistentes especializados sujetos a evaluación. |
+| Modelización molecular y de sistemas | [AlphaFold]{.od-technical} · Dinámica molecular · Docking; Modelización metabólica y multiescala; [MaBoSS · PhysiBoSS]{.od-technical} | Representación y simulación de estructuras moleculares, redes biológicas y comportamientos celulares. |
+| Servicios, visualización y comunicación científica | [REST · JSON · OpenAPI · FastAPI]{.od-technical}; [Flask · Django]{.od-technical}; [Power BI · Tableau · Streamlit · R Shiny]{.od-technical}; [Jupyter · Quarto]{.od-technical} | Exposición programática de datos, construcción de aplicaciones analíticas, exploración interactiva y comunicación de resultados. |
+
+: Matriz de tecnologías y mecanismos del ecosistema computacional de la oncología de precisión. {#tbl-technology-trends}
+:::
+
+La clasificación comprende tecnologías especializadas del ámbito biomédico y tecnologías transversales cuya aplicación permite abordar problemas comunes de integración, procesamiento, escalabilidad, calidad y explotación de datos. Se apoya, entre otras fuentes, en la documentación de workflows científicos, procesamiento de variantes, infraestructuras de datos, interoperabilidad y gestión del ciclo de vida de los modelos [@trends-nextflow; @trends-gatk; @trends-aws; @trends-delta; @trends-fhir; @trends-omop; @trends-ga4gh; @trends-mlflow; @wilkinson2016]. La síntesis es cualitativa: no pretende estimar el grado de adopción ni su evolución temporal. La inclusión de una tecnología no presupone su utilización simultánea con las restantes ni una selección definitiva de la arquitectura del sistema.
+
+#### Convergencia tecnológica en entornos biomédicos
+
+La articulación de estas capacidades se observa en distintos ámbitos de aplicación. Los siguientes ejemplos ilustran relaciones documentadas entre la producción de datos biomédicos, su procesamiento computacional, las infraestructuras de datos y el análisis científico.
+
+:::: {.od-evidence-card .acc-cyan}
+::: {.od-evidence-visual}
+![](figures/technology/sequencing.webp){fig-alt="Ilustración conceptual de un secuenciador y material de laboratorio"}
+:::
+::: {.od-evidence-content}
+**Secuenciación y automatización bioinformática**
+
+[Illumina · Nextflow · nf-core · oncoanalyser]{.od-technical}
+
+La secuenciación de nueva generación proporciona datos moleculares sobre los que se aplican workflows de control de calidad, alineamiento, identificación y anotación de alteraciones. Illumina documenta soluciones de secuenciación para investigación oncológica; la Hartwig Medical Foundation, por su parte, ha trasladado sus herramientas de análisis del cáncer a un pipeline comunitario de Nextflow y nf-core, oncoanalyser [@trends-illumina; @trends-hartwig; @trends-oncoanalyser]. 
+:::
+::::
+
+:::: {.od-evidence-card .acc-purple}
+::: {.od-evidence-visual}
+![](figures/technology/cloud.webp){fig-alt="Ilustración conceptual de infraestructura cloud y nodos de computación"}
+:::
+::: {.od-evidence-content}
+**Bioinformática e infraestructuras de computación**
+
+[Nextflow · AWS HealthOmics · HPC]{.od-technical}
+
+La separación entre la definición de los workflows y su infraestructura de ejecución facilita la adaptación de los análisis a recursos locales, clústeres y servicios cloud. Nextflow proporciona mecanismos para esta portabilidad; AWS HealthOmics admite workflows definidos, entre otros lenguajes, mediante Nextflow y WDL [@trends-nextflow; @trends-aws].
+:::
+::::
+
+:::: {.od-evidence-card .acc-green}
+::: {.od-evidence-visual}
+![](figures/technology/lakehouse.webp){fig-alt="Ilustración conceptual de capas de almacenamiento, integración y análisis de datos"}
+:::
+::: {.od-evidence-content}
+**Ingeniería de datos en la industria biomédica**
+
+[Databricks · Spark · Delta Lake · dbt]{.od-technical}
+
+Las arquitecturas lakehouse y los mecanismos de transformación analítica permiten organizar información heterogénea para su posterior explotación. Databricks documentó en 2023 el uso de su plataforma por McKesson/Ontada para procesar documentos médicos y extraer información sobre biomarcadores mediante NLP. Es un caso comunicado por el proveedor; no acredita el uso de todas las herramientas de este ejemplo. Delta Lake y dbt ilustran, respectivamente, mecanismos de almacenamiento transaccional y transformación de datos analíticos [@trends-ontada; @trends-delta; @trends-dbt].
+:::
+::::
+
+:::: {.od-evidence-card .acc-pink}
+::: {.od-evidence-visual}
+![](figures/technology/omics.webp){fig-alt="Ilustración conceptual de células, información molecular y agrupaciones de observaciones"}
+:::
+::: {.od-evidence-content}
+**Computación científica y análisis ómico**
+
+[Bioconductor · scverse · Scanpy · AnnData]{.od-technical}
+
+El análisis de datos ómicos combina estructuras de representación, procedimientos estadísticos y métodos de aprendizaje automático. Bioconductor proporciona recursos para análisis de datos biológicos, mientras que el ecosistema scverse articula herramientas interoperables de análisis de célula única, entre ellas Scanpy y AnnData [@trends-bioconductor; @trends-scverse; @trends-scanpy]. 
+:::
+::::
+
+::: {.od-evidence-note}
+Ilustraciones conceptuales generadas para representar los ámbitos de aplicación; no corresponden a equipos comerciales específicos, arquitecturas desplegadas ni resultados experimentales.
+:::
+
+Estos ejemplos muestran que el valor de las tecnologías no reside en su acumulación, sino en su capacidad para articular procesos científicos y computacionales coherentes. Su análisis complementa el estudio de las plataformas de referencia y proporciona elementos para fundamentar el alcance y las decisiones técnicas de OncoData.
