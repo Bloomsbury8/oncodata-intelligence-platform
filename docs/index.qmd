@@ -6,4 +6,4 @@ Documentación general y desarrollos de una plataforma de investigación computa
 
 - [Definición y propósito](definition-and-purpose.qmd): problema, ámbito de intervención y enfoque de desarrollo.
 - [Contexto y motivación](context-and-motivation.qmd): contexto científico, ecosistema de soluciones y tendencias tecnológicas.
-- [Proyectos y desarrollos](projects.qmd): catálogo de iniciativas y acceso a sus desarrollos técnicos.
+- [Catálogo de proyectos](projects.qmd): iniciativas y acceso a sus desarrollos técnicos.
