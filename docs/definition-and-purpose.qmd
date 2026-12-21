@@ -1,0 +1,21 @@
+# Definición y propósito {#sec-definicion-proposito}
+
+OncoData Intelligence Platform surge como un proyecto que integra la ingeniería de datos, la ciencia de datos y la bioinformática con el propósito de contribuir al desarrollo de soluciones que respondan a la complejidad científica, informacional y tecnológica de la oncología de precisión.
+
+## Delimitación del problema
+
+La disponibilidad de recursos biomédicos constituye una condición necesaria, pero no suficiente, para su aprovechamiento científico. La explotación de estos recursos requiere articular procesos de adquisición, procesamiento, integración, validación y análisis que permitan preservar el significado biológico de los datos y garantizar la trazabilidad de las transformaciones efectuadas.
+
+Esta problemática adquiere especial relevancia cuando la investigación requiere combinar información procedente de diferentes fuentes, tecnologías y contextos experimentales. En estos escenarios, la construcción de conjuntos de datos adecuados para una determinada pregunta científica constituye en sí misma un problema de ingeniería, cuya resolución condiciona la fiabilidad y la reproducibilidad de los resultados obtenidos.
+
+## Ámbito de intervención y propósito
+
+OncoData Intelligence Platform sitúa su ámbito de intervención en la convergencia entre la gestión computacional de datos biomédicos y su explotación científica. El proyecto se orienta al desarrollo de mecanismos que permitan transformar recursos informacionales heterogéneos en conjuntos de datos integrados, contextualizados, verificables y reutilizables, adecuados para el desarrollo de análisis bioinformáticos, estadísticos y de aprendizaje automático.
+
+Este planteamiento no pretende sustituir las infraestructuras de referencia existentes, sino aprovechar sus recursos y capacidades para construir soluciones computacionales orientadas a problemas científicos específicos, preservando la coherencia entre los procesos de gestión de datos y los métodos utilizados para su análisis.
+
+El ámbito de aplicación inicial es la investigación computacional; no se plantea como sistema de diagnóstico, recomendación terapéutica ni herramienta de decisión clínica.
+
+## Enfoque de desarrollo
+
+El desarrollo se concibe como un conjunto de proyectos interconectables, de alcance acotado y con autonomía técnica, que permitirán consolidar gradualmente capacidades compartidas cuando exista una necesidad real de reutilización. OncoData parte de una iniciativa individual y se plantea como un proyecto abierto a futuras colaboraciones.

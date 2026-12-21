@@ -1,3 +1,9 @@
 # Presentación {.unnumbered}
 
-Documentación científica y técnica del proyecto.
+**Ingeniería de datos · Ciencia de datos · Bioinformática**
+
+Documentación general y desarrollos de una plataforma de investigación computacional en oncología de precisión.
+
+- [Definición y propósito](definition-and-purpose.qmd): problema, ámbito de intervención y enfoque de desarrollo.
+- [Contexto y motivación](context-and-motivation.qmd): contexto científico, ecosistema de soluciones y tendencias tecnológicas.
+- [Proyectos y desarrollos](projects.qmd): catálogo de iniciativas y acceso a sus desarrollos técnicos.

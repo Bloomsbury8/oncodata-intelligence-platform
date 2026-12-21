@@ -6,7 +6,9 @@ book:
   title: "OncoData Intelligence Platform"
   chapters:
     - index.qmd
+    - definition-and-purpose.qmd
     - context-and-motivation.qmd
+    - projects.qmd
     - references.qmd
 
 filters:

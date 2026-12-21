@@ -1,0 +1,9 @@
+# Proyectos y desarrollos {#sec-proyectos}
+
+OncoData se articula a través de proyectos que abordan problemas científicos y tecnológicos específicos dentro de un marco común. El catálogo organiza los desarrollos por ámbitos de intervención —ingeniería de datos, bioinformática, ciencia de datos, ingeniería de software e infraestructura computacional—, que no constituyen categorías mutuamente excluyentes.
+
+Cada entrada identificará el propósito del proyecto, su ámbito o ámbitos tecnológicos y las capacidades desarrolladas, y enlazará con el código, la documentación técnica y los informes correspondientes. Cada proyecto tendrá su propio directorio en `projects/`, con una organización adaptada a sus necesidades y un `README.md` como punto de entrada.
+
+## Catálogo de proyectos
+
+El catálogo se irá incorporando a medida que se definan los proyectos y sus correspondientes desarrollos.

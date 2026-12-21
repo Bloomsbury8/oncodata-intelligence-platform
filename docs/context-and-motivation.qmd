@@ -1,7 +1,5 @@
 # Contexto y motivación {#sec-contexto}
 
-OncoData Intelligence Platform surge como un proyecto que integra la ingeniería de datos, la ciencia de datos y la bioinformática con el propósito de contribuir al desarrollo de soluciones que respondan a la complejidad científica, informacional y tecnológica de la oncología de precisión.
-
 ## Oncología de precisión: contexto científico y retos en la gestión de datos {#sec-oncologia}
 
 ### La oncología de precisión como disciplina intensiva en datos
@@ -101,7 +99,7 @@ A partir de esta problemática, resulta necesario estudiar las soluciones desarr
 
 ## Ecosistema de datos y soluciones computacionales en oncología de precisión {#sec-estado-arte}
 
-### 1.2.1 Organización funcional del ecosistema {#sec-organizacion-funcional}
+### 2.2.1 Organización funcional del ecosistema {#sec-organizacion-funcional}
 
 La complejidad de la información biomédica ha dado lugar al desarrollo de un ecosistema de infraestructuras, plataformas y servicios computacionales especializados que intervienen en diferentes etapas de la investigación oncológica, desde la generación y organización de los datos hasta su análisis e interpretación científica.
 
@@ -229,7 +227,7 @@ La matriz muestra que las plataformas estudiadas comparten determinadas capacida
 
 Asimismo, pone de manifiesto el carácter complementario de los recursos de conocimiento y de computación, que, aun desempeñando funciones esenciales dentro del ecosistema, pueden constituir servicios especializados independientes de las plataformas analíticas.
 
-### 1.2.2 Estrategias de integración y arquitecturas computacionales {#sec-estrategias-integracion-arquitecturas}
+### 2.2.2 Estrategias de integración y arquitecturas computacionales {#sec-estrategias-integracion-arquitecturas}
 
 La diversidad funcional de las plataformas descritas en el apartado anterior se corresponde con diferentes formas de organizar, integrar, procesar y explotar la información biomédica. Las diferencias entre ellas no se limitan a los tipos de datos que gestionan, sino que afectan a sus modelos de información, sus mecanismos de persistencia, sus estrategias de integración y sus servicios computacionales.
 
@@ -451,7 +449,7 @@ La tabla sintetiza las tecnologías y mecanismos documentados en las siete plata
 
 La convergencia tecnológica observada pone de manifiesto la estrecha relación entre el procesamiento bioinformático, la ingeniería de datos, el desarrollo de servicios computacionales y la explotación científica de información. La selección de tecnologías para una nueva solución debe atender a los problemas que pretende resolver, a las características de sus datos y a las exigencias de calidad, interoperabilidad y evolución del sistema, evitando identificar la complejidad tecnológica con el valor científico de la solución.
 
-### 1.2.3 Tendencias tecnológicas en oncología de precisión {#sec-tendencias-tecnologicas}
+### 2.2.3 Tendencias tecnológicas en oncología de precisión {#sec-tendencias-tecnologicas}
 
 El desarrollo de plataformas computacionales orientadas a la oncología de precisión se inscribe en un ecosistema tecnológico caracterizado por la convergencia entre la ingeniería de datos, la ciencia de datos, la bioinformática y la ingeniería de software científico.
 
