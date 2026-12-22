@@ -1,0 +1,70 @@
+name: Publish Quarto documentation
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'docs/**'
+      - 'LICENSE'
+      - 'COPYRIGHT.md'
+      - '.github/workflows/pages.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Set up Quarto
+        uses: quarto-dev/quarto-actions/setup@v2
+        with:
+          version: '1.11.9'
+
+      - name: Verify generated designs
+        run: |
+          python3 docs/design/test_design.py
+          python3 docs/design/generate.py --check
+
+      - name: Render documentation
+        run: quarto render docs --to html
+
+      - name: Verify publication output
+        run: |
+          for page in index definition-and-purpose context-and-motivation projects references; do
+            test -s "docs/_book/${page}.html"
+          done
+          test -s docs/_book/THIRD_PARTY_NOTICES.txt
+          cmp docs/THIRD_PARTY_NOTICES.txt docs/_book/THIRD_PARTY_NOTICES.txt
+
+      # A private repository may build, but never upload or deploy a public site.
+      - name: Upload Pages artifact
+        if: github.event.repository.private == false && github.ref == 'refs/heads/main'
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: docs/_book
+
+  deploy:
+    if: github.event.repository.private == false && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

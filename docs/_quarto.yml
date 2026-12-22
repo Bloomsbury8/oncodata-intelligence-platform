@@ -1,6 +1,8 @@
 project:
   type: book
   output-dir: _book
+  resources:
+    - THIRD_PARTY_NOTICES.txt
 
 book:
   title: "OncoData Intelligence Platform"

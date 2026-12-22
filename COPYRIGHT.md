@@ -22,6 +22,8 @@ The OncoData Intelligence Platform name, its project names and distinctive visua
 
 External datasets, publications, screenshots, illustrations, fonts, libraries, dependencies and other third-party materials remain subject to their own terms and the rights of their respective owners. Their presence, citation or reference in this repository does not grant any additional rights to reuse them. This notice covers only material for which the project author is entitled to grant permissions.
 
+See [third-party notices](docs/THIRD_PARTY_NOTICES.txt) for upstream licenses of the identified HTML runtime components distributed with the Quarto documentation. A copy accompanies the generated website.
+
 ## Visual assets and credits
 
 The scientific diagrams in `docs/figures/*.svg` are custom schematics developed for OncoData from the editable sources in `docs/design/diagrams/`. They summarize concepts or architectures discussed in the cited scientific and technical references; they are not screenshots of external platforms.
