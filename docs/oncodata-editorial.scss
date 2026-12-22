@@ -52,8 +52,52 @@ main#quarto-document-content a.anchorjs-link { border-bottom: 0; color: var(--in
 #title-block-header .od-project-brand {
   background: var(--d-dark); color: var(--d-fg);
   padding: 14px 28px 16px;
-  font: 650 var(--project-brand-font)/1.3 var(--font-sans);
+  font: 600 var(--project-brand-font)/1.3 var(--font-mono);
   letter-spacing: -.025em; overflow-wrap: anywhere;
+}
+/* Compact chapter masthead with a distinct but subordinate scientific focus. */
+#title-block-header.od-portfolio-header .od-project-brand {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .3rem 1.1rem;
+}
+#title-block-header.od-portfolio-header .od-brand-domain {
+  font: 600 .88rem/1.35 var(--font-sans);
+  letter-spacing: 0;
+  color: color-mix(in srgb, var(--d-purple) 58%, var(--d-fg));
+}
+#title-block-header.od-portfolio-header .od-chapter-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .8rem 1.3rem;
+}
+#title-block-header.od-portfolio-header .od-chapter-heading h1 { min-width: 0; }
+#title-block-header.od-portfolio-header .od-chapter-byline {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  flex: 0 0 auto;
+  gap: .28rem;
+}
+#title-block-header.od-portfolio-header .od-chapter-author {
+  font: 600 .82rem/1.4 var(--font-sans);
+  color: var(--ink-muted);
+}
+#title-block-header.od-portfolio-header .od-chapter-byline .od-status-pill {
+  font-size: .73rem;
+  padding: .12rem .5rem;
+}
+@media (max-width: 767.98px) {
+  #title-block-header.od-portfolio-header .od-chapter-heading { flex-wrap: wrap; }
+  #title-block-header.od-portfolio-header .od-chapter-byline {
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: .35rem .7rem;
+  }
 }
 /* Cover: a separate branded masthead above native editorial metadata. */
 #title-block-header.od-project-cover {

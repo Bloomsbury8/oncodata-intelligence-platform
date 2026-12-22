@@ -1,6 +1,13 @@
-<header id="title-block-header" class="quarto-title-block default$if(od-project-cover)$ od-project-cover$endif$">
+<header id="title-block-header" class="quarto-title-block default$if(od-project-cover)$ od-project-cover$endif$$if(od-portfolio-header)$ od-portfolio-header$endif$">
 $if(od-project-brand)$
+$if(od-portfolio-header)$
+<div class="od-project-brand">
+  <div>$od-project-brand$</div>
+  $if(od-project-domain)$<div class="od-brand-domain">$od-project-domain$</div>$endif$
+</div>
+$else$
 <div class="od-project-brand">$od-project-brand$</div>
+$endif$
 $endif$
 $if(od-project-cover)$
 <div class="quarto-title">
@@ -8,7 +15,6 @@ $if(title)$
 <h1 class="title">$title$</h1>
 $endif$
 </div>
-$endif$
 <div class="od-project-identity">
 $if(od-project-domain)$
   <p class="od-project-focus">$od-project-domain$</p>
@@ -16,19 +22,19 @@ $endif$
 $if(od-project-disciplines)$
   <p class="od-project-disciplines">$od-project-disciplines$</p>
 $endif$
-$if(od-project-cover)$
-$else$
-  <div class="od-project-byline">
-    $if(od-project-author)$<span class="od-project-signature">$od-project-author$</span>$endif$
-    $if(od-project-status)$<span class="od-status-pill">$od-project-status$</span>$endif$
-  </div>
-$endif$
 </div>
-$if(od-project-cover)$
 $else$
 <div class="quarto-title">
+$if(od-portfolio-header)$<div class="od-chapter-heading">$endif$
 $if(title)$
 <h1 class="title">$title$</h1>
+$endif$
+$if(od-portfolio-header)$
+  <div class="od-chapter-byline">
+    $if(od-project-author)$<span class="od-chapter-author">$od-project-author$</span>$endif$
+    $if(od-project-status)$<span class="od-status-pill">$od-project-status$</span>$endif$
+  </div>
+</div>
 $endif$
 $if(subtitle)$
 <p class="subtitle lead">$subtitle$</p>

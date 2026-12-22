@@ -1,3 +1,7 @@
+---
+od-portfolio-header: true
+---
+
 # Catálogo de proyectos {#sec-proyectos}
 
 OncoData Intelligence Platform se articula a través de un conjunto de proyectos interconectables que abordan problemas específicos de la investigación computacional en oncología de precisión.
