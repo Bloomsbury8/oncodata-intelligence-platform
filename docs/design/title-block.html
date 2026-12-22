@@ -31,4 +31,20 @@ $endif$
 
 $title-metadata.html()$
 
+$if(od-project-cover)$
+<div class="od-cover-profile">
+$if(od-project-descriptor)$
+  <p class="od-cover-descriptor">$od-project-descriptor$</p>
+$endif$
+$if(od-project-status)$
+  <div class="od-cover-status-row">
+    <span class="od-status-pill">$od-project-status$</span>
+    $if(od-project-started)$<span class="od-cover-date">$od-project-started$</span>$endif$
+  </div>
+$elseif(od-project-started)$
+  <p class="od-cover-date">$od-project-started$</p>
+$endif$
+</div>
+$endif$
+
 </header>

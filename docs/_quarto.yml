@@ -18,6 +18,11 @@ filters:
   - at: post-render
     path: design/editorial.lua
 
+# Cover metadata: edit here as the project evolves.
+od-project-descriptor: "Proyecto independiente de investigación y desarrollo computacional"
+od-project-status: "En desarrollo"
+od-project-started: "Diciembre de 2026"
+
 lang: es
 bibliography: references.bib
 number-depth: 2
