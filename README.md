@@ -43,6 +43,8 @@ oncodata-intelligence-platform/
 │   ├── pharmacogenomics/
 │   └── evidence/
 ├── .gitignore
+├── COPYRIGHT.md
+├── LICENSE
 └── README.md
 ```
 
@@ -66,6 +68,10 @@ The generated HTML is written to `docs/_book/` and is not tracked by Git.
 The project is currently in its initial development phase. Scientific and technological research, project definition and functional design form the foundation for subsequent software implementation.
 
 The platform is intended for computational research, not clinical diagnosis, therapeutic recommendation or clinical decision-making.
+
+## Licensing and reuse
+
+Original software within the scope defined in [COPYRIGHT.md](COPYRIGHT.md) is available under the [Apache License 2.0](LICENSE). Original scientific and editorial content is copyright © 2026 Marta Morais Alonso; all rights reserved unless otherwise specified. The project identity and third-party materials are not covered by the software license. See [Copyright and usage terms](COPYRIGHT.md) for the full scope and exceptions.
 
 ## Author
 

@@ -658,3 +658,30 @@ main#quarto-document-content a.od-project-development:hover { background: var(--
   main#quarto-document-content .od-project-grid a.od-nav-card > :is(.od-project-subtitle, .od-nav-description, .od-project-card-action) { margin-inline: 7pt; }
   .od-project-card-action { padding: 4pt 0 6pt; }
 }
+
+
+/* Editorial footer: a full-width centered notice when the side regions are unused. */
+footer.footer .nav-footer:not(:has(> .nav-footer-left > *, > .nav-footer-right > *)) {
+  min-height: 0;
+  justify-content: center;
+  padding: .8rem 1rem;
+  gap: 0;
+  background: var(--bg-canvas);
+  border-top: 1px solid var(--border-light);
+  color: var(--ink-muted);
+}
+footer.footer .nav-footer:not(:has(> .nav-footer-left > *, > .nav-footer-right > *)) > :is(.nav-footer-left, .nav-footer-right) {
+  display: none;
+}
+footer.footer .nav-footer:not(:has(> .nav-footer-left > *, > .nav-footer-right > *)) > .nav-footer-center {
+  flex: 1 1 100%;
+  max-width: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+footer.footer .nav-footer a {
+  color: var(--d-cyan-ink);
+  text-underline-offset: .15em;
+}

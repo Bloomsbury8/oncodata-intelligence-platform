@@ -5,6 +5,8 @@ project:
 book:
   title: "OncoData Intelligence Platform"
   author: "Marta Morais Alonso"
+  page-footer:
+    center: "© 2026 Marta Morais Alonso · Código: [Apache 2.0](https://github.com/Bloomsbury8/oncodata-intelligence-platform/blob/main/LICENSE) · [Condiciones de reutilización](https://github.com/Bloomsbury8/oncodata-intelligence-platform/blob/main/COPYRIGHT.md)"
   chapters:
     - index.qmd
     - definition-and-purpose.qmd
