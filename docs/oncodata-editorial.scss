@@ -61,6 +61,16 @@ main#quarto-document-content a.anchorjs-link { border-bottom: 0; color: var(--in
   font-weight: 700; overflow-wrap: anywhere;
 }
 #title-block-header.od-project-cover .quarto-title-meta { color: var(--d-fg); }
+#title-block-header.od-project-cover .quarto-title-meta-heading {
+  margin-top: 0;
+  font-size: .75rem;
+  letter-spacing: .045em;
+}
+#title-block-header.od-project-cover .quarto-title-meta-contents p {
+  margin-bottom: 0;
+  font-size: 1rem;
+  font-weight: 600;
+}
 @media (max-width: 767.98px) {
   #title-block-header .od-project-brand { padding: 12px 20px; }
 }

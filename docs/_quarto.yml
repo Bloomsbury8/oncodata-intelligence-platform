@@ -4,6 +4,7 @@ project:
 
 book:
   title: "OncoData Intelligence Platform"
+  author: "Marta Morais Alonso"
   chapters:
     - index.qmd
     - definition-and-purpose.qmd
