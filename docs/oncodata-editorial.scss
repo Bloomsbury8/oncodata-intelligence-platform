@@ -52,7 +52,7 @@ main#quarto-document-content a.anchorjs-link { border-bottom: 0; color: var(--in
 #title-block-header .od-project-brand {
   background: var(--d-dark); color: var(--d-fg);
   padding: 14px 28px 16px;
-  font: 600 var(--project-brand-font)/1.3 var(--font-mono);
+  font: 650 var(--project-brand-font)/1.3 var(--font-sans);
   letter-spacing: -.025em; overflow-wrap: anywhere;
 }
 /* Cover: a separate branded masthead above native editorial metadata. */
@@ -91,7 +91,7 @@ main#quarto-document-content a.anchorjs-link { border-bottom: 0; color: var(--in
   overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0;
 }
 #title-block-header.od-project-cover .quarto-title-meta-contents p {
-  margin: 0; font-size: 1.21rem; font-weight: 700; line-height: 1.4;
+  margin: 0; font-size: 1.07rem; font-weight: 650; line-height: 1.4;
 }
 .od-cover-profile { margin-top: .65rem; }
 .od-cover-descriptor {
@@ -488,24 +488,55 @@ main#quarto-document-content h1.od-cover-heading {
   padding: 0;
   border: 0;
 }
-#title-block-header.od-project-cover .od-cover-domain {
-  margin: 1.25rem 0 .3rem;
+/* Shared project identity: full cover, compact chapter variant. */
+#title-block-header .od-project-identity {
+  background: var(--bg-canvas);
+  padding: .8rem 28px .75rem;
+  border-bottom: 1px solid var(--border-light);
+}
+#title-block-header .od-project-focus {
+  margin: 0 0 .26rem;
   color: var(--d-purple-ink);
   text-align: left;
-  font-size: clamp(1.35rem, 2.2vw, 1.65rem);
+  font-size: 1.28rem;
   font-weight: 700;
   line-height: 1.3;
 }
-#title-block-header.od-project-cover .od-cover-domain + .subtitle {
-  margin-top: .35rem;
-}
-#title-block-header.od-project-cover .subtitle {
-  margin: 1.35rem 0 1.1rem;
+#title-block-header .od-project-disciplines {
+  margin: 0;
   text-align: left;
-  font-size: 1.23rem;
+  font-size: 1.05rem;
   font-weight: 500;
   line-height: 1.45;
   color: var(--ink-primary);
+}
+#title-block-header .od-project-byline {
+  display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: .35rem .7rem;
+  border-top: 1px solid var(--border-light);
+  margin-top: .65rem; padding-top: .65rem;
+}
+#title-block-header .od-project-signature {
+  font-size: .94rem; font-weight: 650; line-height: 1.4; color: var(--ink-muted);
+}
+#title-block-header .od-project-byline .od-status-pill { font-size: .84rem; }
+#title-block-header.od-project-cover .od-project-identity {
+  background: transparent; padding: 1.25rem 0 1.1rem; border-bottom: 0;
+}
+#title-block-header.od-project-cover .od-project-focus {
+  margin: 0 0 .35rem; font-size: clamp(1.35rem, 2.2vw, 1.65rem);
+}
+#title-block-header.od-project-cover .od-project-disciplines { font-size: 1.23rem; }
+@media (max-width: 767.98px) {
+  #title-block-header .od-project-identity { padding: .75rem 20px; }
+  #title-block-header .od-project-focus { font-size: 1.15rem; }
+  #title-block-header .od-project-disciplines { font-size: .98rem; }
+}
+@media print {
+  #title-block-header .od-project-identity { padding: 9pt 18px; }
+  #title-block-header .od-project-focus { font-size: 12pt; }
+  #title-block-header .od-project-disciplines { font-size: 10pt; }
+  #title-block-header .od-project-signature { font-size: 9pt; }
 }
 main#quarto-document-content .od-cover-intro {
   margin: 0 0 28px;

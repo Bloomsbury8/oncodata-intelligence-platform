@@ -5,6 +5,10 @@ function Meta(meta)
     return nil
   end
   local project = meta.book.title
+  meta["od-project-author"] = meta.book.author
+  if meta["od-project-disciplines"] and pandoc.utils.stringify(meta.title or "") == pandoc.utils.stringify(project) then
+    meta.subtitle = meta["od-project-disciplines"]
+  end
   if pandoc.utils.stringify(meta.title or "") == pandoc.utils.stringify(project) then
     meta["od-project-cover"] = pandoc.MetaBool(true)
   else

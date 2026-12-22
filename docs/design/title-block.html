@@ -2,14 +2,33 @@
 $if(od-project-brand)$
 <div class="od-project-brand">$od-project-brand$</div>
 $endif$
+$if(od-project-cover)$
 <div class="quarto-title">
 $if(title)$
 <h1 class="title">$title$</h1>
 $endif$
-$if(od-project-cover)$
-$if(od-project-domain)$
-<p class="od-cover-domain">$od-project-domain$</p>
+</div>
 $endif$
+<div class="od-project-identity">
+$if(od-project-domain)$
+  <p class="od-project-focus">$od-project-domain$</p>
+$endif$
+$if(od-project-disciplines)$
+  <p class="od-project-disciplines">$od-project-disciplines$</p>
+$endif$
+$if(od-project-cover)$
+$else$
+  <div class="od-project-byline">
+    $if(od-project-author)$<span class="od-project-signature">$od-project-author$</span>$endif$
+    $if(od-project-status)$<span class="od-status-pill">$od-project-status$</span>$endif$
+  </div>
+$endif$
+</div>
+$if(od-project-cover)$
+$else$
+<div class="quarto-title">
+$if(title)$
+<h1 class="title">$title$</h1>
 $endif$
 $if(subtitle)$
 <p class="subtitle lead">$subtitle$</p>
@@ -24,6 +43,7 @@ $if(categories)$
   $endif$
 $endif$
 </div>
+$endif$
 
 $if(hide-description)$
 $elseif(description)$
