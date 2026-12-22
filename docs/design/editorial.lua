@@ -13,6 +13,8 @@ function Meta(meta)
     meta["od-project-cover"] = pandoc.MetaBool(true)
   else
     meta["od-project-brand"] = project
+    -- Use the shared compact identity on every interior page.
+    meta["od-portfolio-header"] = pandoc.MetaBool(true)
   end
   return meta
 end
