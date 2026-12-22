@@ -1,0 +1,72 @@
+{
+  "type": "flow",
+  "title": "OncoData Intelligence Platform",
+  "description": "Marco de relaciones potenciales entre proyectos autónomos, sin dependencias de ejecución.",
+  "nodes": {
+    "hub": {
+      "role": "storage",
+      "title": "Data Hub",
+      "body": "Datos clínico-genómicos integrados"
+    },
+    "genomics": {
+      "role": "input",
+      "title": "Genomics",
+      "body": "Información molecular procesada"
+    },
+    "contracts": {
+      "role": "neutral",
+      "title": "Mecanismos de interoperabilidad",
+      "body": "Identificadores · Modelos de datos · Formatos y contratos · Servicios y APIs · Metadatos · Procedencia y versionado"
+    },
+    "pharma": {
+      "role": "integration",
+      "title": "Pharmacogenomics",
+      "body": "Modelos y resultados experimentales"
+    },
+    "evidence": {
+      "role": "analysis",
+      "title": "Evidence",
+      "body": "Conocimiento científico estructurado"
+    },
+    "transversal": {
+      "role": "neutral",
+      "title": "Ingeniería de software transversal",
+      "body": "Git · Testing · CI/CD · Contenedores · Documentación · Reproducibilidad"
+    }
+  },
+  "rows": [
+    [
+      "hub",
+      "genomics"
+    ],
+    [
+      "contracts"
+    ],
+    [
+      "pharma",
+      "evidence"
+    ],
+    [
+      "transversal"
+    ]
+  ],
+  "edges": [
+    [
+      "hub",
+      "contracts"
+    ],
+    [
+      "genomics",
+      "contracts"
+    ],
+    [
+      "contracts",
+      "pharma"
+    ],
+    [
+      "contracts",
+      "evidence"
+    ]
+  ],
+  "edgeStyle": "identity"
+}

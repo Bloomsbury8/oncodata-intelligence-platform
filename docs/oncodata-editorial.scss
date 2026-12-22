@@ -531,3 +531,80 @@ main#quarto-document-content .od-nav-meta {
   .od-nav-title { font-size: 11pt; }
   .od-nav-description { font-size: 9.5pt; }
 }
+
+/* Project catalog: a two-column variant of the existing navigation cards.
+   Accent classes supply all colors; the component works for additional projects. */
+main#quarto-document-content .od-nav-grid.od-project-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+main#quarto-document-content .od-project-grid a.od-nav-card {
+  padding: 0;
+  overflow: hidden;
+  border-top: 1px solid var(--border-card);
+  gap: .75rem;
+}
+main#quarto-document-content .od-project-card-head {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: .42rem;
+  padding: 1rem 1.1rem;
+  background: var(--explicit-accent, var(--section-accent));
+  color: var(--ink-deep);
+}
+.od-project-card-head .bi { font-size: 1.7rem; line-height: 1.1; }
+.od-project-kicker { font: 600 .68rem/1.35 var(--font-mono); text-transform: uppercase; }
+.od-project-card-head .od-nav-title {
+  font-size: var(--section-title-font);
+  overflow-wrap: anywhere;
+}
+main#quarto-document-content .od-project-grid a.od-nav-card > :is(.od-project-subtitle, .od-nav-description, .od-project-card-action) {
+  margin-inline: 1.1rem;
+}
+.od-project-subtitle { font-weight: 650; color: var(--ink-primary); font-size: .93rem; }
+.od-project-card-action {
+  display: flex; justify-content: space-between; align-items: center;
+  font-size: .86rem; font-weight: 600; color: var(--explicit-ink);
+  border-top: 1px solid var(--border-light); padding: .8rem 0 1rem;
+  margin-top: auto;
+}
+main#quarto-document-content section.level2.od-project-profile {
+  --section-accent: var(--explicit-accent);
+  --section-ink: var(--explicit-ink);
+  --item-accent: var(--explicit-accent);
+  --item-ink: var(--explicit-ink);
+}
+main#quarto-document-content section.od-project-profile section.level3 {
+  --item-accent: var(--explicit-accent);
+  --item-ink: var(--explicit-ink);
+}
+main#quarto-document-content .od-project-profile > h2 {
+  border-top-color: var(--explicit-accent);
+}
+main#quarto-document-content .od-project-domain {
+  background: var(--bg-card); border: 1px solid var(--border-card);
+  border-left: 5px solid var(--explicit-accent);
+  padding: .75rem 1rem; border-radius: var(--radius-small);
+  font-size: .94rem; font-weight: 600; color: var(--ink-primary);
+  margin: 0 0 1.4rem;
+}
+main#quarto-document-content .od-project-domain p { margin: 0; text-align: left; }
+main#quarto-document-content a.od-project-development {
+  display: inline-flex; gap: .55rem; align-items: center;
+  background: var(--bg-card); color: var(--explicit-ink);
+  border: 1px solid var(--border-card); border-left: 4px solid var(--explicit-accent);
+  border-radius: var(--radius-small); padding: .7rem 1rem; font-weight: 600;
+  text-decoration: none; line-height: 1.4;
+}
+main#quarto-document-content a.od-project-development:hover { background: var(--bg-hover); }
+@media screen and (max-width: 600px) {
+  main#quarto-document-content .od-nav-grid.od-project-grid { grid-template-columns: minmax(0, 1fr); }
+}
+@media print {
+  main#quarto-document-content .od-nav-grid.od-project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  main#quarto-document-content .od-project-grid a.od-nav-card { padding: 0; }
+  .od-project-card-head { print-color-adjust: exact; -webkit-print-color-adjust: exact; padding: 7pt; }
+  .od-project-card-head .od-nav-title { font-size: 13pt; }
+  main#quarto-document-content .od-project-grid a.od-nav-card > :is(.od-project-subtitle, .od-nav-description, .od-project-card-action) { margin-inline: 7pt; }
+  .od-project-card-action { padding: 4pt 0 6pt; }
+}

@@ -184,3 +184,11 @@ Ejemplo de uso en un QMD (el destino debe corresponder a un documento existente)
 La numeración es opcional; en la portada identifica los capítulos del libro.
 Las tarjetas admiten contenido de distinta longitud, se ajustan al ancho
 disponible y mantienen una distribución de tres columnas en la impresión.
+
+Para un catálogo de proyectos, combinar las tarjetas de navegación con la variante
+`.od-project-grid` (dos columnas, una en pantallas estrechas). Cada tarjeta apunta
+a un identificador de sección del libro. Los encabezados de ficha emplean
+`.od-project-profile` y una clase de acento compartida; `.od-project-domain`
+presenta el ámbito funcional y `.od-project-development` el enlace al repositorio
+del desarrollo. Las matrices usan `.od-technology-matrix` y las figuras el
+generador habitual de diagramas. No se asignan colores literales por proyecto.

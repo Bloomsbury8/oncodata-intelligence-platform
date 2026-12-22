@@ -1,0 +1,85 @@
+{
+  "type": "flow",
+  "title": "Data Hub",
+  "description": "Adquisición, transformación, persistencia y explotación de datos biomédicos.",
+  "nodes": {
+    "sources": {
+      "role": "input",
+      "title": "Fuentes biomédicas",
+      "body": "GDC · TCGA-BRCA"
+    },
+    "acquire": {
+      "role": "storage",
+      "title": "Adquisición e ingestión",
+      "body": "API REST · Python · JSON · MAF"
+    },
+    "transform": {
+      "role": "integration",
+      "title": "Transformación, integración y validación",
+      "body": "ETL / ELT · Normalización · Calidad de datos"
+    },
+    "store": {
+      "role": "service",
+      "title": "Persistencia y modelado",
+      "body": "SQL · PostgreSQL · Parquet"
+    },
+    "analysis": {
+      "role": "analysis",
+      "title": "Explotación analítica",
+      "body": "Consultas · Informes"
+    },
+    "services": {
+      "role": "analysis",
+      "title": "Servicios de datos",
+      "body": "APIs · Interoperabilidad"
+    },
+    "transversal": {
+      "role": "neutral",
+      "title": "Ingeniería de datos transversal",
+      "body": "Orquestación · Cloud · Testing · Versionado · Trazabilidad"
+    }
+  },
+  "rows": [
+    [
+      "sources"
+    ],
+    [
+      "acquire"
+    ],
+    [
+      "transform"
+    ],
+    [
+      "store"
+    ],
+    [
+      "analysis",
+      "services"
+    ],
+    [
+      "transversal"
+    ]
+  ],
+  "edges": [
+    [
+      "sources",
+      "acquire"
+    ],
+    [
+      "acquire",
+      "transform"
+    ],
+    [
+      "transform",
+      "store"
+    ],
+    [
+      "store",
+      "analysis"
+    ],
+    [
+      "store",
+      "services"
+    ]
+  ]
+}

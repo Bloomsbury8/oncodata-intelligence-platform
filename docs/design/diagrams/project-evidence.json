@@ -1,0 +1,107 @@
+{
+  "type": "flow",
+  "title": "Evidence",
+  "description": "Representación, vinculación y recuperación de evidencia científica estructurada.",
+  "nodes": {
+    "variants": {
+      "role": "input",
+      "title": "Información molecular",
+      "body": "Genes · Variantes · Contextos tumorales"
+    },
+    "knowledge": {
+      "role": "analysis",
+      "title": "CIViC",
+      "body": "Evidencia científica estructurada"
+    },
+    "normal": {
+      "role": "storage",
+      "title": "Normalización de entidades biomédicas",
+      "body": "HGVS · Identificadores · Coordenadas genómicas"
+    },
+    "integrate": {
+      "role": "integration",
+      "title": "Integración y representación del conocimiento",
+      "body": "Entidades · Relaciones · Contexto · Procedencia"
+    },
+    "store": {
+      "role": "storage",
+      "title": "Almacenamiento e indexación",
+      "body": "Modelos relacionales · Índices de búsqueda"
+    },
+    "retrieve": {
+      "role": "analysis",
+      "title": "Recuperación y contextualización de evidencia",
+      "body": "Consultas · Referencias científicas · Versionado"
+    },
+    "api": {
+      "role": "analysis",
+      "title": "Acceso programático",
+      "body": "REST API · OpenAPI"
+    },
+    "query": {
+      "role": "analysis",
+      "title": "Consulta científica",
+      "body": "Evidencia · Referencias"
+    },
+    "transversal": {
+      "role": "neutral",
+      "title": "Evolución tecnológica potencial",
+      "body": "Ontologías · Knowledge Graphs · NLP · Transformers · RAG"
+    }
+  },
+  "rows": [
+    [
+      "variants",
+      "knowledge"
+    ],
+    [
+      "normal"
+    ],
+    [
+      "integrate"
+    ],
+    [
+      "store"
+    ],
+    [
+      "retrieve"
+    ],
+    [
+      "api",
+      "query"
+    ],
+    [
+      "transversal"
+    ]
+  ],
+  "edges": [
+    [
+      "variants",
+      "normal"
+    ],
+    [
+      "knowledge",
+      "normal"
+    ],
+    [
+      "normal",
+      "integrate"
+    ],
+    [
+      "integrate",
+      "store"
+    ],
+    [
+      "store",
+      "retrieve"
+    ],
+    [
+      "retrieve",
+      "api"
+    ],
+    [
+      "retrieve",
+      "query"
+    ]
+  ]
+}

@@ -14,6 +14,6 @@ The generated HTML is written to `docs/_book/` and is not tracked by Git.
 ## Repository organization
 
 - [`docs/`](docs/): platform-level documentation (definition and purpose, scientific and technological context, project catalog, and references).
-- `projects/<project>/` (planned): individual projects, each with its own code, README, technical documentation and reports. Directories will be added when projects are defined.
+- [`projects/`](projects/): individual project entry points for [Data Hub](projects/data-hub/), [Genomics](projects/genomics/), [Pharmacogenomics](projects/pharmacogenomics/) and [Evidence](projects/evidence/). Each will maintain its own code, README, technical documentation and reports as implementation progresses.
 
-The project catalog in the Quarto book will link to individual developments as they become available.
+The project catalog in the Quarto book links to each project directory. The initial project definitions are available; software implementation is pending.

@@ -1,0 +1,87 @@
+{
+  "type": "flow",
+  "title": "Genomics",
+  "description": "Procesamiento genómico, anotación y evaluación de variantes somáticas.",
+  "nodes": {
+    "reads": {
+      "role": "input",
+      "title": "Datos de secuenciación",
+      "body": "NGS · Illumina · FASTQ"
+    },
+    "quality": {
+      "role": "storage",
+      "title": "Control de calidad y preprocesamiento",
+      "body": "FastQC · fastp · MultiQC"
+    },
+    "alignment": {
+      "role": "integration",
+      "title": "Alineamiento y procesamiento genómico",
+      "body": "BWA · SAMtools · BAM / CRAM"
+    },
+    "variants": {
+      "role": "service",
+      "title": "Identificación de variantes somáticas",
+      "body": "GATK / Mutect2 · VCF"
+    },
+    "annotation": {
+      "role": "analysis",
+      "title": "Anotación y caracterización molecular",
+      "body": "Ensembl VEP · Consecuencias funcionales"
+    },
+    "evaluation": {
+      "role": "analysis",
+      "title": "Evaluación de resultados",
+      "body": "Datos de referencia · Precisión · Sensibilidad · F1"
+    },
+    "transversal": {
+      "role": "neutral",
+      "title": "Automatización y entornos de ejecución",
+      "body": "Nextflow · nf-core · Docker · Conda · SLURM · Seqera · AWS"
+    }
+  },
+  "rows": [
+    [
+      "reads"
+    ],
+    [
+      "quality"
+    ],
+    [
+      "alignment"
+    ],
+    [
+      "variants"
+    ],
+    [
+      "annotation"
+    ],
+    [
+      "evaluation"
+    ],
+    [
+      "transversal"
+    ]
+  ],
+  "edges": [
+    [
+      "reads",
+      "quality"
+    ],
+    [
+      "quality",
+      "alignment"
+    ],
+    [
+      "alignment",
+      "variants"
+    ],
+    [
+      "variants",
+      "annotation"
+    ],
+    [
+      "annotation",
+      "evaluation"
+    ]
+  ]
+}

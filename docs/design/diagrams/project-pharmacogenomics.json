@@ -1,0 +1,107 @@
+{
+  "type": "flow",
+  "title": "Pharmacogenomics",
+  "description": "Integración y evaluación predictiva de datos farmacogenómicos preclínicos.",
+  "nodes": {
+    "molecular": {
+      "role": "input",
+      "title": "DepMap / CCLE",
+      "body": "Expresión y perfiles moleculares"
+    },
+    "response": {
+      "role": "storage",
+      "title": "PRISM",
+      "body": "Sensibilidad a compuestos"
+    },
+    "join": {
+      "role": "integration",
+      "title": "Integración farmacogenómica",
+      "body": "Identificadores de modelos · Contexto experimental"
+    },
+    "prep": {
+      "role": "storage",
+      "title": "Preparación y exploración de datos",
+      "body": "Normalización · Análisis multivariante · Calidad"
+    },
+    "model": {
+      "role": "analysis",
+      "title": "Modelización estadística y predictiva",
+      "body": "Regresión · Regularización · Machine Learning"
+    },
+    "eval": {
+      "role": "service",
+      "title": "Validación e interpretación",
+      "body": "Validación cruzada · Error predictivo · Interpretabilidad"
+    },
+    "pred": {
+      "role": "integration",
+      "title": "Modelos predictivos",
+      "body": "Respuesta experimental"
+    },
+    "hypothesis": {
+      "role": "integration",
+      "title": "Hipótesis moleculares",
+      "body": "Características asociadas"
+    },
+    "transversal": {
+      "role": "neutral",
+      "title": "Experimentación reproducible",
+      "body": "Python · R · scikit-learn · MLflow · Quarto"
+    }
+  },
+  "rows": [
+    [
+      "molecular",
+      "response"
+    ],
+    [
+      "join"
+    ],
+    [
+      "prep"
+    ],
+    [
+      "model"
+    ],
+    [
+      "eval"
+    ],
+    [
+      "pred",
+      "hypothesis"
+    ],
+    [
+      "transversal"
+    ]
+  ],
+  "edges": [
+    [
+      "molecular",
+      "join"
+    ],
+    [
+      "response",
+      "join"
+    ],
+    [
+      "join",
+      "prep"
+    ],
+    [
+      "prep",
+      "model"
+    ],
+    [
+      "model",
+      "eval"
+    ],
+    [
+      "eval",
+      "pred"
+    ],
+    [
+      "eval",
+      "hypothesis"
+    ]
+  ]
+}

@@ -1,7 +1,261 @@
 # Catálogo de proyectos {#sec-proyectos}
 
-OncoData se articula a través de proyectos que abordan problemas científicos y tecnológicos específicos dentro de un marco común. El catálogo organiza los desarrollos por ámbitos de intervención —ingeniería de datos, bioinformática, ciencia de datos, ingeniería de software e infraestructura computacional—, que no constituyen categorías mutuamente excluyentes.
+OncoData Intelligence Platform se articula a través de un conjunto de proyectos interconectables que abordan problemas específicos de la investigación computacional en oncología de precisión.
 
-Cada entrada identificará el propósito del proyecto, su ámbito o ámbitos tecnológicos y las capacidades desarrolladas, y enlazará con el código, la documentación técnica y los informes correspondientes. Cada proyecto tendrá su propio directorio en `projects/`, con una organización adaptada a sus necesidades y un `README.md` como punto de entrada.
+Los cuatro proyectos iniciales cubren ámbitos complementarios de la gestión, el procesamiento y la explotación científica de datos biomédicos: desde la construcción de infraestructuras de datos y el procesamiento de información genómica hasta la modelización farmacogenómica y la integración del conocimiento biomédico.
 
-Los proyectos se incorporarán al catálogo a medida que se definan y desarrollen.
+Cada proyecto posee una identidad funcional y autonomía técnica propias, dentro de un marco común de ingeniería, interoperabilidad, calidad y reproducibilidad. Esta organización permite desarrollar progresivamente nuevas soluciones, establecer relaciones entre los distintos desarrollos e incorporar futuras líneas de investigación.
+
+::: {.od-nav-grid .od-project-grid}
+[[<i class="bi bi-database" aria-hidden="true"></i> [OncoData Intelligence]{.od-project-kicker} [Data Hub]{.od-nav-title}]{.od-project-card-head} [Biomedical Data Engineering]{.od-project-subtitle} [Infraestructura, integración y explotación de datos biomédicos.]{.od-nav-description} [Ficha del proyecto <i class="bi bi-arrow-right" aria-hidden="true"></i>]{.od-project-card-action}](#sec-data-hub){.od-nav-card .acc-cyan}
+
+[[<i class="bi bi-bezier2" aria-hidden="true"></i> [OncoData Intelligence]{.od-project-kicker} [Genomics]{.od-nav-title}]{.od-project-card-head} [Computational Genomics]{.od-project-subtitle} [Procesamiento automatizado y caracterización de datos genómicos.]{.od-nav-description} [Ficha del proyecto <i class="bi bi-arrow-right" aria-hidden="true"></i>]{.od-project-card-action}](#sec-genomics){.od-nav-card .acc-purple}
+
+[[<i class="bi bi-graph-up" aria-hidden="true"></i> [OncoData Intelligence]{.od-project-kicker} [Pharmacogenomics]{.od-nav-title}]{.od-project-card-head} [Data Science & Computational Pharmacology]{.od-project-subtitle} [Modelización de las relaciones entre perfiles moleculares y respuesta farmacológica.]{.od-nav-description} [Ficha del proyecto <i class="bi bi-arrow-right" aria-hidden="true"></i>]{.od-project-card-action}](#sec-pharmacogenomics){.od-nav-card .acc-green}
+
+[[<i class="bi bi-diagram-3" aria-hidden="true"></i> [OncoData Intelligence]{.od-project-kicker} [Evidence]{.od-nav-title}]{.od-project-card-head} [Biomedical Knowledge Engineering]{.od-project-subtitle} [Integración y recuperación de conocimiento biomédico estructurado.]{.od-nav-description} [Ficha del proyecto <i class="bi bi-arrow-right" aria-hidden="true"></i>]{.od-project-card-action}](#sec-evidence){.od-nav-card .acc-pink}
+:::
+
+Los modelos funcionales y las tecnologías de las fichas describen propuestas de desarrollo, no sistemas ya implementados. Cada proyecto dispone de un espacio propio para su código, documentación técnica e informes.
+
+## OncoData Intelligence Data Hub {#sec-data-hub .od-project-profile .acc-cyan}
+
+::: {.od-project-domain}
+Data Engineering · Biomedical Data Engineering · Analytics Engineering
+:::
+
+### Definición y propósito {.unnumbered}
+
+OncoData Intelligence Data Hub se orienta al desarrollo de infraestructuras y procesos de ingeniería de datos que permitan adquirir, transformar, integrar y explotar información biomédica procedente de fuentes heterogéneas.
+
+El proyecto aborda la problemática asociada a la diversidad de formatos, estructuras, identificadores y niveles de procesamiento de los datos utilizados en la investigación oncológica. Su propósito es convertir estos recursos en conjuntos de datos estructurados, consistentes, trazables y reutilizables, adecuados tanto para su explotación analítica como para su incorporación a otros sistemas computacionales.
+
+### Modelo funcional {.unnumbered}
+
+![Modelo funcional de OncoData Intelligence Data Hub.](figures/project-data-hub.svg){#fig-project-data-hub}
+
+### Fuentes y ámbito de aplicación inicial {.unnumbered}
+
+Se plantea como primer caso de estudio la integración de datos clínico-genómicos del proyecto **TCGA-BRCA**, disponibles a través de [Genomic Data Commons](https://gdc.cancer.gov/).
+
+El trabajo inicial se centrará en recursos de acceso abierto: información clínica, metadatos de muestras y variantes somáticas procesadas. La organización de estos datos permitirá representar las relaciones entre casos, muestras y observaciones moleculares, preservando su procedencia y contexto biológico.
+
+### Tecnologías y mecanismos {.unnumbered}
+
+::: {.od-technology-matrix}
+| Ámbito tecnológico | Núcleo inicial propuesto | Evolución potencial |
+|---|---|---|
+| Adquisición | Python, REST API, JSON | Ingestión incremental |
+| Procesamiento | pandas, ETL/ELT | Apache Spark, Databricks |
+| Modelado y persistencia | SQL, PostgreSQL, Parquet | Data Lake, Lakehouse |
+| Transformación analítica | Python, SQL | dbt |
+| Orquestación | Python, Bash | Apache Airflow |
+| Infraestructura | Docker | AWS S3 |
+| Servicios de datos | FastAPI, REST | Servicios distribuidos |
+| Calidad y mantenimiento | pytest, Git | GitHub Actions, monitorización |
+
+: Ecosistema tecnológico de Data Hub. {#tbl-project-data-hub}
+:::
+
+### Resultados previstos {.unnumbered}
+
+- Procesos automatizados de adquisición y transformación de datos biomédicos.
+- Conjuntos de datos validados y documentados.
+- Modelos de datos clínico-genómicos.
+- Sistemas de almacenamiento, consulta y acceso programático.
+- Mecanismos de control de calidad y trazabilidad.
+
+::: {.od-highlight}
+**Primer entregable funcional:** un pipeline de adquisición, validación y almacenamiento de una cohorte oncológica, con consultas analíticas y documentación asociada.
+:::
+
+[<i class="bi bi-folder2-open" aria-hidden="true"></i> Desarrollo técnico de Data Hub](https://github.com/Bloomsbury8/oncodata-intelligence-platform/tree/main/projects/data-hub){.od-project-development}
+
+## OncoData Intelligence Genomics {#sec-genomics .od-project-profile .acc-purple}
+
+::: {.od-project-domain}
+Bioinformatics Engineering · NGS · Scientific Software Engineering
+:::
+
+### Definición y propósito {.unnumbered}
+
+OncoData Intelligence Genomics se orienta al diseño y desarrollo de workflows bioinformáticos para el procesamiento automatizado, reproducible y escalable de datos genómicos.
+
+El proyecto aborda la transformación de datos de secuenciación en información molecular susceptible de análisis, mediante la articulación de procesos de control de calidad, alineamiento, identificación y anotación de variantes genéticas.
+
+Su desarrollo prestará especial atención a la modularidad de los workflows, la portabilidad de los entornos de ejecución, la validación de resultados y la trazabilidad de los procesos computacionales.
+
+### Modelo funcional {.unnumbered}
+
+![Modelo funcional del procesamiento genómico y sus mecanismos de ejecución.](figures/project-genomics.svg){#fig-project-genomics}
+
+### Fuentes y ámbito de aplicación inicial {.unnumbered}
+
+El proyecto contempla el uso de conjuntos de datos de referencia del consorcio [SEQC2](https://sites.google.com/view/seqc2/home/data-analysis), considerando especialmente las muestras tumorales y normales HCC1395 y HCC1395BL.
+
+Estos recursos permitirán plantear experimentos acotados de identificación de variantes somáticas y comparación con conjuntos de referencia.
+
+La utilización de workflows consolidados, como [nf-core/sarek](https://nf-co.re/sarek/), constituirá un punto de partida sobre el que desarrollar mecanismos propios de automatización, validación, evaluación e integración de resultados.
+
+### Tecnologías y mecanismos {.unnumbered}
+
+::: {.od-technology-matrix}
+| Ámbito tecnológico | Núcleo inicial propuesto | Evolución potencial |
+|---|---|---|
+| Tecnologías de secuenciación | Illumina, NGS | Oxford Nanopore, PacBio |
+| Automatización de workflows | Nextflow, nf-core/sarek | Módulos y workflows propios |
+| Programación y scripting | Python, Bash | Automatización avanzada |
+| Control de calidad | FastQC, fastp, MultiQC | Informes integrados |
+| Procesamiento genómico | BWA, SAMtools, BCFtools | Métodos alternativos |
+| Identificación de variantes | GATK, Mutect2 | Comparación de variant callers |
+| Anotación | Ensembl VEP | Integración de conocimiento externo |
+| Entornos de ejecución | Docker, Conda | Apptainer |
+| Infraestructura | Ejecución local acotada | SLURM, AWS Batch, Seqera Platform |
+| Verificación | nf-test, pytest | Integración continua y benchmarking |
+
+: Ecosistema tecnológico de Genomics. {#tbl-project-genomics}
+:::
+
+### Resultados previstos {.unnumbered}
+
+- Workflows bioinformáticos modulares y parametrizables.
+- Informes de control de calidad y procesamiento.
+- Conjuntos de variantes genómicas anotadas.
+- Evaluaciones de concordancia con conjuntos de referencia.
+- Resultados estructurados para su explotación por otros proyectos.
+
+::: {.od-highlight}
+**Primer entregable funcional:** ejecución, adaptación y evaluación de un workflow acotado de procesamiento genómico, con datos de referencia y mecanismos propios de validación.
+:::
+
+[<i class="bi bi-folder2-open" aria-hidden="true"></i> Desarrollo técnico de Genomics](https://github.com/Bloomsbury8/oncodata-intelligence-platform/tree/main/projects/genomics){.od-project-development}
+
+## OncoData Intelligence Pharmacogenomics {#sec-pharmacogenomics .od-project-profile .acc-green}
+
+::: {.od-project-domain}
+Data Science · Machine Learning · Computational Pharmacology
+:::
+
+### Definición y propósito {.unnumbered}
+
+OncoData Intelligence Pharmacogenomics se orienta al estudio computacional de las relaciones entre las características moleculares de los modelos tumorales y su respuesta experimental a compuestos farmacológicos.
+
+El proyecto integra métodos de bioinformática, bioestadística y aprendizaje automático para identificar patrones de asociación, investigar factores moleculares relacionados con la sensibilidad farmacológica y desarrollar modelos predictivos.
+
+La investigación prestará especial atención a la naturaleza multidimensional de los datos moleculares, la validez de los métodos de evaluación, la interpretabilidad de los modelos y los límites de generalización de los resultados.
+
+### Modelo funcional {.unnumbered}
+
+![Modelo funcional de integración y modelización farmacogenómica.](figures/project-pharmacogenomics.svg){#fig-project-pharmacogenomics}
+
+### Fuentes y ámbito de aplicación inicial {.unnumbered}
+
+Se propone la integración de información molecular procedente de [DepMap / CCLE](https://depmap.org/portal/) con datos experimentales de sensibilidad farmacológica de [PRISM](https://depmap.org/repurposing/).
+
+El caso de estudio inicial se centrará en la investigación de asociaciones entre perfiles de expresión génica y sensibilidad a un compuesto seleccionado atendiendo a la cobertura y calidad de los datos disponibles.
+
+El análisis se circunscribirá al contexto experimental de los modelos celulares. La identificación de asociaciones predictivas no implicará por sí misma su generalización a poblaciones de pacientes.
+
+### Tecnologías y mecanismos {.unnumbered}
+
+::: {.od-technology-matrix}
+| Ámbito tecnológico | Núcleo inicial propuesto | Evolución potencial |
+|---|---|---|
+| Integración de datos | Python, pandas, NumPy, SQL | Integración multiómica |
+| Bioestadística | [R]{.od-technical}, SciPy, statsmodels | Modelos estadísticos avanzados |
+| Análisis multivariante | PCA, análisis exploratorio | UMAP, selección de características |
+| Machine Learning | scikit-learn, regresión, Random Forest | XGBoost |
+| Deep Learning | — | PyTorch |
+| Evaluación | Validación cruzada, regularización, métricas de error | Validación externa |
+| Interpretabilidad | Coeficientes, importancia de variables | SHAP |
+| Gestión de experimentos | Git, configuración y registro de resultados | MLflow |
+| Visualización científica | ggplot2, seaborn, Quarto | Plotly, aplicaciones interactivas |
+
+: Ecosistema tecnológico de Pharmacogenomics. {#tbl-project-pharmacogenomics}
+:::
+
+### Resultados previstos {.unnumbered}
+
+- Conjuntos de datos farmacogenómicos integrados.
+- Estudios exploratorios y análisis de asociaciones moleculares.
+- Modelos estadísticos y predictivos evaluados.
+- Informes de interpretación y comparación de modelos.
+- Generación de hipótesis para investigaciones posteriores.
+
+::: {.od-highlight}
+**Primer entregable funcional:** un estudio farmacogenómico reproducible que compare métodos estadísticos y de aprendizaje automático para la predicción de sensibilidad experimental a un compuesto.
+:::
+
+::: {.callout-note}
+## Alcance científico
+
+Los resultados tendrán carácter exploratorio y preclínico. Las condiciones de acceso, reutilización y redistribución de los datos se verificarán para cada versión seleccionada.
+:::
+
+[<i class="bi bi-folder2-open" aria-hidden="true"></i> Desarrollo técnico de Pharmacogenomics](https://github.com/Bloomsbury8/oncodata-intelligence-platform/tree/main/projects/pharmacogenomics){.od-project-development}
+
+## OncoData Intelligence Evidence {#sec-evidence .od-project-profile .acc-pink}
+
+::: {.od-project-domain}
+Software Engineering · Biomedical Informatics · Knowledge Engineering
+:::
+
+### Definición y propósito {.unnumbered}
+
+OncoData Intelligence Evidence se orienta al desarrollo de soluciones computacionales que permitan integrar, representar y recuperar conocimiento biomédico relacionado con las alteraciones moleculares y su contexto oncológico.
+
+El proyecto aborda la problemática asociada a la heterogeneidad de las representaciones moleculares, la dispersión de la evidencia científica y la necesidad de establecer relaciones trazables entre variantes genéticas, contextos biológicos, publicaciones y anotaciones.
+
+Su propósito es construir modelos de representación del conocimiento y servicios de acceso programático que faciliten la contextualización científica de los datos biomédicos.
+
+### Modelo funcional {.unnumbered}
+
+![Modelo funcional de representación y recuperación del conocimiento biomédico.](figures/project-evidence.svg){#fig-project-evidence}
+
+### Fuentes y ámbito de aplicación inicial {.unnumbered}
+
+Se propone como primer recurso de conocimiento biomédico [CIViC](https://civicdb.org/), orientado a la curación y representación estructurada de evidencia científica relacionada con alteraciones moleculares en cáncer.
+
+El desarrollo inicial se centrará en la vinculación de variantes genómicas con información sobre su contexto tumoral, las evidencias asociadas y las correspondientes referencias bibliográficas.
+
+Se prestará especial atención a los mecanismos de normalización y correspondencia entre entidades, así como a la representación explícita de la incertidumbre cuando no pueda establecerse una vinculación inequívoca.
+
+### Tecnologías y mecanismos {.unnumbered}
+
+::: {.od-technology-matrix}
+| Ámbito tecnológico | Núcleo inicial propuesto | Evolución potencial |
+|---|---|---|
+| Adquisición | Python, REST, GraphQL, TSV, JSON | Integración de múltiples fuentes |
+| Representación molecular | HGVS, GRCh38, identificadores de genes | Estándares avanzados |
+| Interoperabilidad semántica | Vocabularios biomédicos | Ontologías, RDF, OWL |
+| Persistencia | PostgreSQL, SQL | Neo4j, Knowledge Graphs |
+| Desarrollo de servicios | FastAPI, Pydantic, OpenAPI | Integración de servicios distribuidos |
+| Recuperación de información | SQL, búsqueda estructurada | Búsqueda semántica, embeddings |
+| Procesamiento del lenguaje | — | NLP, Transformers |
+| IA generativa | — | RAG |
+| Verificación | pytest, Git, Docker | Integración continua |
+
+: Ecosistema tecnológico de Evidence. {#tbl-project-evidence}
+:::
+
+### Resultados previstos {.unnumbered}
+
+- Modelos de representación de entidades y relaciones biomédicas.
+- Recursos de conocimiento integrados y versionados.
+- Mecanismos de vinculación entre alteraciones moleculares y evidencia científica.
+- Servicios de consulta y acceso programático.
+- Referencias bibliográficas y mecanismos de trazabilidad.
+
+::: {.od-highlight}
+**Primer entregable funcional:** un servicio de consulta que permita recuperar evidencia científica estructurada asociada a una variante molecular y su contexto tumoral.
+:::
+
+[<i class="bi bi-folder2-open" aria-hidden="true"></i> Desarrollo técnico de Evidence](https://github.com/Bloomsbury8/oncodata-intelligence-platform/tree/main/projects/evidence){.od-project-development}
+
+## Interconexión de los proyectos {#sec-project-interconnection}
+
+![Marco de interoperabilidad entre los proyectos de OncoData. Las relaciones representan posibilidades de integración, no dependencias obligatorias de ejecución.](figures/project-interconnection.svg){#fig-project-interconnection}
+
+Los proyectos se conciben como desarrollos técnicamente autónomos que podrán compartir mecanismos de interoperabilidad, modelos de representación y servicios computacionales conforme se identifiquen necesidades reales de integración.
+
+La interconexión respetará la naturaleza y el contexto científico de cada conjunto de datos, distinguiendo entre datos clínicos, modelos celulares, muestras genómicas de referencia y recursos de conocimiento biomédico.
