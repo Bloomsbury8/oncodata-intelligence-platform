@@ -547,7 +547,7 @@ El análisis de datos ómicos combina estructuras de representación, procedimie
 ::::
 
 ::: {.od-evidence-note}
-Ilustraciones conceptuales generadas para representar los ámbitos de aplicación; no corresponden a equipos comerciales específicos, arquitecturas desplegadas ni resultados experimentales.
+Ilustraciones conceptuales generadas mediante IA para representar los ámbitos de aplicación; no corresponden a equipos comerciales específicos, arquitecturas desplegadas ni resultados experimentales.
 :::
 
 Estos ejemplos muestran que el valor de las tecnologías no reside en su acumulación, sino en su capacidad para articular procesos científicos y computacionales coherentes. Su análisis complementa el estudio de las plataformas de referencia y proporciona elementos para fundamentar el alcance y las decisiones técnicas de OncoData.

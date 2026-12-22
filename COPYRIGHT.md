@@ -22,6 +22,29 @@ The OncoData Intelligence Platform name, its project names and distinctive visua
 
 External datasets, publications, screenshots, illustrations, fonts, libraries, dependencies and other third-party materials remain subject to their own terms and the rights of their respective owners. Their presence, citation or reference in this repository does not grant any additional rights to reuse them. This notice covers only material for which the project author is entitled to grant permissions.
 
+## Visual assets and credits
+
+The scientific diagrams in `docs/figures/*.svg` are custom schematics developed for OncoData from the editable sources in `docs/design/diagrams/`. They summarize concepts or architectures discussed in the cited scientific and technical references; they are not screenshots of external platforms.
+
+The four conceptual illustrations in `docs/figures/technology/` were generated for the project with OpenAI image-generation tools, then cropped from the generated composite and encoded as WebP.
+
+| File | Subject |
+| --- | --- |
+| `sequencing.webp` | Conceptual sequencing equipment and laboratory materials |
+| `cloud.webp` | Conceptual cloud computing infrastructure |
+| `lakehouse.webp` | Conceptual data integration and analytical layers |
+| `omics.webp` | Conceptual molecular and cellular data analysis |
+
+These illustrations are synthetic, not photographs of specific commercial equipment, representations of deployed systems or experimental results. Their use is subject to [OpenAI's applicable terms](https://openai.com/policies/eu-terms-of-use/) and applicable law; no exclusive copyright in AI-generated material or third-party rights is asserted beyond rights actually held.
+
+The typography and iconography used in the documentation have separate upstream licenses:
+
+- [Inter](https://github.com/rsms/inter): [SIL Open Font License 1.1](https://github.com/google/fonts/blob/main/ofl/inter/OFL.txt). The documentation loads the font from Google Fonts; `docs/design/font-metrics.json` contains derived layout metrics, not font binaries.
+- [JetBrains Mono](https://github.com/JetBrains/JetBrainsMono): SIL Open Font License 1.1; loaded from Google Fonts.
+- [Bootstrap Icons](https://github.com/twbs/icons): [MIT License](https://github.com/twbs/icons/blob/v1.13.1/LICENSE), delivered by Quarto in the generated HTML output. The original copyright and licensing notices must be retained.
+
+Platform and technology names are used for identification and scientific discussion, not to imply affiliation or endorsement.
+
 ## Research scope
 
 OncoData Intelligence Platform is intended for computational research and development. It is not a clinical diagnostic, therapeutic recommendation or clinical decision-support system. The software warranty and liability provisions are stated in the Apache License.
