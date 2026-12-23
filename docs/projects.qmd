@@ -10,6 +10,28 @@ Los cuatro proyectos iniciales cubren ámbitos complementarios de la gestión, e
 
 Cada proyecto posee una identidad funcional y autonomía técnica propias, dentro de un marco común de ingeniería, interoperabilidad, calidad y reproducibilidad. Esta organización permite desarrollar progresivamente nuevas soluciones, establecer relaciones entre los distintos desarrollos e incorporar futuras líneas de investigación.
 
+::: {.od-completed-research}
+```{=html}
+<div class="od-research-card">
+  <div class="od-research-top">
+    <div class="od-research-kicker"><i class="bi bi-journal-code" aria-hidden="true"></i> Investigación previa</div>
+    <span class="od-status-pill">Finalizado</span>
+  </div>
+  <div class="od-research-title">NF1 Single-Cell Malignancy Classification</div>
+  <div class="od-research-subtitle">Trabajo Fin de Máster <span>·</span> Matrícula de Honor</div>
+  <p>Clasificación de malignidad celular en tumores asociados a neurofibromatosis tipo 1 mediante transcriptómica de célula única y aprendizaje automático.</p>
+  <div class="od-research-details">
+    <span><strong>117.133</strong> células analizadas</span>
+    <span>R · Bioconductor · Python · Scanpy · PyTorch</span>
+  </div>
+  <div class="od-research-bottom">
+    <a href="https://github.com/Bloomsbury8/nf1-single-cell-malignancy-classification"><i class="bi bi-github" aria-hidden="true"></i> Repositorio del proyecto <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
+  </div>
+</div>
+<div class="od-catalog-subheading">Proyectos OncoData</div>
+```
+:::
+
 ::: {.od-nav-grid .od-project-grid}
 [[<i class="bi bi-database" aria-hidden="true"></i> [OncoData Intelligence]{.od-project-kicker} [Data Hub]{.od-nav-title}]{.od-project-card-head} [Biomedical Data Engineering]{.od-project-subtitle} [Infraestructura, integración y explotación de datos biomédicos.]{.od-nav-description} [Ficha del proyecto <i class="bi bi-arrow-right" aria-hidden="true"></i>]{.od-project-card-action}](#sec-data-hub){.od-nav-card .acc-cyan}
 

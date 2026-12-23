@@ -771,3 +771,30 @@ footer.footer .nav-footer a {
   color: var(--d-cyan-ink);
   text-underline-offset: .15em;
 }
+
+
+/* Prior research: visually separate from the OncoData project grid. */
+.od-research-card {
+  background: var(--bg-card); border: 1px solid var(--border-card);
+  border-top: 5px solid var(--d-orange); border-radius: var(--radius-card);
+  padding: 1rem 1.2rem .85rem; box-shadow: var(--shadow-card);
+  margin: 1.4rem 0 1.8rem; color: var(--ink-primary);
+}
+.od-research-top { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap: .5rem; }
+.od-research-kicker { font:600 .76rem/1.35 var(--font-mono); color:var(--d-orange-ink); text-transform:uppercase; }
+.od-research-kicker .bi { font-size:1.15rem; vertical-align: middle; margin-right:.35rem; }
+.od-research-top .od-status-pill { font-size:.78rem; }
+.od-research-title { font-size:1.48rem; font-weight:800; letter-spacing:-.025em; line-height:1.2; margin:.55rem 0 .4rem; }
+.od-research-subtitle { color:var(--ink-muted); font-weight:650; font-size:.9rem; margin-bottom:.65rem; }
+.od-research-subtitle span { color:var(--d-orange-ink); }
+main#quarto-document-content .od-research-card p { margin:0 0 .8rem; text-align:left; font-size:.93rem; line-height:1.5; }
+.od-research-details { display:flex; flex-wrap:wrap; align-items:center; gap:.3rem 1rem; font-size:.84rem; color:var(--ink-muted); }
+.od-research-details span:first-child { padding-right:.8rem; border-right:1px solid var(--border-light); }
+.od-research-bottom { display:flex; flex-wrap:wrap; align-items:center; justify-content:flex-end; gap:.5rem 1rem; border-top:1px solid var(--border-light); padding-top:.7rem; margin-top:.8rem; font-size:.8rem; color:var(--ink-muted); }
+main#quarto-document-content .od-research-bottom a { border-bottom:0; color:var(--d-orange-ink); font-weight:650; display:flex; align-items:center; gap:.45rem; }
+.od-catalog-subheading { font-size:1.18rem; font-weight:750; letter-spacing:-.015em; margin:0 0 .65rem; color:var(--ink-primary); }
+.od-completed-research + .od-nav-grid { margin-top:.6rem; }
+@media (max-width: 600px) {
+  .od-research-title { font-size:1.22rem; }
+  .od-research-details span:first-child { border-right:0; padding-right:0; }
+}
